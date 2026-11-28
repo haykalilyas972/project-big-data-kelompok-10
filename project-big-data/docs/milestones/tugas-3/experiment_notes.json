@@ -1,0 +1,58 @@
+{
+    "project": "Analisis Faktor-Faktor yang Berhubungan dengan Pertumbuhan Ekonomi Negara",
+    "method": "Regression",
+    "target": "GDP_Growth",
+    "features": [
+        "GDP_per_Capita_lag1",
+        "Unemployment_lag1",
+        "Internet_Users_lag1",
+        "Population_lag1",
+        "FDI_lag1"
+    ],
+    "feature_source": "Data indikator tahun sebelumnya",
+    "training_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+    ],
+    "validation_years": [
+        2021,
+        2022
+    ],
+    "testing_years": [
+        2023,
+        2024
+    ],
+    "baseline": "Median GDP Growth dari data training",
+    "models_compared": [
+        "Linear Regression",
+        "Random Forest"
+    ],
+    "selected_model": "Linear Regression",
+    "random_seed": 42,
+    "random_forest_parameters": {
+        "n_estimators": 300,
+        "max_depth": 6,
+        "min_samples_leaf": 5,
+        "random_state": 42
+    },
+    "evaluation_unit": "Country-year observation",
+    "selection_metric": "MAE validation",
+    "final_metrics": [
+        {
+            "Model": "Baseline",
+            "MAE": 2.455724672266418,
+            "RMSE": 5.353744592094806,
+            "R2": -0.0017901024165549728
+        },
+        {
+            "Model": "Linear Regression",
+            "MAE": 2.508984137396472,
+            "RMSE": 5.419129805172687,
+            "R2": -0.02640922545938773
+        }
+    ],
+    "data_source": "data/processed/wdi_cleaned.csv"
+}
