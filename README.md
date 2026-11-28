@@ -1,363 +1,362 @@
 # Analisis Faktor-Faktor yang Berhubungan dengan Pertumbuhan Ekonomi Negara
 
-## Deskripsi Proyek
+Proyek akhir mata kuliah **Pengantar Big Data** yang menganalisis hubungan antara indikator ekonomi dan pembangunan dengan pertumbuhan ekonomi negara menggunakan dataset **World Development Indicators (WDI)** dari World Bank.
 
-Proyek ini merupakan proyek akhir mata kuliah **Pengantar Big Data** yang bertujuan untuk menganalisis hubungan antara berbagai indikator pembangunan dengan pertumbuhan ekonomi negara.
+## 1. Deskripsi Proyek
 
-Dataset yang digunakan adalah **World Development Indicators (WDI)** yang diterbitkan oleh **World Bank**. Dataset ini menyediakan berbagai indikator ekonomi, sosial, pendidikan, kesehatan, lingkungan, perdagangan, dan pembangunan dari berbagai negara dan wilayah.
+Penelitian ini menggunakan data tahunan dari berbagai negara untuk menganalisis perkembangan pertumbuhan ekonomi dan hubungan statistiknya dengan sejumlah indikator pembangunan.
 
-Dalam proyek ini, analisis difokuskan pada pertumbuhan ekonomi serta hubungannya dengan beberapa indikator pembangunan seperti GDP per capita, tingkat pengangguran, penggunaan internet, pendidikan, populasi, investasi asing, dan perdagangan.
+Analisis mencakup proses akuisisi data, data profiling, data cleaning, Exploratory Data Analysis (EDA), visualisasi, pemodelan regresi, serta evaluasi performa model.
 
----
+Pemodelan menggunakan data indikator tahun sebelumnya (*lag-1*) untuk memprediksi pertumbuhan GDP pada tahun berikutnya.
 
-## Tujuan Penelitian
+## 2. Tujuan Penelitian
 
-Penelitian ini bertujuan untuk:
+1. Menganalisis perkembangan pertumbuhan ekonomi negara selama periode 2015â€“2024.
+2. Mengidentifikasi negara dengan pertumbuhan ekonomi relatif tinggi dan rendah.
+3. Menganalisis hubungan GDP per capita, pengangguran, penggunaan internet, populasi, dan investasi asing dengan pertumbuhan ekonomi.
+4. Membangun model regresi untuk memprediksi pertumbuhan ekonomi.
+5. Mengevaluasi performa model menggunakan MAE, RMSE, dan RÂ².
+6. Menginterpretasikan hasil analisis beserta keterbatasannya.
 
-1. Menganalisis perkembangan pertumbuhan ekonomi negara berdasarkan data World Development Indicators.
-2. Menganalisis hubungan antara GDP per capita dengan pertumbuhan ekonomi.
-3. Menganalisis hubungan antara tingkat pengangguran dengan pertumbuhan ekonomi.
-4. Menganalisis hubungan antara penggunaan internet dan indikator pendidikan dengan pertumbuhan ekonomi.
-5. Membangun model untuk mengetahui kemampuan beberapa indikator pembangunan dalam menjelaskan pertumbuhan ekonomi.
-6. Mengelompokkan negara berdasarkan karakteristik indikator pembangunan yang dimiliki.
+## 3. Dataset
 
----
-
-## Pertanyaan Analitik
-
-Pertanyaan analitik yang digunakan dalam penelitian ini adalah:
-
-1. Bagaimana perkembangan pertumbuhan ekonomi negara selama periode penelitian?
-2. Negara mana yang memiliki pertumbuhan ekonomi relatif tinggi dan rendah?
-3. Apakah GDP per capita memiliki hubungan dengan pertumbuhan ekonomi?
-4. Apakah tingkat pengangguran memiliki hubungan dengan pertumbuhan ekonomi?
-5. Apakah penggunaan internet dan pendidikan memiliki hubungan dengan pertumbuhan ekonomi?
-6. Seberapa baik indikator pembangunan dapat menjelaskan variasi pertumbuhan ekonomi?
-7. Apakah negara-negara dapat dikelompokkan berdasarkan karakteristik ekonominya?
-
----
-
-## Dataset
-
-### World Development Indicators (WDI)
-
+**Nama dataset:** World Development Indicators (WDI)
 **Penerbit:** World Bank
+**Periode penelitian:** 2015â€“2024
+**Frekuensi:** Tahunan
+**Cakupan:** Negara-negara dan wilayah yang tersedia pada sumber WDI
+**Tanggal akuisisi:** 28 November 2026
 
-**Nama Dataset:** World Development Indicators
+Sumber dataset:
 
-**Periode Data:** 1960–2025
+- [World Bank Data Catalog â€“ WDI](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators)
+- [World Bank Indicators API](https://api.worldbank.org/v2/country/all/indicator/)
 
-**Periodicitas:** Tahunan
+### Variabel penelitian
 
-**Cakupan:** Lebih dari 200 negara dan wilayah
+| Variabel | Kode indikator World Bank |
+|---|---|
+| GDP Growth | NY.GDP.MKTP.KD.ZG |
+| GDP per Capita | NY.GDP.PCAP.CD |
+| Unemployment | SL.UEM.TOTL.ZS |
+| Internet Users | IT.NET.USER.ZS |
+| Population | SP.POP.TOTL |
+| Foreign Direct Investment (FDI) | BX.KLT.DINV.WD.GD.ZS |
 
-**Jumlah Indikator:** Lebih dari 1.500 indikator
+**Variabel target:** GDP Growth (Annual %).
 
-**Lisensi Dataset:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+## 4. Ringkasan Data
 
-**Tanggal Akses:** 6 September 2026
+Hasil akuisisi dan preprocessing menghasilkan ringkasan berikut:
 
-**Sumber Dataset:**
+| Keterangan | Jumlah |
+|---|---:|
+| Indikator yang dikumpulkan | 6 |
+| Periode data | 2015â€“2024 |
+| Data mentah per indikator | 2.660 |
+| Data negara per indikator setelah filtering | 2.610 |
+| Negara/wilayah individual | 261 |
+| Agregat yang dikeluarkan per indikator | 50 |
+| Observasi pada dataset hasil cleaning | 2.610 |
+| Observasi pada dataset lengkap (*complete cases*) | 1.967 |
+| Observasi untuk pemodelan regresi | 2.270 |
+| Negara pada dataset pemodelan | 255 |
 
-https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators
+Dataset hasil cleaning tetap mempertahankan observasi yang memiliki nilai kosong. Sementara itu, dataset *complete cases* hanya berisi observasi yang lengkap pada seluruh indikator.
 
-Dataset WDI digunakan sebagai sumber utama untuk analisis pada proyek ini.
+Pada pemodelan regresi, missing value pada fitur ditangani menggunakan median imputation di dalam pipeline model. Nilai median dipelajari dari data training untuk menghindari kebocoran informasi.
 
----
+## 5. Metodologi
 
-## Variabel Utama
+Tahapan penelitian meliputi:
 
-Variabel yang direncanakan digunakan dalam penelitian meliputi:
+1. **Data Acquisition** â€” mengambil enam indikator WDI melalui World Bank API.
+2. **Data Profiling** â€” memeriksa struktur, tipe data, missing value, dan duplikasi.
+3. **Data Cleaning** â€” membersihkan data, mengeluarkan agregat, serta menggabungkan indikator berdasarkan negara dan tahun.
+4. **Exploratory Data Analysis** â€” melakukan statistik deskriptif, analisis korelasi, dan eksplorasi tren.
+5. **Data Preprocessing** â€” membuat fitur lag-1 untuk kebutuhan prediksi.
+6. **Regression Modeling** â€” membangun dan membandingkan Baseline, Linear Regression, dan Random Forest.
+7. **Model Evaluation** â€” mengevaluasi model menggunakan MAE, RMSE, dan RÂ².
+8. **Interpretation and Documentation** â€” menginterpretasikan hasil serta mendokumentasikan proses penelitian.
 
-| Variabel                  | Keterangan                                    |
-| ------------------------- | --------------------------------------------- |
-| GDP Growth                | Pertumbuhan GDP tahunan                       |
-| GDP per Capita            | GDP per kapita                                |
-| Unemployment              | Tingkat pengangguran                          |
-| Internet Users            | Persentase penduduk yang menggunakan internet |
-| Education                 | Indikator pendidikan                          |
-| Population                | Jumlah penduduk                               |
-| Foreign Direct Investment | Investasi langsung asing                      |
-| Trade                     | Indikator perdagangan                         |
+### Pemodelan regresi
 
-### Variabel Target
+Target prediksi adalah GDP Growth pada tahun berikutnya menggunakan lima fitur dari tahun sebelumnya:
 
-Variabel target utama dalam penelitian ini adalah:
+- GDP per Capita
+- Unemployment
+- Internet Users
+- Population
+- FDI
 
-**GDP Growth (Annual %)**
+Fitur lag-1 dibentuk berdasarkan negara dan urutan tahun. Hanya pasangan tahun berurutan yang digunakan agar data tahun sebelumnya benar-benar sesuai dengan tahun target.
 
-Kode indikator World Bank:
+Pembagian dataset berdasarkan tahun target:
 
-`NY.GDP.MKTP.KD.ZG`
+| Dataset | Periode | Observasi |
+|---|---|---:|
+| Training | 2016â€“2020 | 1.271 |
+| Validation | 2021â€“2022 | 507 |
+| Testing | 2023â€“2024 | 492 |
 
-Variabel tersebut digunakan untuk merepresentasikan pertumbuhan ekonomi suatu negara.
+Model yang dievaluasi:
 
----
+- **Baseline:** menggunakan median GDP Growth sebagai prediksi.
+- **Linear Regression:** menggunakan median imputation, StandardScaler, dan LinearRegression.
+- **Random Forest:** menggunakan 300 estimators, max_depth 6, min_samples_leaf 5, dan random_state 42.
 
-## Unit Analisis
+Pemilihan model machine learning dilakukan berdasarkan MAE terendah pada validation set. Linear Regression terpilih sebagai model machine learning terbaik berdasarkan kriteria tersebut.
 
-Unit analisis penelitian adalah:
+Setelah pemilihan model, Linear Regression dilatih kembali menggunakan gabungan data training dan validation sebelum dievaluasi pada testing set.
 
-**Negara/wilayah pada setiap tahun pengamatan.**
+Untuk evaluasi baseline, median target training digunakan pada validation, sedangkan median gabungan training dan validation digunakan pada testing.
 
-Setiap observasi merupakan kombinasi antara suatu negara/wilayah dan tahun tertentu.
+## 6. Hasil Analisis
 
-Contoh:
+### Exploratory Data Analysis
+
+Beberapa hasil utama EDA:
+
+- Rata-rata GDP Growth sebesar 2,70%.
+- Median GDP Growth sebesar 3,13%.
+- Pertumbuhan GDP rata-rata mengalami penurunan pada 2020 menjadi -4,95%.
+- Pada 2021 terjadi pemulihan dengan rata-rata pertumbuhan sebesar 5,74%.
+- Korelasi Pearson antara GDP Growth dan masing-masing indikator relatif lemah pada analisis tahun yang sama.
+
+Korelasi tersebut bersifat deskriptif dan tidak menunjukkan hubungan sebab-akibat. Analisis korelasi EDA menggunakan indikator pada tahun yang sama, berbeda dengan pemodelan regresi yang menggunakan fitur lag-1.
+
+### Hasil evaluasi model
+
+**Validation set**
+
+| Model | MAE | RMSE | RÂ² |
+|---|---:|---:|---:|
+| Baseline | 4,1238 | 6,4599 | -0,1906 |
+| Linear Regression | 5,2135 | 7,4037 | -0,5640 |
+| Random Forest | 5,4505 | 7,7445 | -0,7112 |
+
+**Testing set**
+
+| Model | MAE | RMSE | RÂ² |
+|---|---:|---:|---:|
+| Baseline | 2,4557 | 5,3537 | -0,0018 |
+| Linear Regression | 2,5090 | 5,4191 | -0,0264 |
+
+### Interpretasi hasil
+
+Hasil validation menunjukkan bahwa Linear Regression memiliki MAE lebih rendah dibandingkan Random Forest di antara model machine learning yang diuji. Namun, keduanya belum mampu mengungguli Baseline.
+
+Pada testing set, Baseline juga memiliki performa sedikit lebih baik dibandingkan Linear Regression.
+
+Nilai RÂ² yang negatif menunjukkan bahwa model memiliki performa lebih buruk dibandingkan pendekatan prediksi menggunakan rata-rata nilai aktual pada testing set sebagai pembanding RÂ².
+
+Hal ini menunjukkan bahwa lima indikator yang digunakan belum cukup untuk menghasilkan prediksi pertumbuhan ekonomi yang akurat.
+
+Pertumbuhan ekonomi dapat dipengaruhi oleh berbagai faktor lain, seperti inflasi, kebijakan pemerintah, perdagangan internasional, kondisi politik, dan krisis ekonomi.
+
+Hasil penelitian ini merupakan analisis statistik dan prediktif, bukan pembuktian hubungan kausal.
+
+## 7. Keterbatasan Penelitian
+
+1. Ketersediaan data berbeda antarnegara dan tahun.
+2. Beberapa indikator memiliki missing value.
+3. Karakteristik ekonomi setiap negara berbeda.
+4. Variabel yang digunakan belum mencakup seluruh faktor yang memengaruhi pertumbuhan ekonomi.
+5. Performa model regresi belum mengungguli Baseline pada testing set.
+6. Hasil korelasi tidak dapat digunakan untuk menyimpulkan hubungan sebab-akibat.
+
+## 8. Struktur Repository
+
+Repository GitHub menggunakan folder `project-big-data/` sebagai lokasi penyimpanan kode, data, dokumentasi, dan hasil analisis.
 
 ```text
-Indonesia - 2020
-Indonesia - 2021
-Malaysia - 2020
-Malaysia - 2021
+project-big-data-kelompok-10/
+â”‚
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ README.md
+â”œâ”€â”€ LICENSE
+â”‚
+â””â”€â”€ project-big-data/
+    â”œâ”€â”€ requirements.txt
+    â”‚
+    â”œâ”€â”€ data/
+    â”‚   â”œâ”€â”€ raw/
+    â”‚   â”‚   â””â”€â”€ world_bank_wdi/
+    â”‚   â””â”€â”€ processed/
+    â”‚
+    â”œâ”€â”€ docs/
+    â”‚   â”œâ”€â”€ milestone/
+    â”‚   â”‚   â”œâ”€â”€ tugas-1/
+    â”‚   â”‚   â””â”€â”€ tugas-2/
+    â”‚   â”œâ”€â”€ milestones/
+    â”‚   â”‚   â””â”€â”€ tugas-3/
+    â”‚   â”‚       â””â”€â”€ laporan/
+    â”‚   â””â”€â”€ reproducibility-test.md
+    â”‚
+    â”œâ”€â”€ notebooks/
+    â”‚
+    â”œâ”€â”€ results/
+    â”‚   â”œâ”€â”€ figures/
+    â”‚   â””â”€â”€ tables/
+    â”‚
+    â””â”€â”€ src/
+        â”œâ”€â”€ data_collection/
+        â”‚   â””â”€â”€ 01_acquisition.py
+        â””â”€â”€ analysis/
+            â”œâ”€â”€ 02_data_profiling.py
+            â”œâ”€â”€ 03_data_cleaning.py
+            â”œâ”€â”€ 04_eda.py
+            â””â”€â”€ 05_regression_model.py
 ```
 
----
+Keterangan:
 
-## Metodologi
+- `.gitignore` mengatur file dan folder yang tidak perlu dimasukkan ke repository, termasuk virtual environment.
+- `requirements.txt` berisi dependensi Python yang diperlukan proyek.
+- `data/raw/` menyimpan data mentah hasil akuisisi.
+- `data/processed/` menyimpan data hasil preprocessing.
+- `docs/` menyimpan dokumentasi setiap tahapan tugas dan laporan pengujian reproduksibilitas.
+- `notebooks/` disediakan untuk notebook eksperimen dan saat ini belum berisi file.
+- `results/figures/` menyimpan grafik hasil analisis.
+- `results/tables/` menyimpan tabel dan metrik hasil analisis.
+- `src/data_collection/` menyimpan script akuisisi data.
+- `src/analysis/` menyimpan script profiling, cleaning, EDA, dan pemodelan regresi.
 
-Tahapan analisis yang digunakan dalam proyek ini meliputi:
+Folder `src/preprosessing/` dan `src/visualization/` saat ini masih kosong. Proses preprocessing dan visualisasi utama dijalankan melalui script yang tersedia di folder `src/analysis/`.
+## 9. Cara Menjalankan Program
 
-1. Pengumpulan data
-2. Data cleaning
-3. Data preprocessing
-4. Exploratory Data Analysis (EDA)
-5. Analisis statistik deskriptif
-6. Visualisasi data
-7. Analisis korelasi
-8. Regresi linear
-9. K-Means clustering
-10. Evaluasi model
-11. Interpretasi hasil
-12. Dokumentasi dan pelaporan
+### Persyaratan
 
----
+- Python 3.14.0 atau versi yang kompatibel dengan dependensi proyek.
+- pip.
+- Koneksi internet untuk proses akuisisi data.
 
-## Analisis Deskriptif
+### Persiapan lingkungan
 
-Analisis deskriptif digunakan untuk memahami karakteristik dasar dataset.
+Buka terminal pada root repository, yaitu folder yang berisi `README.md` dan `.gitignore`.
 
-Statistik yang digunakan meliputi:
+Buat virtual environment:
 
-* Mean
-* Median
-* Minimum
-* Maksimum
-* Standar deviasi
-* Kuartil
-* Jumlah observasi
-* Jumlah missing value
+```powershell
+python -m venv .venv
+```
 
----
+Aktifkan virtual environment:
 
-## Visualisasi
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 
-Visualisasi yang direncanakan meliputi:
+Jika PowerShell memblokir aktivasi, jalankan:
 
-* Line chart untuk melihat perkembangan pertumbuhan ekonomi dari waktu ke waktu.
-* Bar chart untuk membandingkan pertumbuhan ekonomi antarnegara.
-* Scatter plot untuk melihat hubungan antarvariabel.
-* Heatmap untuk melihat korelasi antarvariabel.
-* Boxplot untuk melihat distribusi dan outlier.
-* Visualisasi hasil clustering untuk melihat kelompok negara berdasarkan karakteristik indikator pembangunan.
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
 
----
+Kemudian aktifkan kembali virtual environment.
 
-## Metode Analisis Lanjutan
+Instal seluruh dependensi:
 
-### Korelasi
+```powershell
+pip install -r .\project-big-data\requirements.txt
+```
 
-Analisis korelasi digunakan untuk mengetahui arah dan kekuatan hubungan antara pertumbuhan ekonomi dengan indikator pembangunan lainnya.
+### Menjalankan program
 
-### Regresi Linear
+Jalankan script berikut dari root repository sesuai urutan tahapan penelitian:
 
-Regresi linear digunakan untuk mengetahui hubungan beberapa indikator pembangunan terhadap GDP Growth.
+```powershell
+python .\project-big-data\src\data_collection\01_acquisition.py
+python .\project-big-data\src\analysis\02_data_profiling.py
+python .\project-big-data\src\analysis\03_data_cleaning.py
+python .\project-big-data\src\analysis\04_eda.py
+python .\project-big-data\src\analysis\05_regression_model.py
+```
 
-Model yang direncanakan:
+Catatan:
+
+- Jalankan script sesuai urutan tahapan penelitian.
+- Proses akuisisi membutuhkan koneksi internet.
+- Script analisis menggunakan data yang tersedia pada folder proyek.
+- Hasil preprocessing disimpan di `project-big-data/data/processed/`.
+- Tabel dan visualisasi disimpan di `project-big-data/results/`.
+
+## 10. Dokumentasi dan Artefak Penelitian
+
+Dokumentasi setiap tahap penelitian disimpan di:
 
 ```text
-GDP Growth =
-β0 + β1(GDP per Capita)
-+ β2(Unemployment)
-+ β3(Internet Users)
-+ β4(Education)
-+ ε
+project-big-data/docs/
 ```
 
-### K-Means Clustering
-
-K-Means digunakan untuk mengelompokkan negara berdasarkan kemiripan karakteristik indikator pembangunan.
-
-Sebelum proses clustering, data akan melalui proses standardisasi agar perbedaan skala antarvariabel tidak memengaruhi hasil pengelompokan secara berlebihan.
-
----
-
-## Evaluasi Model
-
-Untuk model regresi, metrik evaluasi yang digunakan adalah:
-
-* **Mean Absolute Error (MAE)**
-* **Root Mean Squared Error (RMSE)**
-* **R-Squared (R²)**
-
-Untuk evaluasi clustering digunakan:
-
-* **Silhouette Score**
-
-Sebagai baseline model prediksi digunakan **Mean Baseline**, yaitu menggunakan nilai rata-rata GDP Growth dari data training sebagai prediksi.
-
----
-
-## Potensi Bias dan Keterbatasan
-
-Beberapa potensi bias dan keterbatasan dataset yang perlu diperhatikan antara lain:
-
-1. Kualitas dan kelengkapan data dapat berbeda antarnegara.
-2. Beberapa indikator memiliki missing value pada negara atau tahun tertentu.
-3. Metode pengumpulan data dapat berbeda antarnegara.
-4. Dataset dapat mengalami pembaruan atau revisi.
-5. Outlier pada indikator tertentu dapat memengaruhi hasil analisis.
-6. Hubungan statistik antarvariabel tidak secara otomatis menunjukkan hubungan sebab-akibat.
-
-Oleh karena itu, hasil analisis akan diinterpretasikan secara hati-hati dan disertai dokumentasi mengenai proses preprocessing yang dilakukan.
-
----
-
-## Struktur Direktori
+Hasil analisis disimpan di:
 
 ```text
-project-big-data/
-│
-├── README.md
-├── LICENSE
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── docs/
-│   └── milestones/
-│       └── tugas-1/
-│           ├── proposal.pdf
-│           └── data-card.md
-│
-├── notebooks/
-│   ├── 01-data-exploration.ipynb
-│   ├── 02-data-cleaning.ipynb
-│   └── 03-analysis.ipynb
-│
-├── src/
-│   ├── data_collection/
-│   ├── preprocessing/
-│   ├── analysis/
-│   └── visualization/
-│
-└── results/
-    ├── figures/
-    └── tables/
+project-big-data/results/
 ```
 
----
+Artefak utama meliputi:
 
-## Dokumentasi Tugas
+- Dataset mentah dan hasil preprocessing.
+- Data dictionary dan ringkasan cleaning.
+- Tabel statistik deskriptif dan korelasi.
+- Metrik evaluasi model.
+- Data prediksi dan ringkasan residual.
+- Visualisasi EDA dan evaluasi regresi.
+- Dokumentasi metode dan eksperimen.
+- Laporan pengujian reproduksibilitas.
 
-Dokumentasi setiap milestone proyek disimpan pada direktori:
+## 11. Reproduksibilitas
+
+Penelitian menggunakan data yang diambil dari World Bank API dengan parameter akuisisi yang dicatat dalam:
 
 ```text
-docs/milestones/
+project-big-data/data/raw/world_bank_wdi/acquisition_manifest.json
 ```
 
-Untuk Tugas 1:
+Informasi checksum data tersedia pada:
 
 ```text
-docs/milestones/tugas-1/
+project-big-data/data/raw/world_bank_wdi/checksums.sha256
 ```
 
-File yang disimpan meliputi:
+Pengujian reproduksibilitas mandiri telah dilakukan menggunakan virtual environment baru pada Windows dengan Python 3.14.0. Seluruh dependensi berhasil diinstal dan script profiling, cleaning, EDA, serta regresi berhasil dijalankan.
+
+Hasil pengujian mandiri dicatat dalam:
 
 ```text
-proposal.pdf
-data-card.md
+project-big-data/docs/reproducibility-test.md
 ```
 
----
+Pengujian independen oleh anggota kelompok yang bukan penulis utama kode masih perlu dilakukan untuk memenuhi persyaratan reproduksibilitas Tugas 4.
 
-## Anggota Kelompok
+## 12. Data dan Code Availability
 
-| No. | Nama             |      NIM      | Peran                 |
-| --- | ---------------- | ------------- | --------------------- |
-| 1   |   Haykal Ilyas   | 2410631250012 | Project Coordinator   |
-| 2   |   Haykal Ilyas   | 2410631250012 | Data Collection       |
-| 3   |   Haykal Ilyas   | 2410631250012 | Data Cleaning         |
-| 4   | M hanif abdillah | 2410631250099 | Data Analysis         |
-| 5   | M hanif abdillah | 2410631250099 | Visualization         |
-| 6   | M hanif abdillah | 2410631250099 | Modeling & Evaluation |
+Data penelitian bersumber dari World Development Indicators yang diterbitkan oleh World Bank.
 
+Kode program, data yang digunakan, dokumentasi, tabel, dan visualisasi penelitian tersedia pada repository GitHub:
 
----
+**Repository:**
 
-## Pembagian Tugas
+https://github.com/haykalilyas972/project-big-data-kelompok-10
 
-Pembagian tugas kelompok dilakukan berdasarkan beberapa bagian utama proyek:
+## 13. Anggota Kelompok dan Kontribusi
 
-* Project Coordinator: koordinasi proyek dan dokumentasi.
-* Data Collection: pengumpulan dan dokumentasi dataset.
-* Data Cleaning: preprocessing dan penanganan missing value.
-* Data Analysis: analisis statistik dan korelasi.
-* Visualization: pembuatan visualisasi.
-* Modeling & Evaluation: pemodelan, evaluasi, dan interpretasi hasil.
+Daftar anggota dan kontribusi penelitian dicantumkan berdasarkan pembagian tugas serta kontribusi aktual masing-masing anggota kelompok.
 
-Pembagian tugas dapat disesuaikan berdasarkan kebutuhan dan kontribusi aktual masing-masing anggota.
+## 14. Lisensi
 
----
+Kode program dalam proyek ini menggunakan **MIT License**.
 
-## Lisensi
+Dataset World Development Indicators merupakan data yang diterbitkan oleh World Bank. Penggunaan dan atribusinya mengikuti ketentuan yang berlaku pada sumber data.
 
-Kode dan program yang dikembangkan dalam proyek ini menggunakan **MIT License**.
+## 15. Referensi
 
-Dataset **World Development Indicators (WDI)** merupakan data dari World Bank dan penggunaannya mengikuti ketentuan lisensi serta atribusi yang berlaku pada dataset tersebut.
-
-Untuk informasi lebih lanjut mengenai dataset:
-
-https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators
+1. World Bank. *World Development Indicators*. https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators
+2. Chu, J., & Qureshi, S. (2022). *Comparing out-of-sample performance of machine learning methods to forecast U.S. GDP growth*. Computational Economics. https://doi.org/10.1007/s10614-022-10312-z
+3. International Monetary Fund. (2025). *GDP Nowcasting Performance of Traditional Econometric Models vs Machine-Learning Algorithms: Simulation and Case Studies*. IMF Working Paper 2025/252. https://www.elibrary.imf.org/view/journals/001/2025/252/article-A001-en.xml
 
 ---
 
-## Sumber
-
-World Bank. *World Development Indicators.*
-
-World Bank Data Catalog:
-
-https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators
-
----
-
-## Milestone
-
-### Tugas 1 — Fondasi Penelitian dan Persetujuan Dataset
-
-Status: **In Progress**
-
-Dokumen Tugas 1:
-
-```text
-docs/milestones/tugas-1/
-├── proposal.pdf
-└── data-card.md
-```
-
-Release/Tag:
-
-```text
-tugas-1
-```
-
----
-
-## Catatan Reproduksibilitas
-
-Dataset yang digunakan dalam penelitian dapat diperbarui oleh penerbit. Oleh karena itu, penelitian mencatat tanggal akses dataset untuk menjaga keterlacakan sumber data.
-
-**Tanggal akses dataset:** 6 September 2026
-
-Setiap perubahan penting terhadap kode, data preprocessing, analisis, dan dokumentasi akan dicatat melalui commit pada repository GitHub.
+**Status Proyek:** Integrasi dan finalisasi Tugas 1â€“3 untuk penyusunan proyek akhir Tugas 4.

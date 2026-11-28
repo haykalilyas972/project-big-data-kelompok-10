@@ -1,0 +1,10 @@
+{
+  "source": "World Bank Country API",
+  "api_url": "https://api.worldbank.org/v2/country",
+  "retrieved_at": "2026-11-28T12:04:43.728875+00:00",
+  "total_records": 296,
+  "aggregate_entities": 79,
+  "individual_entities": 217,
+  "snapshot_file": "country_metadata_snapshot.json",
+  "sha256": "97f620b57acea878945d23af9174a1b06af5c9ee7717b7456f8b64a147dcbbd0"
+}

@@ -13,6 +13,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 RAW_FOLDER = PROJECT_ROOT / "data" / "raw" / "world_bank_wdi"
 PROCESSED_FOLDER = PROJECT_ROOT / "data" / "processed"
 
+METADATA_PATH = RAW_FOLDER / "country_metadata_snapshot.json"
+
 PROCESSED_FOLDER.mkdir(parents=True, exist_ok=True)
 
 
@@ -31,12 +33,70 @@ INDICATORS = {
 
 
 # ==========================================
-# 3. MEMBACA DATA JSON
+# 3. MEMBACA METADATA WORLD BANK
+# ==========================================
+
+def load_country_metadata():
+
+    print("Membaca metadata negara World Bank...")
+
+    if not METADATA_PATH.exists():
+        raise FileNotFoundError(
+            f"Snapshot metadata tidak ditemukan: {METADATA_PATH}"
+        )
+
+    with open(METADATA_PATH, "r", encoding="utf-8") as file:
+        metadata = json.load(file)
+
+    countries = metadata.get("countries")
+
+    if not isinstance(countries, list) or not countries:
+        raise ValueError(
+            "Data countries dalam snapshot metadata kosong atau tidak valid."
+        )
+
+    metadata_map = {}
+
+    for item in countries:
+
+        code = item.get("id")
+        region = item.get("region")
+
+        if not code or not isinstance(region, dict):
+            raise ValueError(
+                "Struktur metadata negara tidak lengkap."
+            )
+
+        if code in metadata_map:
+            raise ValueError(
+                f"Kode metadata duplikat: {code}"
+            )
+
+        metadata_map[code] = {
+            "country": item.get("name"),
+            "region_id": region.get("id"),
+            "region_name": region.get("value")
+        }
+
+    aggregate_count = sum(
+        1
+        for item in metadata_map.values()
+        if item["region_id"] == "NA"
+    )
+
+    print(f"Total metadata: {len(metadata_map)}")
+    print(f"Entitas agregat metadata: {aggregate_count}")
+
+    return metadata_map
+
+
+# ==========================================
+# 4. MEMBACA DATA JSON
 # ==========================================
 
 def load_indicator(indicator_name, indicator_code):
 
-    print(f"Membaca data: {indicator_name}")
+    print(f"\nMembaca data: {indicator_name}")
 
     file_pattern = f"{indicator_code}_page_*.json"
     files = sorted(RAW_FOLDER.glob(file_pattern))
@@ -67,14 +127,12 @@ def load_indicator(indicator_name, indicator_code):
             f"Tidak ada data untuk {indicator_name}"
         )
 
-    # Mengambil nama negara atau wilayah
     df["country"] = df["country"].apply(
         lambda x: x.get("value")
         if isinstance(x, dict)
         else x
     )
 
-    # Membersihkan kode ISO3
     df["countryiso3code"] = (
         df["countryiso3code"]
         .astype("string")
@@ -82,26 +140,108 @@ def load_indicator(indicator_name, indicator_code):
         .str.upper()
     )
 
-    # Mengubah nilai indikator menjadi numerik
     df["value"] = pd.to_numeric(
         df["value"],
         errors="coerce"
     )
 
-    # Mengubah tahun menjadi numerik
     df["date"] = pd.to_numeric(
         df["date"],
         errors="coerce"
     )
 
-    # Menambahkan nama indikator
     df["indicator_name"] = indicator_name
 
     return df
 
 
 # ==========================================
-# 4. PROSES CLEANING DAN INTEGRATION
+# 5. KLASIFIKASI ENTITAS
+# ==========================================
+
+def classify_entities(df, metadata_map):
+
+    df = df.copy()
+
+    classifications = []
+
+    entity_types = []
+    region_ids = []
+    region_names = []
+    exclusion_reasons = []
+
+    for _, row in df.iterrows():
+
+        code = row["countryiso3code"]
+        country = row["country"]
+
+        if pd.isna(code) or not code:
+
+            entity_type = "invalid_iso3"
+            region_id = None
+            region_name = None
+            reason = "Kode ISO3 kosong"
+
+        elif not pd.Series([code]).str.fullmatch(
+            r"[A-Z]{3}",
+            na=False
+        ).iloc[0]:
+
+            entity_type = "invalid_iso3"
+            region_id = None
+            region_name = None
+            reason = "Format kode ISO3 tidak valid"
+
+        elif code not in metadata_map:
+
+            entity_type = "unmatched_metadata"
+            region_id = None
+            region_name = None
+            reason = "Kode tidak ditemukan dalam metadata World Bank"
+
+        else:
+
+            metadata = metadata_map[code]
+
+            region_id = metadata["region_id"]
+            region_name = metadata["region_name"]
+
+            if region_id == "NA":
+
+                entity_type = "aggregate"
+                reason = "Region World Bank diklasifikasikan sebagai Aggregates"
+
+            else:
+
+                entity_type = "individual_entity"
+                reason = ""
+
+        entity_types.append(entity_type)
+        region_ids.append(region_id)
+        region_names.append(region_name)
+        exclusion_reasons.append(reason)
+
+        classifications.append({
+            "country": country,
+            "countryiso3code": code,
+            "entity_type": entity_type,
+            "region_id": region_id,
+            "region_name": region_name,
+            "exclusion_reason": reason
+        })
+
+    df["entity_type"] = entity_types
+    df["region_id"] = region_ids
+    df["region_name"] = region_names
+    df["exclusion_reason"] = exclusion_reasons
+
+    classification_df = pd.DataFrame(classifications)
+
+    return df, classification_df
+
+
+# ==========================================
+# 6. PROSES CLEANING DAN INTEGRATION
 # ==========================================
 
 def main():
@@ -110,13 +250,12 @@ def main():
     print("WORLD BANK WDI DATA CLEANING")
     print("====================================")
 
-    datasets = []
-    excluded_data = []
-    cleaning_summary = []
+    metadata_map = load_country_metadata()
 
-    # --------------------------------------
-    # Membaca dan memeriksa setiap indikator
-    # --------------------------------------
+    datasets = []
+    excluded_aggregates = []
+    classification_records = []
+    cleaning_summary = []
 
     for name, code in INDICATORS.items():
 
@@ -124,27 +263,35 @@ def main():
 
         total_before = len(df)
 
-        # Negara individual harus memiliki
-        # kode ISO3 tepat tiga karakter
-
-        valid_iso3 = (
-            df["countryiso3code"].notna()
-            & df["countryiso3code"].str.fullmatch(
-                r"[A-Z]{3}",
-                na=False
-            )
+        df, classification_df = classify_entities(
+            df,
+            metadata_map
         )
 
-        # Memisahkan data negara individual
-        # dan data agregat
+        classification_records.append(classification_df)
 
-        country_df = df[valid_iso3].copy()
-        aggregate_df = df[~valid_iso3].copy()
+        # Memisahkan entitas berdasarkan klasifikasi metadata
 
-        # Menyimpan data agregat yang dikeluarkan
+        country_df = df[
+            df["entity_type"] == "individual_entity"
+        ].copy()
+
+        aggregate_df = df[
+            df["entity_type"] == "aggregate"
+        ].copy()
+
+        invalid_df = df[
+            df["entity_type"].isin([
+                "invalid_iso3",
+                "unmatched_metadata"
+            ])
+        ].copy()
+
+        # Mengumpulkan data agregat yang dikeluarkan
+
         if not aggregate_df.empty:
 
-            excluded_data.append(
+            excluded_aggregates.append(
                 aggregate_df[
                     [
                         "country",
@@ -156,8 +303,7 @@ def main():
                 ]
             )
 
-        # Memastikan tidak ada duplikasi
-        # pada data negara individual
+        # Memeriksa duplikasi data individual
 
         duplicate_count = country_df.duplicated(
             subset=["countryiso3code", "date"]
@@ -166,11 +312,11 @@ def main():
         if duplicate_count > 0:
             raise ValueError(
                 f"Ditemukan {duplicate_count} duplikasi "
-                f"pada indikator {name}. "
-                "Periksa kembali data sumber."
+                f"pada indikator {name}."
             )
 
-        # Menyimpan kolom yang diperlukan
+        # Menyiapkan data indikator
+
         country_df = country_df[
             [
                 "country",
@@ -180,7 +326,6 @@ def main():
             ]
         ].copy()
 
-        # Mengganti nama kolom value
         country_df = country_df.rename(
             columns={"value": name}
         )
@@ -191,26 +336,25 @@ def main():
 
             "indicator": name,
             "records_before": total_before,
-            "individual_country_records": len(country_df),
+            "individual_entity_records": len(country_df),
             "excluded_aggregate_records": len(aggregate_df),
+            "excluded_invalid_iso3_records": len(invalid_df),
             "duplicate_records": int(duplicate_count)
 
         })
 
         print(
-            f"{name}: {len(country_df)} record negara individual, "
-            f"{len(aggregate_df)} record agregat dikeluarkan."
+            f"{name}: "
+            f"{len(country_df)} entitas individual, "
+            f"{len(aggregate_df)} agregat, "
+            f"{len(invalid_df)} kode tidak valid/tidak cocok."
         )
 
-
     # ======================================
-    # 5. MEMBANGUN DAFTAR NEGARA DAN TAHUN
+    # 7. MEMBANGUN DAFTAR NEGARA DAN TAHUN
     # ======================================
 
-    print("\nMenggabungkan data negara dan tahun...")
-
-    # Membuat daftar unik negara dan tahun
-    # dari seluruh indikator
+    print("\nMenggabungkan data entitas dan tahun...")
 
     key_datasets = []
 
@@ -236,7 +380,7 @@ def main():
     )
 
     # ======================================
-    # 6. MENGGABUNGKAN ENAM INDIKATOR
+    # 8. MENGGABUNGKAN ENAM INDIKATOR
     # ======================================
 
     print("Mengintegrasikan enam indikator...")
@@ -265,12 +409,10 @@ def main():
             validate="one_to_one"
         )
 
-    # Mengurutkan data
     master_data = master_data.sort_values(
         by=["country", "date"]
     ).reset_index(drop=True)
 
-    # Mengatur urutan kolom
     final_columns = [
         "country",
         "countryiso3code",
@@ -286,26 +428,21 @@ def main():
     master_data = master_data[final_columns]
 
     # ======================================
-    # 7. MENYIMPAN DATA HASIL CLEANING
+    # 9. MENYIMPAN DATA HASIL CLEANING
     # ======================================
 
-    cleaned_path = (
-        PROCESSED_FOLDER / "wdi_cleaned.csv"
-    )
-
     master_data.to_csv(
-        cleaned_path,
+        PROCESSED_FOLDER / "wdi_cleaned.csv",
         index=False
     )
 
     print("\nData hasil cleaning berhasil disimpan.")
 
-
     # ======================================
-    # 8. MEMERIKSA MISSING VALUES
+    # 10. MEMERIKSA MISSING VALUES
     # ======================================
 
-    print("Memeriksa missing values setelah penggabungan...")
+    print("Memeriksa missing values...")
 
     missing_summary = []
 
@@ -333,9 +470,8 @@ def main():
         index=False
     )
 
-
     # ======================================
-    # 9. MEMBUAT DATASET LENGKAP
+    # 11. MEMBUAT DATASET LENGKAP
     # ======================================
 
     print("Membuat dataset dengan data lengkap...")
@@ -346,26 +482,19 @@ def main():
         subset=indicator_columns
     ).copy()
 
-    complete_path = (
-        PROCESSED_FOLDER / "wdi_complete.csv"
-    )
-
     complete_data.to_csv(
-        complete_path,
+        PROCESSED_FOLDER / "wdi_complete.csv",
         index=False
     )
 
-
     # ======================================
-    # 10. MENYIMPAN DATA AGREGAT TERPISAH
+    # 12. MENYIMPAN DATA AGREGAT
     # ======================================
 
-    print("Menyimpan catatan data agregat...")
-
-    if excluded_data:
+    if excluded_aggregates:
 
         excluded_df = pd.concat(
-            excluded_data,
+            excluded_aggregates,
             ignore_index=True
         )
 
@@ -386,9 +515,30 @@ def main():
         index=False
     )
 
+    # ======================================
+    # 13. MENYIMPAN KLASIFIKASI ENTITAS
+    # ======================================
+
+    classification_df = pd.concat(
+        classification_records,
+        ignore_index=True
+    )
+
+    classification_df = classification_df.drop_duplicates(
+        subset=["country", "countryiso3code"]
+    )
+
+    classification_df = classification_df.sort_values(
+        by=["entity_type", "country"]
+    ).reset_index(drop=True)
+
+    classification_df.to_csv(
+        PROCESSED_FOLDER / "entity_classification.csv",
+        index=False
+    )
 
     # ======================================
-    # 11. MENYIMPAN RINGKASAN CLEANING
+    # 14. MENYIMPAN RINGKASAN CLEANING
     # ======================================
 
     summary_df = pd.DataFrame(cleaning_summary)
@@ -398,28 +548,24 @@ def main():
         index=False
     )
 
-
     # ======================================
-    # 12. MENAMPILKAN HASIL
+    # 15. MENAMPILKAN HASIL
     # ======================================
 
     print("\n====================================")
     print("HASIL DATA CLEANING")
     print("====================================")
 
-    print(
-        f"Total baris setelah cleaning: "
-        f"{len(master_data)}"
-    )
+    print(f"Total baris setelah cleaning: {len(master_data)}")
+    print(f"Total baris data lengkap: {len(complete_data)}")
+    print(f"Total agregat dikeluarkan: {len(excluded_df)}")
+
+    print("\nKLASIFIKASI ENTITAS:")
 
     print(
-        f"Total baris data lengkap: "
-        f"{len(complete_data)}"
-    )
-
-    print(
-        f"Total data agregat yang dikeluarkan: "
-        f"{len(excluded_df)}"
+        classification_df["entity_type"]
+        .value_counts(dropna=False)
+        .to_string()
     )
 
     print("\nRINGKASAN MISSING VALUES:")
@@ -436,7 +582,7 @@ def main():
 
 
 # ==========================================
-# 13. MENJALANKAN PROGRAM
+# 16. MENJALANKAN PROGRAM
 # ==========================================
 
 if __name__ == "__main__":

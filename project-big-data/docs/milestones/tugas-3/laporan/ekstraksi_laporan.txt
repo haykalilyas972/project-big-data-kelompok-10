@@ -1,0 +1,127 @@
+=== ISI DOKUMEN ===
+[P1] ANALISIS LANJUTAN, EVALUASI, DAN PENILAIAN RISIKO
+[P2] LAPORAN TUGAS 3
+[P4] Analisis Faktor-Faktor yang Berhubungan dengan Pertumbuhan Ekonomi Negara Berdasarkan World Development Indicators
+[P7] KELOMPOK 10
+[P8] Haykal Ilyas — 2410631250012 Muhammad Hanif Abdillah — 2410631250099
+[P10] MATA KULIAH PENGANTAR BIG DATA PROGRAM STUDI SISTEM INFORMASI FAKULTAS ILMU KOMPUTER
+[P11] UNIVERSITAS SINGAPERBANGSA KARAWANG 2026
+[P14] IDENTITAS DAN KONTRIBUSI
+[P15] Nama: Haykal Ilyas
+[P16] NIM: 2410631250012
+[P17] Kelompok: 10
+[P18] Anggota kelompok: Haykal Ilyas (2410631250012) Muhammad Hanif Abdillah (2410631250099)
+[P19] Repository: github.com/haykalilyas972/project-big-data-kelompok-10 Rilis: tugas-3
+[P20] Kontribusi pribadi: melakukan pengembangan eksperimen pemodelan regresi, menyusun fitur lag-1, menyiapkan pembagian data training-validation-testing berdasarkan waktu, membangun dan membandingkan baseline, Linear Regression, serta Random Forest, mengevaluasi metrik dan residual, menyusun visualisasi hasil, melakukan analisis risiko, dan menyusun dokumentasi metode serta hasil. Kegiatan pengujian dan peninjauan hasil kelompok dilakukan bersama anggota kelompok.
+[P21] BAB I. PENDAHULUAN
+[P22] Pertumbuhan ekonomi merupakan salah satu indikator yang digunakan untuk menggambarkan perkembangan aktivitas ekonomi suatu negara. Pertumbuhan tersebut dapat dipengaruhi oleh berbagai faktor, antara lain pendapatan per kapita, pengangguran, penggunaan internet, jumlah penduduk, dan investasi asing langsung. Analisis ini melanjutkan pengolahan data pada Tugas 2 dengan menerapkan metode regresi untuk menguji kemampuan indikator ekonomi tahun sebelumnya dalam memprediksi GDP Growth.
+[P23] Tujuan eksperimen adalah membandingkan performa model machine learning dengan pendekatan baseline, mengukur kemampuan generalisasi pada periode pengujian, menganalisis kesalahan prediksi, serta mengidentifikasi risiko penggunaan data dan model.
+[P24] Sumber data adalah World Development Indicators (WDI) dari World Bank. Dataset hasil Tugas 2 berisi 2.610 observasi dari 261 negara untuk periode 2015–2024. Setelah pembentukan fitur tahun sebelumnya dan penyaringan observasi yang memiliki target, data pemodelan terdiri dari 2.270 observasi dari 255 negara dengan target tahun 2016–2024.
+[P25] BAB II. METODE ANALITIK DAN RANCANGAN EKSPERIMEN
+[P26] Pendekatan Analitik
+[P27] Penelitian menggunakan regresi karena target GDP_Growth merupakan variabel numerik berupa persentase pertumbuhan ekonomi. Tiga pendekatan dibandingkan: baseline median, Linear Regression, dan Random Forest Regression.
+[P28] Target dan Fitur
+[P31] Seluruh prediktor menggunakan nilai tahun sebelumnya (lag-1). Sebagai contoh, indikator tahun 2015 digunakan untuk memprediksi GDP Growth tahun 2016. Pembentukan fitur dilakukan berdasarkan kode ISO3 negara dan urutan tahun; hanya pasangan tahun yang berurutan digunakan.
+[P33] Penanganan Data dan Pembagian Dataset
+[P34] Nilai fitur yang kosong ditangani menggunakan imputasi median di dalam pipeline. Median dipelajari dari data training sehingga informasi validation dan testing tidak digunakan saat proses imputasi. Dataset dibagi berdasarkan urutan waktu untuk mencegah kebocoran informasi masa depan.
+[P37] Baseline dan Parameter
+[P38] Baseline memprediksi nilai konstan berupa median GDP Growth pada data training. Linear Regression menggunakan imputasi median, standardisasi fitur, dan algoritma Linear Regression. Random Forest menggunakan 300 estimator, maximum depth 6, minimum samples leaf 5, dan random_state 42. Pemilihan model machine learning menggunakan MAE validation. Linear Regression dipilih karena MAE validation lebih rendah dibandingkan Random Forest, tetapi baseline tetap dipertahankan sebagai pembanding utama.
+[P39] Metrik Evaluasi
+[P40] MAE mengukur rata-rata kesalahan absolut; semakin rendah semakin baik. RMSE memberikan penalti lebih besar pada kesalahan yang besar; semakin rendah semakin baik. R² mengukur kemampuan model menjelaskan variasi target; nilai yang lebih tinggi menunjukkan hasil lebih baik. Nilai R² negatif berarti performa model lebih buruk daripada prediktor konstan berbasis rata-rata target pada evaluasi tersebut.
+[P42] BAB III. HASIL DAN EVALUASI MODEL
+[P43] Hasil Validation
+[P46] Pada validation, Linear Regression merupakan model machine learning dengan MAE terendah (5,2135), sedikit lebih baik daripada Random Forest (5,4505). Namun, baseline memperoleh MAE 4,1238 sehingga tetap lebih baik daripada kedua model machine learning. R² seluruh pendekatan bernilai negatif pada periode validation.
+[P47] Hasil Testing
+[P50] Pada testing periode 2023–2024, baseline memperoleh MAE 2,4557 dan RMSE 5,3537. Linear Regression memperoleh MAE 2,5090 dan RMSE 5,4191. Dengan demikian baseline masih lebih baik pada kedua metrik kesalahan. R² Linear Regression sebesar -0,0264 menunjukkan model belum memberikan kemampuan penjelasan variasi yang lebih baik daripada prediksi sederhana berbasis rata-rata target.
+[P51] Visualisasi Aktual dan Prediksi
+[P53] Gambar 1. Perbandingan nilai GDP Growth aktual dan prediksi pada data testing.
+[P56] Gambar 2. Hubungan residual dengan nilai prediksi pada data testing.
+[P58] Visualisasi aktual dan prediksi memperlihatkan nilai prediksi yang cenderung terkonsentrasi di sekitar kisaran tengah, sedangkan nilai aktual memiliki rentang yang lebih lebar. Hal ini menunjukkan kesulitan model dalam menangkap nilai pertumbuhan ekonomi yang sangat tinggi atau sangat rendah. Pada grafik residual terhadap prediksi, sebaran residual masih lebar dan terdapat beberapa pengamatan dengan kesalahan besar.
+[P59] Distribusi Residual
+[P61] Gambar 3. Distribusi residual Linear Regression pada data testing.
+[P63] Residual dihitung sebagai nilai aktual dikurangi nilai prediksi. Residual positif berarti model memprediksi terlalu rendah (underprediction), sedangkan residual negatif berarti model memprediksi terlalu tinggi (overprediction). Rata-rata residual sebesar 0,9645 dengan simpangan baku 5,3380. Rentang residual dari -31,8722 hingga 73,3251 memperlihatkan adanya beberapa kesalahan ekstrem. Median residual sebesar 0,8955.
+[P64] Analisis Kesalahan per Tahun
+[P68] Gambar 4. MAE model Linear Regression berdasarkan tahun pengujian.
+[P70] MAE pada tahun 2023 sebesar 2,6704 dengan 248 observasi, sedangkan pada 2024 sebesar 2,3449 dengan 244 observasi. Kesalahan rata-rata pada 2023 lebih tinggi dibandingkan 2024. Karena periode testing hanya dua tahun, perbedaan tersebut belum cukup untuk menjelaskan penyebab perubahan performa secara umum.
+[P72] BAB IV. PEMBAHASAN DAN PERBANDINGAN PENELITIAN
+[P73] Interpretasi Hasil
+[P74] Hasil eksperimen memperlihatkan bahwa lima indikator ekonomi tahun sebelumnya belum cukup untuk menghasilkan prediksi GDP Growth yang lebih baik daripada baseline median. Salah satu kemungkinan penyebabnya adalah pertumbuhan ekonomi dipengaruhi banyak faktor yang tidak tercakup dalam fitur, seperti inflasi, kebijakan pemerintah, perdagangan internasional, kondisi politik, dan krisis global. Selain itu, hubungan antarindikator dapat berbeda pada setiap negara.
+[P75] Hasil ini menegaskan bahwa penggunaan machine learning tidak otomatis meningkatkan akurasi. Baseline merupakan pembanding penting untuk memastikan bahwa model yang lebih kompleks benar-benar memberikan nilai tambah. Eksperimen ini bersifat prediktif dan tidak dapat digunakan untuk menyimpulkan hubungan sebab-akibat.
+[P76] Perbandingan dengan Penelitian Terdahulu
+[P77] Chu dan Qureshi (2023) membandingkan sejumlah metode machine learning dan deep learning untuk memprediksi pertumbuhan GDP Amerika Serikat. Hasil mereka menunjukkan bahwa performa bergantung pada cakupan dan kualitas prediktor serta horizon peramalan. Model dengan prediktor frekuensi tinggi yang kuat dapat mengungguli model yang lebih kompleks dengan banyak prediktor frekuensi rendah. Temuan tersebut relevan dengan eksperimen ini karena kualitas dan kelengkapan fitur dapat memengaruhi kemampuan prediksi.
+[P78] Akepanidtaworn dan Akepanidtaworn (2025) membandingkan model ekonometrika tradisional dengan algoritma machine learning untuk nowcasting GDP melalui simulasi dan enam studi kasus negara. Mereka melaporkan bahwa model ekonometrika tradisional cenderung unggul dalam banyak kasus, sementara Lasso dan Elastic Net menjadi metode machine learning yang relatif kuat. Penulis juga menjelaskan bahwa seri GDP yang relatif pendek dapat meningkatkan risiko overfitting pada model nonlinear yang kompleks.
+[P79] Hasil penelitian ini sejalan secara umum dengan pentingnya pembanding sederhana dan keterbatasan model kompleks, karena Linear Regression dan Random Forest tidak mengungguli baseline. Namun, hasil tidak dapat disamakan secara langsung: penelitian terdahulu menggunakan rancangan, frekuensi data, negara, fitur, dan metode evaluasi yang berbeda. Penelitian ini menggunakan data tahunan panel dari 255 negara, lima indikator lag-1, serta pemisahan waktu training-validation-testing.
+[P80] Implikasi
+[P81] Model yang diuji belum layak diposisikan sebagai alat prediksi ekonomi yang andal. Untuk pengembangan berikutnya, penelitian dapat menambahkan indikator yang relevan, menguji regularisasi seperti Ridge atau Lasso, melakukan evaluasi per kelompok negara, dan membandingkan strategi validasi yang tetap menjaga urutan waktu. Setiap pengembangan tetap perlu dibandingkan dengan baseline.
+[P82] BAB V. PENILAIAN RISIKO
+[P83] Privasi Data
+[P84] Data berasal dari World Development Indicators dan berisi indikator ekonomi tingkat negara-tahun, bukan data pribadi individu. Karena tidak memuat nama, alamat, identitas, atau informasi pribadi penduduk, risiko privasi dalam eksperimen ini tergolong rendah. Penggunaan data tetap harus mencantumkan sumber dan mengikuti ketentuan penggunaan data yang berlaku.
+[P85] Keamanan Data
+[P86] Risiko keamanan dapat muncul apabila repository memuat password, API key, token, atau kredensial lain. Mitigasi dilakukan dengan tidak memasukkan rahasia ke repository, menggunakan .gitignore untuk file konfigurasi sensitif, serta memeriksa isi file sebelum dipublikasikan.
+[P87] Bias Data
+[P89] Kelengkapan indikator berbeda antarnegara dan tahun. Negara dengan data yang lebih banyak dapat lebih terwakili, sedangkan negara dengan data kosong dapat kehilangan sebagian observasi. Karakteristik ekonomi yang berbeda juga dapat membuat pola mayoritas tidak cocok untuk semua negara. Imputasi median yang dipelajari hanya dari training membantu mencegah kebocoran data, tetapi tidak menghilangkan bias akibat data yang tidak lengkap.
+[P90] Fairness
+[P91] Tingkat kesalahan dapat berbeda antarnegara, terutama pada negara dengan karakteristik ekonomi ekstrem atau data terbatas. Oleh karena itu, hasil prediksi tidak boleh menjadi satu-satunya dasar untuk memberi penilaian bahwa suatu negara lebih baik atau lebih buruk. Evaluasi lanjutan perlu memeriksa performa pada kelompok negara yang berbeda.
+[P92] Potensi Penyalahgunaan dan Pihak Terdampak
+[P93] Prediksi dapat disalahartikan sebagai kepastian pertumbuhan ekonomi atau digunakan secara berlebihan dalam keputusan kebijakan maupun investasi. Pihak yang berpotensi terdampak meliputi peneliti dan mahasiswa, pembaca laporan, pengambil kebijakan, serta negara yang dianalisis. Mitigasinya adalah menyatakan bahwa prediksi merupakan estimasi, menyajikan metrik dan keterbatasan, serta tidak membuat klaim kausal dari hasil model.
+[P94] Risiko Residual
+[P97] Risiko residual bias, fairness, dan penyalahgunaan tetap perlu diperhatikan karena mitigasi tidak sepenuhnya menghilangkan kemungkinan kesalahan interpretasi.
+[P99] BAB VI. KESIMPULAN DAN KETERBATASAN
+[P100] Kesimpulan
+[P101] Eksperimen regresi dilakukan pada 2.270 observasi dari 255 negara dengan periode target 2016–2024. Lima indikator ekonomi tahun sebelumnya digunakan sebagai fitur untuk memprediksi GDP Growth. Data dibagi secara temporal menjadi training 2016–2020, validation 2021–2022, dan testing 2023–2024.
+[P102] Linear Regression merupakan model machine learning dengan MAE validation lebih rendah dibandingkan Random Forest. Akan tetapi, baseline median tetap memperoleh hasil terbaik pada validation dan testing. Pada testing, baseline menghasilkan MAE 2,4557 sedangkan Linear Regression 2,5090. Dengan demikian, model machine learning yang diuji belum menunjukkan peningkatan performa dibandingkan baseline.
+[P103] Analisis residual memperlihatkan adanya kesalahan ekstrem dan perbedaan MAE antarperiode pengujian. Penilaian risiko menunjukkan bahwa risiko privasi relatif rendah, tetapi bias data, fairness, keamanan repository, dan penyalahgunaan hasil tetap perlu diperhatikan. Model lebih tepat digunakan sebagai eksperimen akademik, bukan sebagai dasar tunggal pengambilan keputusan ekonomi.
+[P104] Keterbatasan
+[P105] Penelitian terbatas pada periode data 2015–2024 dan lima indikator ekonomi. Tidak semua indikator tersedia lengkap untuk setiap negara dan tahun. Model belum memasukkan faktor seperti inflasi, perdagangan internasional, kondisi politik, krisis global, dan kebijakan pemerintah. Pembagian temporal ini mengevaluasi prediksi untuk negara yang telah muncul dalam data historis, bukan generalisasi ke negara yang sepenuhnya baru. Selain itu, periode testing hanya dua tahun sehingga analisis perubahan performa antarwaktu masih terbatas.
+[P106] DAFTAR PUSTAKA
+[P107] Akepanidtaworn, K., & Akepanidtaworn, K. (2025). GDP Nowcasting Performance of Traditional Econometric Models vs Machine-Learning Algorithms: Simulation and Case Studies (IMF Working Paper No. 2025/252). International Monetary Fund. https://doi.org/10.5089/9798229033626.001.A001
+[P108] Chu, B., & Qureshi, S. (2023). Comparing out-of-sample performance of machine learning methods to forecast U.S. GDP growth.
+[P109] Computational Economics, 62(4), 1567–1609. https://doi.org/10.1007/s10614-022-10312-z
+[P110] World Bank. (2026). World Development Indicators. https://databank.worldbank.org/source/world-development-indicators
+[P112] LAMPIRAN. DOKUMENTASI VISUAL EVALUASI
+[P113] Lampiran ini menampilkan grafik yang dihasilkan langsung oleh script pemodelan pada repository kelompok.
+
+=== TABEL DOKUMEN ===
+
+[TABEL 1]
+Komponen | Variabel | Keterangan
+Target | GDP_Growth | Pertumbuhan ekonomi pada tahun target
+Fitur 1 | GDP_per_Capita_lag1 | GDP per kapita tahun sebelumnya
+Fitur 2 | Unemployment_lag1 | Tingkat pengangguran tahun sebelumnya
+Fitur 3 | Internet_Users_lag1 | Pengguna internet tahun sebelumnya
+Fitur 4 | Population_lag1 | Jumlah penduduk tahun sebelumnya
+Fitur 5 | FDI_lag1 | Foreign Direct Investment tahun sebelumnya
+
+[TABEL 2]
+Subset | Periode target | Observasi | Kegunaan
+Training | 2016–2020 | 1.271 | Melatih model dan menghitung median baseline
+Validation | 2021–2022 | 507 | Memilih model machine learning
+Testing | 2023–2024 | 492 | Evaluasi akhir pada data yang ditahan
+Total | 2016–2024 | 2.270 | Seluruh observasi pemodelan
+
+[TABEL 3]
+Model | MAE | RMSE | R²
+Baseline | 4.1238 | 6.4599 | -0.1906
+Linear Regression | 5.2135 | 7.4037 | -0.5640
+Random Forest | 5.4505 | 7.7445 | -0.7112
+
+[TABEL 4]
+Model | MAE | RMSE | R²
+Baseline | 2.4557 | 5.3537 | -0.0018
+Linear Regression | 2.5090 | 5.4191 | -0.0264
+
+[TABEL 5]
+Tahun | MAE | Mean Residual | Observasi
+2023 | 2.6704 | 1.0419 | 248
+
+[TABEL 6]
+Tahun | MAE | Mean Residual | Observasi
+2024 | 2.3449 | 0.8858 | 244
+
+[TABEL 7]
+Risiko | Tingkat | Keterangan
+Privasi data | Rendah | Menggunakan indikator ekonomi tingkat negara
+Keamanan data | Rendah–Sedang | Bergantung pada pengelolaan repository dan kredensial
+Bias data | Sedang | Kelengkapan data dan karakteristik negara berbeda
+Fairness | Sedang | Kesalahan prediksi berpotensi berbeda antarnegara
+Penyalahgunaan hasil | Sedang | Estimasi dapat dianggap sebagai kepastian

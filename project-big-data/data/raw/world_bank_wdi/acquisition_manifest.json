@@ -2,7 +2,7 @@
     "dataset": "World Development Indicators",
     "publisher": "World Bank",
     "api_base_url": "https://api.worldbank.org/v2/country/all/indicator/",
-    "access_date": "2026-11-11T21:02:04.935508+07:00",
+    "access_date": "2026-11-28T19:04:42.924824+07:00",
     "parameters": {
         "start_year": 2015,
         "end_year": 2024,
@@ -27,7 +27,7 @@
                     "page": 1,
                     "records": 2660,
                     "file_size_bytes": 583572,
-                    "sha256": "f0531599cf22cb83a47d4a973992ec4917812f500dd37397ef6263ab6942a580"
+                    "sha256": "28035d437f608a4832620a99f380bdbf5b04a5950599783e7c1d9da8432c10f9"
                 }
             ]
         },
@@ -44,7 +44,7 @@
                     "page": 1,
                     "records": 2660,
                     "file_size_bytes": 593597,
-                    "sha256": "729157673d6895454e84fc094a3fcfd2d71174193fab034360a7d83443e5b7bb"
+                    "sha256": "6141a51fa5cd1c05b34a6825f150c4b016fb02bcb90c6603ece143ee89a36d18"
                 }
             ]
         },
@@ -61,7 +61,7 @@
                     "page": 1,
                     "records": 2660,
                     "file_size_bytes": 674455,
-                    "sha256": "bce9a01186551121c19382c6f292770d3dd220d358e2349d1c061c78c5c2de19"
+                    "sha256": "f9036cfe2e51385c46149a0f96acb74eaa493f92bdafb462bfc16305d3327d40"
                 }
             ]
         },
@@ -78,7 +78,7 @@
                     "page": 1,
                     "records": 2660,
                     "file_size_bytes": 630362,
-                    "sha256": "81e354dcd8150791eb0931b14f55ef4f6248f56b9a01102c069f2448e0280b42"
+                    "sha256": "97094a1446a2d88d573633a0308d19227da9b3f61c2632629f172531fb0bcc1f"
                 }
             ]
         },
@@ -95,7 +95,7 @@
                     "page": 1,
                     "records": 2660,
                     "file_size_bytes": 535195,
-                    "sha256": "2b3651511d0a48dce6cf6af5b7ca1a43aacffdf26be844f4d41974f426721e5a"
+                    "sha256": "0d8c1cc2ef5b0031a616c7d13ec2a07f24b0aa94491427114e86dbcac8e49771"
                 }
             ]
         },
@@ -112,7 +112,7 @@
                     "page": 1,
                     "records": 2660,
                     "file_size_bytes": 664523,
-                    "sha256": "787dd8b4f4ec716cbdf13a0aa9acbab457c0b16fc1dd6a418f57e9b99798f2ac"
+                    "sha256": "1f659810b2f167f796351b117ce4df0ce2e97a05ed57bff413ce933a15072383"
                 }
             ]
         }

@@ -1,301 +1,2641 @@
 country,countryiso3code,date,value,indicator_name
-High income,,2024,1.96948428510515,GDP_Growth
-High income,,2023,1.79534582183453,GDP_Growth
-High income,,2022,3.10586069350637,GDP_Growth
-High income,,2021,5.97111332006308,GDP_Growth
-High income,,2020,-3.8661836302079,GDP_Growth
-High income,,2019,1.90035790608474,GDP_Growth
-High income,,2018,2.4045350031779,GDP_Growth
-High income,,2017,2.49197626247837,GDP_Growth
-High income,,2016,1.8396590704604,GDP_Growth
-High income,,2015,2.36450358189593,GDP_Growth
-Low income,,2024,3.40605658075204,GDP_Growth
-Low income,,2023,1.21474688217289,GDP_Growth
-Low income,,2022,3.73264703552607,GDP_Growth
-Low income,,2021,2.03102251641869,GDP_Growth
-Low income,,2020,0.270078071528431,GDP_Growth
-Low income,,2019,3.95860369775775,GDP_Growth
-Low income,,2018,3.50195265516888,GDP_Growth
-Low income,,2017,3.16424373054566,GDP_Growth
-Low income,,2016,1.79417060199694,GDP_Growth
-Low income,,2015,-0.422605997956367,GDP_Growth
-Lower middle income,,2024,5.37952719978989,GDP_Growth
-Lower middle income,,2023,5.29082296744888,GDP_Growth
-Lower middle income,,2022,6.27876038879147,GDP_Growth
-Lower middle income,,2021,6.79896357094398,GDP_Growth
-Lower middle income,,2020,-4.21903396199714,GDP_Growth
-Lower middle income,,2019,3.403376204922,GDP_Growth
-Lower middle income,,2018,4.90431450173901,GDP_Growth
-Lower middle income,,2017,4.80938629568182,GDP_Growth
-Lower middle income,,2016,5.00300529129819,GDP_Growth
-Lower middle income,,2015,5.54051938384552,GDP_Growth
-Not classified,,2024,,GDP_Growth
-Not classified,,2023,,GDP_Growth
-Not classified,,2022,,GDP_Growth
-Not classified,,2021,,GDP_Growth
-Not classified,,2020,,GDP_Growth
-Not classified,,2019,,GDP_Growth
-Not classified,,2018,,GDP_Growth
-Not classified,,2017,,GDP_Growth
-Not classified,,2016,,GDP_Growth
-Not classified,,2015,,GDP_Growth
-Upper middle income,,2024,4.23445227221153,GDP_Growth
-Upper middle income,,2023,4.57426687515756,GDP_Growth
-Upper middle income,,2022,3.53652312477,GDP_Growth
-Upper middle income,,2021,7.58860883559839,GDP_Growth
-Upper middle income,,2020,-0.502919871037093,GDP_Growth
-Upper middle income,,2019,4.24595361596553,GDP_Growth
-Upper middle income,,2018,4.95165024884356,GDP_Growth
-Upper middle income,,2017,5.40459151052539,GDP_Growth
-Upper middle income,,2016,4.62482816773945,GDP_Growth
-Upper middle income,,2015,4.5605568851977,GDP_Growth
-High income,,2024,50907.2761474674,GDP_per_Capita
-High income,,2023,49141.5400740302,GDP_per_Capita
-High income,,2022,47056.4874992384,GDP_per_Capita
-High income,,2021,45545.9474677757,GDP_per_Capita
-High income,,2020,40453.9686533276,GDP_per_Capita
-High income,,2019,41570.3760789982,GDP_per_Capita
-High income,,2018,41295.6262218528,GDP_per_Capita
-High income,,2017,38970.4660370017,GDP_per_Capita
-High income,,2016,37232.2355227355,GDP_per_Capita
-High income,,2015,36734.6310227088,GDP_per_Capita
-Low income,,2024,808.500564579263,GDP_per_Capita
-Low income,,2023,765.64916597333,GDP_per_Capita
-Low income,,2022,778.915065676706,GDP_per_Capita
-Low income,,2021,694.087880017057,GDP_per_Capita
-Low income,,2020,645.138571127662,GDP_per_Capita
-Low income,,2019,671.117139517642,GDP_per_Capita
-Low income,,2018,661.14729086377,GDP_per_Capita
-Low income,,2017,644.852308695691,GDP_per_Capita
-Low income,,2016,633.777355522048,GDP_per_Capita
-Low income,,2015,714.836450326294,GDP_per_Capita
-Lower middle income,,2024,2354.1541763908,GDP_per_Capita
-Lower middle income,,2023,2319.95481547486,GDP_per_Capita
-Lower middle income,,2022,2347.99329840157,GDP_per_Capita
-Lower middle income,,2021,2251.14460096524,GDP_per_Capita
-Lower middle income,,2020,1996.97695544468,GDP_per_Capita
-Lower middle income,,2019,2116.20506959362,GDP_per_Capita
-Lower middle income,,2018,1986.83702598126,GDP_per_Capita
-Lower middle income,,2017,1943.04862156303,GDP_per_Capita
-Lower middle income,,2016,1817.03211621924,GDP_per_Capita
-Lower middle income,,2015,1780.68853695471,GDP_per_Capita
-Not classified,,2024,,GDP_per_Capita
-Not classified,,2023,,GDP_per_Capita
-Not classified,,2022,,GDP_per_Capita
-Not classified,,2021,,GDP_per_Capita
-Not classified,,2020,,GDP_per_Capita
-Not classified,,2019,,GDP_per_Capita
-Not classified,,2018,,GDP_per_Capita
-Not classified,,2017,,GDP_per_Capita
-Not classified,,2016,,GDP_per_Capita
-Not classified,,2015,,GDP_per_Capita
-Upper middle income,,2024,10443.3480457159,GDP_per_Capita
-Upper middle income,,2023,10118.6217728148,GDP_per_Capita
-Upper middle income,,2022,9796.27244734764,GDP_per_Capita
-Upper middle income,,2021,9409.61235165342,GDP_per_Capita
-Upper middle income,,2020,7949.25683610967,GDP_per_Capita
-Upper middle income,,2019,8244.30681174043,GDP_per_Capita
-Upper middle income,,2018,8149.60205746059,GDP_per_Capita
-Upper middle income,,2017,7676.40394987858,GDP_per_Capita
-Upper middle income,,2016,7068.00587843387,GDP_per_Capita
-Upper middle income,,2015,7083.47780015619,GDP_per_Capita
-High income,,2024,4.36900295139978,Unemployment
-High income,,2023,4.33657934041449,Unemployment
-High income,,2022,4.50967974234969,Unemployment
-High income,,2021,5.56341269080663,Unemployment
-High income,,2020,6.46030036409899,Unemployment
-High income,,2019,4.76095962548232,Unemployment
-High income,,2018,5.0794494069113,Unemployment
-High income,,2017,5.57808653810898,Unemployment
-High income,,2016,6.11023166310052,Unemployment
-High income,,2015,6.55114180038431,Unemployment
-Low income,,2024,4.89022892217814,Unemployment
-Low income,,2023,5.07474818178355,Unemployment
-Low income,,2022,5.26019458558182,Unemployment
-Low income,,2021,5.83298884904326,Unemployment
-Low income,,2020,5.80412040229029,Unemployment
-Low income,,2019,5.12297180265082,Unemployment
-Low income,,2018,5.08766017796121,Unemployment
-Low income,,2017,5.14359043444685,Unemployment
-Low income,,2016,5.04961130545723,Unemployment
-Low income,,2015,4.94520983003529,Unemployment
-Lower middle income,,2024,4.47150579245463,Unemployment
-Lower middle income,,2023,4.44638060849243,Unemployment
-Lower middle income,,2022,4.99827575124402,Unemployment
-Lower middle income,,2021,6.2565962013459,Unemployment
-Lower middle income,,2020,7.01028456505462,Unemployment
-Lower middle income,,2019,5.93973395532034,Unemployment
-Lower middle income,,2018,6.50468294481071,Unemployment
-Lower middle income,,2017,6.47118842422572,Unemployment
-Lower middle income,,2016,6.39025580143605,Unemployment
-Lower middle income,,2015,6.50959624268599,Unemployment
-Not classified,,2024,,Unemployment
-Not classified,,2023,,Unemployment
-Not classified,,2022,,Unemployment
-Not classified,,2021,,Unemployment
-Not classified,,2020,,Unemployment
-Not classified,,2019,,Unemployment
-Not classified,,2018,,Unemployment
-Not classified,,2017,,Unemployment
-Not classified,,2016,,Unemployment
-Not classified,,2015,,Unemployment
-Upper middle income,,2024,5.26143156011161,Unemployment
-Upper middle income,,2023,5.36297560426889,Unemployment
-Upper middle income,,2022,5.75041485644261,Unemployment
-Upper middle income,,2021,6.15372931005527,Unemployment
-Upper middle income,,2020,6.47637385311808,Unemployment
-Upper middle income,,2019,5.80585688987594,Unemployment
-Upper middle income,,2018,5.67121545409166,Unemployment
-Upper middle income,,2017,5.77337201527055,Unemployment
-Upper middle income,,2016,5.7624084064723,Unemployment
-Upper middle income,,2015,5.55781700600781,Unemployment
-High income,,2024,93.0,Internet_Users
-High income,,2023,91.9,Internet_Users
-High income,,2022,91.0,Internet_Users
-High income,,2021,90.0,Internet_Users
-High income,,2020,88.4,Internet_Users
-High income,,2019,87.5,Internet_Users
-High income,,2018,86.3,Internet_Users
-High income,,2017,84.2,Internet_Users
-High income,,2016,82.5,Internet_Users
-High income,,2015,78.3,Internet_Users
-Low income,,2024,22.5,Internet_Users
-Low income,,2023,22.0,Internet_Users
-Low income,,2022,21.2,Internet_Users
-Low income,,2021,19.0,Internet_Users
-Low income,,2020,17.6,Internet_Users
-Low income,,2019,16.4,Internet_Users
-Low income,,2018,13.8,Internet_Users
-Low income,,2017,11.4,Internet_Users
-Low income,,2016,10.0,Internet_Users
-Low income,,2015,7.9,Internet_Users
-Lower middle income,,2024,58.9,Internet_Users
-Lower middle income,,2023,55.4,Internet_Users
-Lower middle income,,2022,52.3,Internet_Users
-Lower middle income,,2021,47.4,Internet_Users
-Lower middle income,,2020,42.5,Internet_Users
-Lower middle income,,2019,33.4,Internet_Users
-Lower middle income,,2018,27.2,Internet_Users
-Lower middle income,,2017,24.4,Internet_Users
-Lower middle income,,2016,21.9,Internet_Users
-Lower middle income,,2015,19.5,Internet_Users
-Not classified,,2024,,Internet_Users
-Not classified,,2023,,Internet_Users
-Not classified,,2022,,Internet_Users
-Not classified,,2021,,Internet_Users
-Not classified,,2020,,Internet_Users
-Not classified,,2019,,Internet_Users
-Not classified,,2018,,Internet_Users
-Not classified,,2017,,Internet_Users
-Not classified,,2016,,Internet_Users
-Not classified,,2015,,Internet_Users
-Upper middle income,,2024,86.9,Internet_Users
-Upper middle income,,2023,85.3,Internet_Users
-Upper middle income,,2022,82.7,Internet_Users
-Upper middle income,,2021,79.4,Internet_Users
-Upper middle income,,2020,74.9,Internet_Users
-Upper middle income,,2019,67.5,Internet_Users
-Upper middle income,,2018,62.2,Internet_Users
-Upper middle income,,2017,57.7,Internet_Users
-Upper middle income,,2016,53.3,Internet_Users
-Upper middle income,,2015,47.9,Internet_Users
-High income,,2024,1417926222.0,Population
-High income,,2023,1408138595.0,Population
-High income,,2022,1398027812.0,Population
-High income,,2021,1391809845.0,Population
-High income,,2020,1393469256.0,Population
-High income,,2019,1389767299.0,Population
-High income,,2018,1384829843.0,Population
-High income,,2017,1380317891.0,Population
-High income,,2016,1374283414.0,Population
-High income,,2015,1366012613.0,Population
-Low income,,2024,747152629.0,Population
-Low income,,2023,727162058.0,Population
-Low income,,2022,707776045.0,Population
-Low income,,2021,689336827.0,Population
-Low income,,2020,670891024.0,Population
-Low income,,2019,652255298.0,Population
-Low income,,2018,633927417.0,Population
-Low income,,2017,616499860.0,Population
-Low income,,2016,600009187.0,Population
-Low income,,2015,584512207.0,Population
-Lower middle income,,2024,2907379621.0,Population
-Lower middle income,,2023,2869695351.0,Population
-Lower middle income,,2022,2832445640.0,Population
-Lower middle income,,2021,2797047001.0,Population
-Lower middle income,,2020,2761575388.0,Population
-Lower middle income,,2019,2724611683.0,Population
-Lower middle income,,2018,2687882795.0,Population
-Lower middle income,,2017,2650727446.0,Population
-Lower middle income,,2016,2612496538.0,Population
-Lower middle income,,2015,2573897309.0,Population
-Not classified,,2024,,Population
-Not classified,,2023,,Population
-Not classified,,2022,,Population
-Not classified,,2021,,Population
-Not classified,,2020,,Population
-Not classified,,2019,,Population
-Not classified,,2018,,Population
-Not classified,,2017,,Population
-Not classified,,2016,,Population
-Not classified,,2015,,Population
-Upper middle income,,2024,3068439051.0,Population
-Upper middle income,,2023,3057927413.0,Population
-Upper middle income,,2022,3050300704.0,Population
-Upper middle income,,2021,3041374322.0,Population
-Upper middle income,,2020,3027927471.0,Population
-Upper middle income,,2019,3010528196.0,Population
-Upper middle income,,2018,2989519673.0,Population
-Upper middle income,,2017,2966243458.0,Population
-Upper middle income,,2016,2941432440.0,Population
-Upper middle income,,2015,2916662642.0,Population
-High income,,2024,1.22088573813595,FDI
-High income,,2023,0.755772584471135,FDI
-High income,,2022,2.0164364783943,FDI
-High income,,2021,2.75787113726986,FDI
-High income,,2020,1.11916176406291,FDI
-High income,,2019,2.38925718017183,FDI
-High income,,2018,0.750991294865925,FDI
-High income,,2017,3.18737992449109,FDI
-High income,,2016,4.28516975263533,FDI
-High income,,2015,4.25297593360693,FDI
-Low income,,2024,3.43585803482831,FDI
-Low income,,2023,3.54021936892261,FDI
-Low income,,2022,3.17980753923188,FDI
-Low income,,2021,3.94059286739747,FDI
-Low income,,2020,3.06278405505784,FDI
-Low income,,2019,3.38420738438353,FDI
-Low income,,2018,2.96922542945655,FDI
-Low income,,2017,3.46273447805143,FDI
-Low income,,2016,3.65562128251192,FDI
-Low income,,2015,3.56388261049935,FDI
-Lower middle income,,2024,1.65775878817048,FDI
-Lower middle income,,2023,1.10614813477091,FDI
-Lower middle income,,2022,1.31799889084905,FDI
-Lower middle income,,2021,1.28575728465001,FDI
-Lower middle income,,2020,1.65708975344966,FDI
-Lower middle income,,2019,1.50343115261492,FDI
-Lower middle income,,2018,1.36634772190854,FDI
-Lower middle income,,2017,1.48959818216701,FDI
-Lower middle income,,2016,1.88824375108746,FDI
-Lower middle income,,2015,2.31195280858568,FDI
-Not classified,,2024,,FDI
-Not classified,,2023,,FDI
-Not classified,,2022,,FDI
-Not classified,,2021,,FDI
-Not classified,,2020,,FDI
-Not classified,,2019,,FDI
-Not classified,,2018,,FDI
-Not classified,,2017,,FDI
-Not classified,,2016,,FDI
-Not classified,,2015,,FDI
-Upper middle income,,2024,1.03741963728463,FDI
-Upper middle income,,2023,1.02927609585277,FDI
-Upper middle income,,2022,1.63176285063378,FDI
-Upper middle income,,2021,2.19890253261657,FDI
-Upper middle income,,2020,1.7303247773408,FDI
-Upper middle income,,2019,1.73309064104773,FDI
-Upper middle income,,2018,2.04484106239093,FDI
-Upper middle income,,2017,1.82978434323581,FDI
-Upper middle income,,2016,1.99749127324916,FDI
-Upper middle income,,2015,2.32732092518052,FDI
+Africa Eastern and Southern,AFE,2024,2.78793146807502,GDP_Growth
+Africa Eastern and Southern,AFE,2023,1.94138157772015,GDP_Growth
+Africa Eastern and Southern,AFE,2022,3.66802914041513,GDP_Growth
+Africa Eastern and Southern,AFE,2021,4.45264295607002,GDP_Growth
+Africa Eastern and Southern,AFE,2020,-2.93076411386527,GDP_Growth
+Africa Eastern and Southern,AFE,2019,1.93559262617022,GDP_Growth
+Africa Eastern and Southern,AFE,2018,2.70620741957582,GDP_Growth
+Africa Eastern and Southern,AFE,2017,2.67886266771569,GDP_Growth
+Africa Eastern and Southern,AFE,2016,2.2925005812875,GDP_Growth
+Africa Eastern and Southern,AFE,2015,2.93390345864022,GDP_Growth
+Africa Western and Central,AFW,2024,4.59618335068083,GDP_Growth
+Africa Western and Central,AFW,2023,3.64459087867006,GDP_Growth
+Africa Western and Central,AFW,2022,4.47710763731639,GDP_Growth
+Africa Western and Central,AFW,2021,2.54547274764256,GDP_Growth
+Africa Western and Central,AFW,2020,-3.71879330346492,GDP_Growth
+Africa Western and Central,AFW,2019,3.28314241472725,GDP_Growth
+Africa Western and Central,AFW,2018,2.89995418634321,GDP_Growth
+Africa Western and Central,AFW,2017,2.30276059142707,GDP_Growth
+Africa Western and Central,AFW,2016,0.176171718599761,GDP_Growth
+Africa Western and Central,AFW,2015,2.93291103762179,GDP_Growth
+Arab World,ARB,2024,2.00521809439078,GDP_Growth
+Arab World,ARB,2023,1.64872927981567,GDP_Growth
+Arab World,ARB,2022,6.99667634282579,GDP_Growth
+Arab World,ARB,2021,4.43140396719781,GDP_Growth
+Arab World,ARB,2020,-5.28641417078188,GDP_Growth
+Arab World,ARB,2019,1.74949238304779,GDP_Growth
+Arab World,ARB,2018,2.67038341212846,GDP_Growth
+Arab World,ARB,2017,1.33126991214532,GDP_Growth
+Arab World,ARB,2016,3.57245633977794,GDP_Growth
+Arab World,ARB,2015,3.34998278420426,GDP_Growth
+Caribbean small states,CSS,2024,13.3281652583601,GDP_Growth
+Caribbean small states,CSS,2023,8.80514656985758,GDP_Growth
+Caribbean small states,CSS,2022,14.7413556305504,GDP_Growth
+Caribbean small states,CSS,2021,7.23640467044548,GDP_Growth
+Caribbean small states,CSS,2020,-9.27326845637317,GDP_Growth
+Caribbean small states,CSS,2019,0.865089017714141,GDP_Growth
+Caribbean small states,CSS,2018,1.31016136681117,GDP_Growth
+Caribbean small states,CSS,2017,-0.750655745538538,GDP_Growth
+Caribbean small states,CSS,2016,-3.08739815275796,GDP_Growth
+Caribbean small states,CSS,2015,-0.064034306514273,GDP_Growth
+Central Europe and the Baltics,CEB,2024,2.09534007010556,GDP_Growth
+Central Europe and the Baltics,CEB,2023,0.720328299990356,GDP_Growth
+Central Europe and the Baltics,CEB,2022,4.03989151407056,GDP_Growth
+Central Europe and the Baltics,CEB,2021,6.57271679525718,GDP_Growth
+Central Europe and the Baltics,CEB,2020,-3.3011075802647,GDP_Growth
+Central Europe and the Baltics,CEB,2019,4.03232614160713,GDP_Growth
+Central Europe and the Baltics,CEB,2018,4.95337220818841,GDP_Growth
+Central Europe and the Baltics,CEB,2017,5.10713071566529,GDP_Growth
+Central Europe and the Baltics,CEB,2016,2.80724942330424,GDP_Growth
+Central Europe and the Baltics,CEB,2015,4.00168363833222,GDP_Growth
+Early-demographic dividend,EAR,2024,3.86155873347991,GDP_Growth
+Early-demographic dividend,EAR,2023,4.12336017326538,GDP_Growth
+Early-demographic dividend,EAR,2022,6.02429179462487,GDP_Growth
+Early-demographic dividend,EAR,2021,7.50689561708784,GDP_Growth
+Early-demographic dividend,EAR,2020,-4.28342682037605,GDP_Growth
+Early-demographic dividend,EAR,2019,2.27263621294109,GDP_Growth
+Early-demographic dividend,EAR,2018,3.61280978921725,GDP_Growth
+Early-demographic dividend,EAR,2017,4.49000658496561,GDP_Growth
+Early-demographic dividend,EAR,2016,4.14710614319189,GDP_Growth
+Early-demographic dividend,EAR,2015,4.25265763904277,GDP_Growth
+East Asia & Pacific,EAS,2024,3.72534172801831,GDP_Growth
+East Asia & Pacific,EAS,2023,4.07119548974431,GDP_Growth
+East Asia & Pacific,EAS,2022,3.05155877820648,GDP_Growth
+East Asia & Pacific,EAS,2021,6.48037639158159,GDP_Growth
+East Asia & Pacific,EAS,2020,-0.0906651751610497,GDP_Growth
+East Asia & Pacific,EAS,2019,4.04090596808282,GDP_Growth
+East Asia & Pacific,EAS,2018,4.81200310102888,GDP_Growth
+East Asia & Pacific,EAS,2017,5.03667021498299,GDP_Growth
+East Asia & Pacific,EAS,2016,4.63114688285732,GDP_Growth
+East Asia & Pacific,EAS,2015,4.75890325549717,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2024,4.95407477892253,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2023,5.26014161362973,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2022,3.54917734794495,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2021,7.72023040471529,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2020,1.34340856610488,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2019,5.88489228328295,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2018,6.53800447051142,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2017,6.66666534648019,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2016,6.50852874508779,GDP_Growth
+East Asia & Pacific (excluding high income),EAP,2015,6.66372817923681,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2024,4.95413752144522,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2023,5.26006473930067,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2022,3.54911033925876,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2021,7.71993890573823,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2020,1.34329202401484,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2019,5.88481120447703,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2018,6.53783889633732,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2017,6.66638400332221,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2016,6.50841250220505,GDP_Growth
+East Asia & Pacific (IDA & IBRD countries),TEA,2015,6.66374638813893,GDP_Growth
+Euro area,EMU,2024,0.938707263867116,GDP_Growth
+Euro area,EMU,2023,0.460070365687699,GDP_Growth
+Euro area,EMU,2022,3.66468497532753,GDP_Growth
+Euro area,EMU,2021,6.44349747359809,GDP_Growth
+Euro area,EMU,2020,-6.04374915754508,GDP_Growth
+Euro area,EMU,2019,1.63208944796729,GDP_Growth
+Euro area,EMU,2018,1.78229304985047,GDP_Growth
+Euro area,EMU,2017,2.62315671239708,GDP_Growth
+Euro area,EMU,2016,1.80681433573469,GDP_Growth
+Euro area,EMU,2015,2.14894477032597,GDP_Growth
+Europe & Central Asia,ECS,2024,1.61092975636414,GDP_Growth
+Europe & Central Asia,ECS,2023,1.04695405528739,GDP_Growth
+Europe & Central Asia,ECS,2022,3.4281023502795,GDP_Growth
+Europe & Central Asia,ECS,2021,6.82460720354004,GDP_Growth
+Europe & Central Asia,ECS,2020,-5.37584934879733,GDP_Growth
+Europe & Central Asia,ECS,2019,1.83149788108095,GDP_Growth
+Europe & Central Asia,ECS,2018,2.18261664657456,GDP_Growth
+Europe & Central Asia,ECS,2017,2.96168679697556,GDP_Growth
+Europe & Central Asia,ECS,2016,1.9082538503115,GDP_Growth
+Europe & Central Asia,ECS,2015,2.07832382006352,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2024,4.05695234474402,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2023,5.05062997543834,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2022,3.11188050867233,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2021,9.27987062914227,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2020,0.29079640989535,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2019,2.61922676231219,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2018,3.78753357770429,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2017,6.00896760124667,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2016,2.85797309720172,GDP_Growth
+Europe & Central Asia (excluding high income),ECA,2015,3.4855285083172,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2024,4.03167528195137,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2023,3.8319198777364,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2022,1.97113681599863,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2021,7.59725679517675,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2020,-1.44509752100556,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2019,2.83114768378128,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2018,3.81479272946348,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2017,4.37963852941809,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2016,1.89511334774663,GDP_Growth
+Europe & Central Asia (IDA & IBRD countries),TEC,2015,1.46022367131448,GDP_Growth
+European Union,EUU,2024,1.08657885620458,GDP_Growth
+European Union,EUU,2023,0.4380089249495,GDP_Growth
+European Union,EUU,2022,3.56455510630462,GDP_Growth
+European Union,EUU,2021,6.37773717070797,GDP_Growth
+European Union,EUU,2020,-5.57888122067428,GDP_Growth
+European Union,EUU,2019,1.87525498889181,GDP_Growth
+European Union,EUU,2018,2.04641967934145,GDP_Growth
+European Union,EUU,2017,2.81810835521954,GDP_Growth
+European Union,EUU,2016,1.91997902907598,GDP_Growth
+European Union,EUU,2015,2.37195113797821,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2024,2.40090348215787,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2023,2.95820781608779,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2022,2.15014066138555,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2021,2.12115233916381,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2020,-4.18306296657244,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2019,1.14197453175591,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2018,1.11730596333433,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2017,2.74722170741629,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2016,3.88090713084715,GDP_Growth
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2015,0.178929707496962,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2024,5.12099358552982,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2023,3.48241783540763,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2022,4.89961676353468,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2021,4.35683661926663,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2020,0.00307772049919208,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2019,4.20365615145258,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2018,4.18286148680313,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2017,5.06377966448277,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2016,4.30006123912203,GDP_Growth
+Heavily indebted poor countries (HIPC),HPC,2015,4.90646824015413,GDP_Growth
+IBRD only,IBD,2024,4.42566148104181,GDP_Growth
+IBRD only,IBD,2023,4.63911789010561,GDP_Growth
+IBRD only,IBD,2022,3.76945565506477,GDP_Growth
+IBRD only,IBD,2021,7.62447663420478,GDP_Growth
+IBRD only,IBD,2020,-1.28694758331594,GDP_Growth
+IBRD only,IBD,2019,3.98803326580351,GDP_Growth
+IBRD only,IBD,2018,4.86157952405858,GDP_Growth
+IBRD only,IBD,2017,5.16179362572518,GDP_Growth
+IBRD only,IBD,2016,4.44703872345711,GDP_Growth
+IBRD only,IBD,2015,4.31854010648793,GDP_Growth
+IDA & IBRD total,IBT,2024,4.42022565074738,GDP_Growth
+IDA & IBRD total,IBT,2023,4.5259005720341,GDP_Growth
+IDA & IBRD total,IBT,2022,3.82710631748331,GDP_Growth
+IDA & IBRD total,IBT,2021,7.35158119263306,GDP_Growth
+IDA & IBRD total,IBT,2020,-1.32331489746068,GDP_Growth
+IDA & IBRD total,IBT,2019,3.98475924215589,GDP_Growth
+IDA & IBRD total,IBT,2018,4.82460273989518,GDP_Growth
+IDA & IBRD total,IBT,2017,5.07330968455013,GDP_Growth
+IDA & IBRD total,IBT,2016,4.35480936392956,GDP_Growth
+IDA & IBRD total,IBT,2015,4.25326636645822,GDP_Growth
+IDA blend,IDB,2024,4.11563151662068,GDP_Growth
+IDA blend,IDB,2023,2.87508782353444,GDP_Growth
+IDA blend,IDB,2022,4.82256296455954,GDP_Growth
+IDA blend,IDB,2021,4.36009454869888,GDP_Growth
+IDA blend,IDB,2020,-3.22553173097771,GDP_Growth
+IDA blend,IDB,2019,3.06868522671206,GDP_Growth
+IDA blend,IDB,2018,3.8983413977238,GDP_Growth
+IDA blend,IDB,2017,2.82463712924834,GDP_Growth
+IDA blend,IDB,2016,2.37410124286114,GDP_Growth
+IDA blend,IDB,2015,3.9277692964975,GDP_Growth
+IDA only,IDX,2024,4.57659622486646,GDP_Growth
+IDA only,IDX,2023,3.30735548883982,GDP_Growth
+IDA only,IDX,2022,4.31005230149411,GDP_Growth
+IDA only,IDX,2021,3.64269213685424,GDP_Growth
+IDA only,IDX,2020,-0.335170512912143,GDP_Growth
+IDA only,IDX,2019,4.82130049368111,GDP_Growth
+IDA only,IDX,2018,4.85450921076742,GDP_Growth
+IDA only,IDX,2017,5.22907858100467,GDP_Growth
+IDA only,IDX,2016,4.18372892932952,GDP_Growth
+IDA only,IDX,2015,3.01701813615685,GDP_Growth
+IDA total,IDA,2024,4.35048943307154,GDP_Growth
+IDA total,IDA,2023,3.09487183510299,GDP_Growth
+IDA total,IDA,2022,4.56135207487178,GDP_Growth
+IDA total,IDA,2021,3.99322003260561,GDP_Growth
+IDA total,IDA,2020,-1.76868159241478,GDP_Growth
+IDA total,IDA,2019,3.94468113264644,GDP_Growth
+IDA total,IDA,2018,4.37406543309575,GDP_Growth
+IDA total,IDA,2017,4.00703084076719,GDP_Growth
+IDA total,IDA,2016,3.25606924193474,GDP_Growth
+IDA total,IDA,2015,3.48188857013798,GDP_Growth
+Late-demographic dividend,LTE,2024,4.52553873018404,GDP_Growth
+Late-demographic dividend,LTE,2023,4.43253867675647,GDP_Growth
+Late-demographic dividend,LTE,2022,3.28975241103197,GDP_Growth
+Late-demographic dividend,LTE,2021,7.59396655185003,GDP_Growth
+Late-demographic dividend,LTE,2020,0.235409361022178,GDP_Growth
+Late-demographic dividend,LTE,2019,4.7472335685716,GDP_Growth
+Late-demographic dividend,LTE,2018,5.44116105376227,GDP_Growth
+Late-demographic dividend,LTE,2017,5.26224829988131,GDP_Growth
+Late-demographic dividend,LTE,2016,4.44982415289263,GDP_Growth
+Late-demographic dividend,LTE,2015,4.7095436118274,GDP_Growth
+Latin America & Caribbean,LCN,2024,2.25497168830525,GDP_Growth
+Latin America & Caribbean,LCN,2023,2.20678468368601,GDP_Growth
+Latin America & Caribbean,LCN,2022,4.09058657203177,GDP_Growth
+Latin America & Caribbean,LCN,2021,7.07608139571876,GDP_Growth
+Latin America & Caribbean,LCN,2020,-6.85943781930433,GDP_Growth
+Latin America & Caribbean,LCN,2019,0.317364964426716,GDP_Growth
+Latin America & Caribbean,LCN,2018,1.22291785556861,GDP_Growth
+Latin America & Caribbean,LCN,2017,1.55352771899284,GDP_Growth
+Latin America & Caribbean,LCN,2016,-0.730974962811175,GDP_Growth
+Latin America & Caribbean,LCN,2015,0.239853960080637,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2024,1.99001515816749,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2023,2.12680994822227,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2022,3.97595959337909,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2021,6.85451332312384,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2020,-6.79640022295334,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2019,0.182794027991264,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2018,1.15229755041935,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2017,1.58746258230468,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2016,-0.977477793493975,GDP_Growth
+Latin America & Caribbean (excluding high income),LAC,2015,0.0699385356183484,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2024,2.27782988064619,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2023,2.28058560829543,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2022,4.12386672781884,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2021,7.27596087772757,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2020,-6.78167389936939,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2019,0.295159946142306,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2018,1.3077258134653,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2017,1.62136105748272,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2016,-0.748991632597836,GDP_Growth
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2015,0.189496368114646,GDP_Growth
+Least developed countries: UN classification,LDC,2024,3.87232968748359,GDP_Growth
+Least developed countries: UN classification,LDC,2023,3.05090811063613,GDP_Growth
+Least developed countries: UN classification,LDC,2022,4.71510989192119,GDP_Growth
+Least developed countries: UN classification,LDC,2021,2.7557929138668,GDP_Growth
+Least developed countries: UN classification,LDC,2020,-0.181011978205547,GDP_Growth
+Least developed countries: UN classification,LDC,2019,4.82459913567841,GDP_Growth
+Least developed countries: UN classification,LDC,2018,4.65270171918264,GDP_Growth
+Least developed countries: UN classification,LDC,2017,4.50257523548827,GDP_Growth
+Least developed countries: UN classification,LDC,2016,3.79797989969202,GDP_Growth
+Least developed countries: UN classification,LDC,2015,2.75018770897302,GDP_Growth
+Low & middle income,LMY,2024,4.42439890311282,GDP_Growth
+Low & middle income,LMY,2023,4.65212132351986,GDP_Growth
+Low & middle income,LMY,2022,4.00803776152725,GDP_Growth
+Low & middle income,LMY,2021,7.370339587331,GDP_Growth
+Low & middle income,LMY,2020,-1.15067064256847,GDP_Growth
+Low & middle income,LMY,2019,4.09130986730315,GDP_Growth
+Low & middle income,LMY,2018,4.92164615265152,GDP_Growth
+Low & middle income,LMY,2017,5.26386453553498,GDP_Growth
+Low & middle income,LMY,2016,4.64827928186374,GDP_Growth
+Low & middle income,LMY,2015,4.65256634204381,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2024,2.32857023877222,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2023,2.29073324961956,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2022,6.44954466678938,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2021,5.03041331491399,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2020,-3.55690005451378,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2019,1.58096878672045,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2018,2.4028056194,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2017,2.07681939089464,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2016,4.50367765418991,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2015,2.77014189000644,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2024,2.26137020265979,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2023,2.89591827095839,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2022,4.3206385298363,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2021,4.33211957315503,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2020,-2.61983985761596,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2019,1.39546116127963,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2018,2.09831066371866,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2017,3.40247234432427,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2016,5.56210361617076,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2015,1.11561157880718,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2024,2.43947657943453,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2023,2.92442456913298,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2022,4.3223956322189,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2021,4.31282389000222,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2020,-2.55101546183431,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2019,1.39572055452479,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2018,2.1052660162653,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2017,3.41861623376329,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2016,5.53604079765444,GDP_Growth
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2015,1.09556855918702,GDP_Growth
+Middle income,MIC,2024,4.43845841319836,GDP_Growth
+Middle income,MIC,2023,4.7012133725124,GDP_Growth
+Middle income,MIC,2022,4.01198144032891,GDP_Growth
+Middle income,MIC,2021,7.45086178155073,GDP_Growth
+Middle income,MIC,2020,-1.17178883495944,GDP_Growth
+Middle income,MIC,2019,4.0932849844566,GDP_Growth
+Middle income,MIC,2018,4.94307020212868,GDP_Growth
+Middle income,MIC,2017,5.29620389044454,GDP_Growth
+Middle income,MIC,2016,4.69349170335947,GDP_Growth
+Middle income,MIC,2015,4.73712887124694,GDP_Growth
+North America,NAC,2024,2.73606791647842,GDP_Growth
+North America,NAC,2023,2.85945132916503,GDP_Growth
+North America,NAC,2022,2.68881207167273,GDP_Growth
+North America,NAC,2021,6.13640923701173,GDP_Growth
+North America,NAC,2020,-2.31236247885967,GDP_Growth
+North America,NAC,2019,2.53036581365198,GDP_Growth
+North America,NAC,2018,2.94789312072024,GDP_Growth
+North America,NAC,2017,2.50284500298896,GDP_Growth
+North America,NAC,2016,1.7574135378599,GDP_Growth
+North America,NAC,2015,2.76110438770922,GDP_Growth
+OECD members,OED,2024,1.78218444615337,GDP_Growth
+OECD members,OED,2023,1.78937161232164,GDP_Growth
+OECD members,OED,2022,3.15854809219762,GDP_Growth
+OECD members,OED,2021,6.09471533648052,GDP_Growth
+OECD members,OED,2020,-3.86432916323409,GDP_Growth
+OECD members,OED,2019,1.85301586905176,GDP_Growth
+OECD members,OED,2018,2.38931017293621,GDP_Growth
+OECD members,OED,2017,2.61204188490711,GDP_Growth
+OECD members,OED,2016,1.85463774155869,GDP_Growth
+OECD members,OED,2015,2.53080900311949,GDP_Growth
+Other small states,OSS,2024,2.76881258067121,GDP_Growth
+Other small states,OSS,2023,3.20030722043091,GDP_Growth
+Other small states,OSS,2022,4.39868942923867,GDP_Growth
+Other small states,OSS,2021,7.99114438236406,GDP_Growth
+Other small states,OSS,2020,-5.76450168062846,GDP_Growth
+Other small states,OSS,2019,4.24191171511896,GDP_Growth
+Other small states,OSS,2018,4.36915856791937,GDP_Growth
+Other small states,OSS,2017,5.06269393757439,GDP_Growth
+Other small states,OSS,2016,4.11324521484462,GDP_Growth
+Other small states,OSS,2015,3.35379601684932,GDP_Growth
+Pacific island small states,PSS,2024,3.66740238652645,GDP_Growth
+Pacific island small states,PSS,2023,7.23510889764707,GDP_Growth
+Pacific island small states,PSS,2022,8.33511772575022,GDP_Growth
+Pacific island small states,PSS,2021,-2.62004384629151,GDP_Growth
+Pacific island small states,PSS,2020,-10.2465615365926,GDP_Growth
+Pacific island small states,PSS,2019,1.1632387186459,GDP_Growth
+Pacific island small states,PSS,2018,2.72310809047187,GDP_Growth
+Pacific island small states,PSS,2017,3.88507048124241,GDP_Growth
+Pacific island small states,PSS,2016,3.74906305678715,GDP_Growth
+Pacific island small states,PSS,2015,3.97583679136102,GDP_Growth
+Post-demographic dividend,PST,2024,1.77944527022289,GDP_Growth
+Post-demographic dividend,PST,2023,1.79595440239153,GDP_Growth
+Post-demographic dividend,PST,2022,2.86042677787768,GDP_Growth
+Post-demographic dividend,PST,2021,5.82057405938141,GDP_Growth
+Post-demographic dividend,PST,2020,-4.0386625749276,GDP_Growth
+Post-demographic dividend,PST,2019,1.82164159324707,GDP_Growth
+Post-demographic dividend,PST,2018,2.28758807836371,GDP_Growth
+Post-demographic dividend,PST,2017,2.47944817538416,GDP_Growth
+Post-demographic dividend,PST,2016,1.80639608099393,GDP_Growth
+Post-demographic dividend,PST,2015,2.25737860257303,GDP_Growth
+Pre-demographic dividend,PRE,2024,3.32862167575203,GDP_Growth
+Pre-demographic dividend,PRE,2023,2.44455093685518,GDP_Growth
+Pre-demographic dividend,PRE,2022,4.63522422118558,GDP_Growth
+Pre-demographic dividend,PRE,2021,2.29076410791771,GDP_Growth
+Pre-demographic dividend,PRE,2020,-4.15455315541386,GDP_Growth
+Pre-demographic dividend,PRE,2019,3.16086400453489,GDP_Growth
+Pre-demographic dividend,PRE,2018,2.65801624793845,GDP_Growth
+Pre-demographic dividend,PRE,2017,1.65401035196943,GDP_Growth
+Pre-demographic dividend,PRE,2016,2.48790883634129,GDP_Growth
+Pre-demographic dividend,PRE,2015,3.04225473776047,GDP_Growth
+Small states,SST,2024,6.06796967493723,GDP_Growth
+Small states,SST,2023,5.02859646200613,GDP_Growth
+Small states,SST,2022,7.42838535135731,GDP_Growth
+Small states,SST,2021,7.29421049896781,GDP_Growth
+Small states,SST,2020,-6.97529734165681,GDP_Growth
+Small states,SST,2019,3.1112743908034,GDP_Growth
+Small states,SST,2018,3.38174135854814,GDP_Growth
+Small states,SST,2017,3.21304805413054,GDP_Growth
+Small states,SST,2016,1.76452069176207,GDP_Growth
+Small states,SST,2015,2.25069098311559,GDP_Growth
+South Asia,SAS,2024,6.75761201913679,GDP_Growth
+South Asia,SAS,2023,6.7848640413625,GDP_Growth
+South Asia,SAS,2022,7.10115392414392,GDP_Growth
+South Asia,SAS,2021,9.24659959756499,GDP_Growth
+South Asia,SAS,2020,-4.98750173652559,GDP_Growth
+South Asia,SAS,2019,4.09454306534288,GDP_Growth
+South Asia,SAS,2018,6.39366632555758,GDP_Growth
+South Asia,SAS,2017,6.78411966009934,GDP_Growth
+South Asia,SAS,2016,7.96912333644603,GDP_Growth
+South Asia,SAS,2015,7.68973935190233,GDP_Growth
+South Asia (IDA & IBRD),TSA,2024,6.75761201913679,GDP_Growth
+South Asia (IDA & IBRD),TSA,2023,6.7848640413625,GDP_Growth
+South Asia (IDA & IBRD),TSA,2022,7.10115392414392,GDP_Growth
+South Asia (IDA & IBRD),TSA,2021,9.24659959756499,GDP_Growth
+South Asia (IDA & IBRD),TSA,2020,-4.98750173652559,GDP_Growth
+South Asia (IDA & IBRD),TSA,2019,4.09454306534288,GDP_Growth
+South Asia (IDA & IBRD),TSA,2018,6.39366632555758,GDP_Growth
+South Asia (IDA & IBRD),TSA,2017,6.78411966009934,GDP_Growth
+South Asia (IDA & IBRD),TSA,2016,7.96912333644603,GDP_Growth
+South Asia (IDA & IBRD),TSA,2015,7.68973935190233,GDP_Growth
+Sub-Saharan Africa,SSF,2024,3.61612792495727,GDP_Growth
+Sub-Saharan Africa,SSF,2023,2.71446691675897,GDP_Growth
+Sub-Saharan Africa,SSF,2022,4.03371066956886,GDP_Growth
+Sub-Saharan Africa,SSF,2021,3.58194129290288,GDP_Growth
+Sub-Saharan Africa,SSF,2020,-3.29212615874911,GDP_Growth
+Sub-Saharan Africa,SSF,2019,2.54913933046188,GDP_Growth
+Sub-Saharan Africa,SSF,2018,2.79433082130893,GDP_Growth
+Sub-Saharan Africa,SSF,2017,2.5074548530006,GDP_Growth
+Sub-Saharan Africa,SSF,2016,1.31700355850866,GDP_Growth
+Sub-Saharan Africa,SSF,2015,2.93344601140811,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2024,3.61639391196731,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2023,2.71209038880691,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2022,4.02837470360807,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2021,3.58478965187517,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2020,-3.28342298905331,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2019,2.54617045203716,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2018,2.79222693258052,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2017,2.50327515080239,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2016,1.30783035327569,GDP_Growth
+Sub-Saharan Africa (excluding high income),SSA,2015,2.92864568387523,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2024,3.61612792495727,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2023,2.71446691675897,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2022,4.03371066956886,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2021,3.58194129290288,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2020,-3.29212615874911,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2019,2.54913933046188,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2018,2.79433082130893,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2017,2.5074548530006,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2016,1.31700355850866,GDP_Growth
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2015,2.93344601140811,GDP_Growth
+World,WLD,2024,2.90001340156711,GDP_Growth
+World,WLD,2023,2.85938493335971,GDP_Growth
+World,WLD,2022,3.44001097265658,GDP_Growth
+World,WLD,2021,6.48508887596732,GDP_Growth
+World,WLD,2020,-2.8862118545708,GDP_Growth
+World,WLD,2019,2.680308747553,GDP_Growth
+World,WLD,2018,3.28663086462807,GDP_Growth
+World,WLD,2017,3.44658623167963,GDP_Growth
+World,WLD,2016,2.78974074234588,GDP_Growth
+World,WLD,2015,3.12721325699906,GDP_Growth
+Africa Eastern and Southern,AFE,2024,1628.22728900442,GDP_per_Capita
+Africa Eastern and Southern,AFE,2023,1571.13270407815,GDP_per_Capita
+Africa Eastern and Southern,AFE,2022,1675.90252377611,GDP_per_Capita
+Africa Eastern and Southern,AFE,2021,1560.89462580275,GDP_per_Capita
+Africa Eastern and Southern,AFE,2020,1351.50316694933,GDP_per_Capita
+Africa Eastern and Southern,AFE,2019,1508.0315245887,GDP_per_Capita
+Africa Eastern and Southern,AFE,2018,1553.61794421394,GDP_per_Capita
+Africa Eastern and Southern,AFE,2017,1529.92307995549,GDP_per_Capita
+Africa Eastern and Southern,AFE,2016,1335.7431649955,GDP_per_Capita
+Africa Eastern and Southern,AFE,2015,1498.71597073834,GDP_per_Capita
+Africa Western and Central,AFW,2024,1416.22841156776,GDP_per_Capita
+Africa Western and Central,AFW,2023,1846.24681069313,GDP_per_Capita
+Africa Western and Central,AFW,2022,2143.07209365676,GDP_per_Capita
+Africa Western and Central,AFW,2021,2116.9382941844,GDP_per_Capita
+Africa Western and Central,AFW,2020,2034.43793971923,GDP_per_Capita
+Africa Western and Central,AFW,2019,2219.41255534667,GDP_per_Capita
+Africa Western and Central,AFW,2018,1723.11446346681,GDP_per_Capita
+Africa Western and Central,AFW,2017,1577.20349674013,GDP_per_Capita
+Africa Western and Central,AFW,2016,1632.42497788744,GDP_per_Capita
+Africa Western and Central,AFW,2015,1863.40151301991,GDP_per_Capita
+Arab World,ARB,2024,7602.41115691284,GDP_per_Capita
+Arab World,ARB,2023,7504.35637695627,GDP_per_Capita
+Arab World,ARB,2022,7960.81158770821,GDP_per_Capita
+Arab World,ARB,2021,6708.20761928893,GDP_per_Capita
+Arab World,ARB,2020,5749.75163256627,GDP_per_Capita
+Arab World,ARB,2019,6683.67016877686,GDP_per_Capita
+Arab World,ARB,2018,6708.53121256784,GDP_per_Capita
+Arab World,ARB,2017,6105.92161804571,GDP_per_Capita
+Arab World,ARB,2016,6051.26103619544,GDP_per_Capita
+Arab World,ARB,2015,6299.87807685552,GDP_per_Capita
+Caribbean small states,CSS,2024,19923.5745910977,GDP_per_Capita
+Caribbean small states,CSS,2023,17609.6827071212,GDP_per_Capita
+Caribbean small states,CSS,2022,17449.5193422186,GDP_per_Capita
+Caribbean small states,CSS,2021,13996.4475071756,GDP_per_Capita
+Caribbean small states,CSS,2020,11961.4085449634,GDP_per_Capita
+Caribbean small states,CSS,2019,13995.7626558947,GDP_per_Capita
+Caribbean small states,CSS,2018,13896.5484095788,GDP_per_Capita
+Caribbean small states,CSS,2017,13708.7525902396,GDP_per_Capita
+Caribbean small states,CSS,2016,13377.8260731233,GDP_per_Capita
+Caribbean small states,CSS,2015,14497.8798625347,GDP_per_Capita
+Central Europe and the Baltics,CEB,2024,24616.0957872816,GDP_per_Capita
+Central Europe and the Baltics,CEB,2023,22693.9504470566,GDP_per_Capita
+Central Europe and the Baltics,CEB,2022,19526.2463443821,GDP_per_Capita
+Central Europe and the Baltics,CEB,2021,19224.3287744219,GDP_per_Capita
+Central Europe and the Baltics,CEB,2020,16581.3833261524,GDP_per_Capita
+Central Europe and the Baltics,CEB,2019,16534.9661895205,GDP_per_Capita
+Central Europe and the Baltics,CEB,2018,16227.2845341706,GDP_per_Capita
+Central Europe and the Baltics,CEB,2017,14339.8488594791,GDP_per_Capita
+Central Europe and the Baltics,CEB,2016,12874.7280619541,GDP_per_Capita
+Central Europe and the Baltics,CEB,2015,12596.9151136003,GDP_per_Capita
+Early-demographic dividend,EAR,2024,4405.28492630999,GDP_per_Capita
+Early-demographic dividend,EAR,2023,4212.16924807645,GDP_per_Capita
+Early-demographic dividend,EAR,2022,4017.48956260692,GDP_per_Capita
+Early-demographic dividend,EAR,2021,3697.4103832017,GDP_per_Capita
+Early-demographic dividend,EAR,2020,3185.49787368672,GDP_per_Capita
+Early-demographic dividend,EAR,2019,3481.75530893525,GDP_per_Capita
+Early-demographic dividend,EAR,2018,3460.86264008666,GDP_per_Capita
+Early-demographic dividend,EAR,2017,3457.91719451195,GDP_per_Capita
+Early-demographic dividend,EAR,2016,3227.64814256759,GDP_per_Capita
+Early-demographic dividend,EAR,2015,3178.86716124226,GDP_per_Capita
+East Asia & Pacific,EAS,2024,13482.4788785045,GDP_per_Capita
+East Asia & Pacific,EAS,2023,13251.5119797804,GDP_per_Capita
+East Asia & Pacific,EAS,2022,13219.5863562213,GDP_per_Capita
+East Asia & Pacific,EAS,2021,13416.9773441612,GDP_per_Capita
+East Asia & Pacific,EAS,2020,11697.5156784805,GDP_per_Capita
+East Asia & Pacific,EAS,2019,11677.4429355606,GDP_per_Capita
+East Asia & Pacific,EAS,2018,11487.5096772887,GDP_per_Capita
+East Asia & Pacific,EAS,2017,10612.7930790258,GDP_per_Capita
+East Asia & Pacific,EAS,2016,10011.552668647,GDP_per_Capita
+East Asia & Pacific,EAS,2015,9730.64405529046,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2024,10391.1526101394,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2023,10126.4304121407,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2022,10107.0569545516,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2021,9974.57917918464,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2020,8391.23898302179,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2019,8286.45749748666,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2018,8046.00446277369,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2017,7241.98321346974,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2016,6683.23529656879,GDP_per_Capita
+East Asia & Pacific (excluding high income),EAP,2015,6589.81824245918,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2024,10508.2462082104,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2023,10240.3474676862,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2022,10220.556668162,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2021,10086.4082581275,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2020,8485.28948088661,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2019,8379.42503514668,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2018,8136.42934013947,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2017,7323.57112357326,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2016,6758.79473763568,GDP_per_Capita
+East Asia & Pacific (IDA & IBRD countries),TEA,2015,6664.53447337008,GDP_per_Capita
+Euro area,EMU,2024,46424.2413084574,GDP_per_Capita
+Euro area,EMU,2023,44797.6445281418,GDP_per_Capita
+Euro area,EMU,2022,41105.3462099324,GDP_per_Capita
+Euro area,EMU,2021,42432.2915720012,GDP_per_Capita
+Euro area,EMU,2020,37727.4543067337,GDP_per_Capita
+Euro area,EMU,2019,38679.6118917933,GDP_per_Capita
+Euro area,EMU,2018,39562.0814189751,GDP_per_Capita
+Euro area,EMU,2017,36691.2109171985,GDP_per_Capita
+Euro area,EMU,2016,34690.2425639991,GDP_per_Capita
+Euro area,EMU,2015,33928.614137702,GDP_per_Capita
+Europe & Central Asia,ECS,2024,31630.8552937604,GDP_per_Capita
+Europe & Central Asia,ECS,2023,30015.7640895399,GDP_per_Capita
+Europe & Central Asia,ECS,2022,27968.286148204,GDP_per_Capita
+Europe & Central Asia,ECS,2021,27700.9996673888,GDP_per_Capita
+Europe & Central Asia,ECS,2020,24187.2451763556,GDP_per_Capita
+Europe & Central Asia,ECS,2019,25045.1218961925,GDP_per_Capita
+Europe & Central Asia,ECS,2018,25435.6875035469,GDP_per_Capita
+Europe & Central Asia,ECS,2017,23839.7319723826,GDP_per_Capita
+Europe & Central Asia,ECS,2016,22554.6821198127,GDP_per_Capita
+Europe & Central Asia,ECS,2015,22742.4739859372,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2024,9801.70054676084,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2023,8609.12296290637,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2022,7264.37321853889,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2021,6632.57221034255,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2020,5734.46191312695,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2019,6036.15175345642,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2018,5947.15360517457,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2017,6129.93083517607,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2016,6023.54753164072,GDP_per_Capita
+Europe & Central Asia (excluding high income),ECA,2015,6338.80741019255,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2024,13364.4486876078,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2023,12070.5942969794,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2022,11422.1622613514,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2021,9992.00521619821,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2020,8455.78453528889,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2019,9040.92665915657,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2018,8885.56352555245,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2017,8571.09823045668,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2016,7679.02768410566,GDP_per_Capita
+Europe & Central Asia (IDA & IBRD countries),TEC,2015,8034.6842596255,GDP_per_Capita
+European Union,EUU,2024,43313.7668203916,GDP_per_Capita
+European Union,EUU,2023,41566.8992410802,GDP_per_Capita
+European Union,EUU,2022,38066.8240398192,GDP_per_Capita
+European Union,EUU,2021,39206.9663368683,GDP_per_Capita
+European Union,EUU,2020,34694.7105012203,GDP_per_Capita
+European Union,EUU,2019,35374.1493923083,GDP_per_Capita
+European Union,EUU,2018,36076.9018014875,GDP_per_Capita
+European Union,EUU,2017,33394.5944932308,GDP_per_Capita
+European Union,EUU,2016,31456.903580129,GDP_per_Capita
+European Union,EUU,2015,30771.6635221374,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2024,1769.61712634236,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2023,1937.31563489627,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2022,2088.53841318974,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2021,1971.21063087614,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2020,1786.56546928078,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2019,2066.72229050069,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2018,1880.92413745517,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2017,1880.15202721997,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2016,1833.36289214462,GDP_per_Capita
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2015,1917.61279729648,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2024,1220.84577070029,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2023,1157.85200500349,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2022,1123.26894975331,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2021,1062.58689269634,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2020,963.808519118256,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2019,984.553372875279,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2018,986.447970381036,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2017,944.105800649501,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2016,895.291971418288,GDP_per_Capita
+Heavily indebted poor countries (HIPC),HPC,2015,917.924140878178,GDP_per_Capita
+IBRD only,IBD,2024,8186.57476056638,GDP_per_Capita
+IBRD only,IBD,2023,7892.13359236419,GDP_per_Capita
+IBRD only,IBD,2022,7679.78639337734,GDP_per_Capita
+IBRD only,IBD,2021,7312.40590533832,GDP_per_Capita
+IBRD only,IBD,2020,6189.46595997499,GDP_per_Capita
+IBRD only,IBD,2019,6474.80427752959,GDP_per_Capita
+IBRD only,IBD,2018,6392.20731313147,GDP_per_Capita
+IBRD only,IBD,2017,6053.47287028013,GDP_per_Capita
+IBRD only,IBD,2016,5535.21577803788,GDP_per_Capita
+IBRD only,IBD,2015,5546.81934137697,GDP_per_Capita
+IDA & IBRD total,IBT,2024,6304.3969997243,GDP_per_Capita
+IDA & IBRD total,IBT,2023,6126.38809068241,GDP_per_Capita
+IDA & IBRD total,IBT,2022,6024.32591287554,GDP_per_Capita
+IDA & IBRD total,IBT,2021,5754.17990139812,GDP_per_Capita
+IDA & IBRD total,IBT,2020,4923.39708871472,GDP_per_Capita
+IDA & IBRD total,IBT,2019,5168.0348057586,GDP_per_Capita
+IDA & IBRD total,IBT,2018,5085.0801851085,GDP_per_Capita
+IDA & IBRD total,IBT,2017,4833.02970118675,GDP_per_Capita
+IDA & IBRD total,IBT,2016,4450.00988856601,GDP_per_Capita
+IDA & IBRD total,IBT,2015,4477.24409653758,GDP_per_Capita
+IDA blend,IDB,2024,1658.96290902751,GDP_per_Capita
+IDA blend,IDB,2023,1922.68195677238,GDP_per_Capita
+IDA blend,IDB,2022,2241.22931753571,GDP_per_Capita
+IDA blend,IDB,2021,2148.31628647273,GDP_per_Capita
+IDA blend,IDB,2020,2014.81189013082,GDP_per_Capita
+IDA blend,IDB,2019,2210.55539131628,GDP_per_Capita
+IDA blend,IDB,2018,1873.7385939606,GDP_per_Capita
+IDA blend,IDB,2017,1808.86674135882,GDP_per_Capita
+IDA blend,IDB,2016,1810.82104602308,GDP_per_Capita
+IDA blend,IDB,2015,1967.8941145813,GDP_per_Capita
+IDA only,IDX,2024,1395.67575971244,GDP_per_Capita
+IDA only,IDX,2023,1330.08005697828,GDP_per_Capita
+IDA only,IDX,2022,1333.98547158611,GDP_per_Capita
+IDA only,IDX,2021,1257.78054041357,GDP_per_Capita
+IDA only,IDX,2020,1172.52623503626,GDP_per_Capita
+IDA only,IDX,2019,1187.14057928369,GDP_per_Capita
+IDA only,IDX,2018,1159.99786764696,GDP_per_Capita
+IDA only,IDX,2017,1111.6681922431,GDP_per_Capita
+IDA only,IDX,2016,1054.71572764683,GDP_per_Capita
+IDA only,IDX,2015,1024.03892548547,GDP_per_Capita
+IDA total,IDA,2024,1487.2803211344,GDP_per_Capita
+IDA total,IDA,2023,1536.73358897841,GDP_per_Capita
+IDA total,IDA,2022,1651.01916315494,GDP_per_Capita
+IDA total,IDA,2021,1569.43031809587,GDP_per_Capita
+IDA total,IDA,2020,1467.74475406134,GDP_per_Capita
+IDA total,IDA,2019,1546.57261928545,GDP_per_Capita
+IDA total,IDA,2018,1411.20738303305,GDP_per_Capita
+IDA total,IDA,2017,1357.47789528252,GDP_per_Capita
+IDA total,IDA,2016,1321.74768141485,GDP_per_Capita
+IDA total,IDA,2015,1357.9051932623,GDP_per_Capita
+Late-demographic dividend,LTE,2024,12874.6436381177,GDP_per_Capita
+Late-demographic dividend,LTE,2023,12427.24971376,GDP_per_Capita
+Late-demographic dividend,LTE,2022,12287.4566066286,GDP_per_Capita
+Late-demographic dividend,LTE,2021,11760.0897155889,GDP_per_Capita
+Late-demographic dividend,LTE,2020,9874.06805462328,GDP_per_Capita
+Late-demographic dividend,LTE,2019,10120.4663725773,GDP_per_Capita
+Late-demographic dividend,LTE,2018,9966.8758096194,GDP_per_Capita
+Late-demographic dividend,LTE,2017,9138.44151395876,GDP_per_Capita
+Late-demographic dividend,LTE,2016,8297.33628667142,GDP_per_Capita
+Late-demographic dividend,LTE,2015,8331.63288950883,GDP_per_Capita
+Latin America & Caribbean,LCN,2024,10705.1067802788,GDP_per_Capita
+Latin America & Caribbean,LCN,2023,10507.6138782353,GDP_per_Capita
+Latin America & Caribbean,LCN,2022,9412.05924553392,GDP_per_Capita
+Latin America & Caribbean,LCN,2021,8292.15210222359,GDP_per_Capita
+Latin America & Caribbean,LCN,2020,7169.39235876451,GDP_per_Capita
+Latin America & Caribbean,LCN,2019,8539.95940708219,GDP_per_Capita
+Latin America & Caribbean,LCN,2018,8778.55673829884,GDP_per_Capita
+Latin America & Caribbean,LCN,2017,9065.82390216762,GDP_per_Capita
+Latin America & Caribbean,LCN,2016,8241.51169070648,GDP_per_Capita
+Latin America & Caribbean,LCN,2015,8546.9179023802,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2024,10065.5029056612,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2023,9891.4632795533,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2022,8838.67169511547,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2021,7694.61136917625,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2020,6651.15822114273,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2019,8006.02224102566,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2018,8231.91428708974,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2017,8568.05689042807,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2016,7751.59336930245,GDP_per_Capita
+Latin America & Caribbean (excluding high income),LAC,2015,8087.33242325425,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2024,10441.4685782421,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2023,10259.5487208892,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2022,9177.79711881332,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2021,8076.87634033777,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2020,6965.15053129735,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2019,8363.2081656376,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2018,8620.65095771156,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2017,8918.58515585187,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2016,8082.0851229591,GDP_per_Capita
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2015,8404.04978849743,GDP_per_Capita
+Least developed countries: UN classification,LDC,2024,1299.44368873396,GDP_per_Capita
+Least developed countries: UN classification,LDC,2023,1258.15690309732,GDP_per_Capita
+Least developed countries: UN classification,LDC,2022,1298.29338219278,GDP_per_Capita
+Least developed countries: UN classification,LDC,2021,1175.42321388464,GDP_per_Capita
+Least developed countries: UN classification,LDC,2020,1089.46260850363,GDP_per_Capita
+Least developed countries: UN classification,LDC,2019,1106.28664072321,GDP_per_Capita
+Least developed countries: UN classification,LDC,2018,1082.35070462921,GDP_per_Capita
+Least developed countries: UN classification,LDC,2017,1037.25514816682,GDP_per_Capita
+Least developed countries: UN classification,LDC,2016,968.123330592586,GDP_per_Capita
+Least developed countries: UN classification,LDC,2015,983.414934367096,GDP_per_Capita
+Low & middle income,LMY,2024,5874.03080372303,GDP_per_Capita
+Low & middle income,LMY,2023,5733.51584469729,GDP_per_Capita
+Low & middle income,LMY,2022,5626.69623782161,GDP_per_Capita
+Low & middle income,LMY,2021,5422.11312035073,GDP_per_Capita
+Low & middle income,LMY,2020,4646.47209072865,GDP_per_Capita
+Low & middle income,LMY,2019,4857.12471542798,GDP_per_Capita
+Low & middle income,LMY,2018,4773.03574184686,GDP_per_Capita
+Low & middle income,LMY,2017,4543.08689291431,GDP_per_Capita
+Low & middle income,LMY,2016,4211.54702250163,GDP_per_Capita
+Low & middle income,LMY,2015,4223.77742891002,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2024,6275.43469598207,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2023,6144.70308054742,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2022,6436.74030312288,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2021,5622.19134191977,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2020,4749.14341262891,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2019,5416.06362418233,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2018,5550.31969384997,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2017,5283.42471158364,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2016,5130.21030038801,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2015,5130.25978607342,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2024,2963.06913716955,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2023,2872.39008505083,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2022,3022.54814280134,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2021,2760.50031198582,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2020,2415.26254491139,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2019,2701.71325265282,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2018,2815.3901774218,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2017,2865.83515636992,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2016,2869.01813118566,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2015,2808.6233441937,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2024,2962.60094580465,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2023,2867.14499885351,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2022,3017.03706401547,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2021,2754.03924421055,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2020,2409.54729126605,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2019,2695.09130976796,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2018,2810.24942028442,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2017,2860.68231685818,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2016,2864.53445831005,GDP_per_Capita
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2015,2805.48695611112,GDP_per_Capita
+Middle income,MIC,2024,6507.45727213279,GDP_per_Capita
+Middle income,MIC,2023,6342.84660727863,GDP_per_Capita
+Middle income,MIC,2022,6209.92727259514,GDP_per_Capita
+Middle income,MIC,2021,5980.00050387597,GDP_per_Capita
+Middle income,MIC,2020,5110.03730012152,GDP_per_Capita
+Middle income,MIC,2019,5333.00944959533,GDP_per_Capita
+Middle income,MIC,2018,5231.9314869653,GDP_per_Capita
+Middle income,MIC,2017,4970.75305971396,GDP_per_Capita
+Middle income,MIC,2016,4598.01556540424,GDP_per_Capita
+Middle income,MIC,2015,4597.60474958281,GDP_per_Capita
+North America,NAC,2024,82808.120496409,GDP_per_Capita
+North America,NAC,2023,79647.6390981082,GDP_per_Capita
+North America,NAC,2022,75769.6975468613,GDP_per_Capita
+North America,NAC,2021,69532.9041926862,GDP_per_Capita
+North America,NAC,2020,62319.8671337986,GDP_per_Capita
+North America,NAC,2019,63306.810223782,GDP_per_Capita
+North America,NAC,2018,61228.2000482629,GDP_per_Capita
+North America,NAC,2017,58555.9003870103,GDP_per_Capita
+North America,NAC,2016,56416.7892083026,GDP_per_Capita
+North America,NAC,2015,55534.4614029189,GDP_per_Capita
+OECD members,OED,2024,48881.8109051634,GDP_per_Capita
+OECD members,OED,2023,47135.6137232065,GDP_per_Capita
+OECD members,OED,2022,44455.8357743973,GDP_per_Capita
+OECD members,OED,2021,43495.5049948213,GDP_per_Capita
+OECD members,OED,2020,38947.5669905773,GDP_per_Capita
+OECD members,OED,2019,39940.835037623,GDP_per_Capita
+OECD members,OED,2018,39756.7556647364,GDP_per_Capita
+OECD members,OED,2017,37802.8422452392,GDP_per_Capita
+OECD members,OED,2016,36407.3771727139,GDP_per_Capita
+OECD members,OED,2015,35931.9232791311,GDP_per_Capita
+Other small states,OSS,2024,16111.8328238083,GDP_per_Capita
+Other small states,OSS,2023,15346.6488924949,GDP_per_Capita
+Other small states,OSS,2022,14326.3081658507,GDP_per_Capita
+Other small states,OSS,2021,13718.3632503913,GDP_per_Capita
+Other small states,OSS,2020,11772.0946960495,GDP_per_Capita
+Other small states,OSS,2019,12908.1967698249,GDP_per_Capita
+Other small states,OSS,2018,13026.838449762,GDP_per_Capita
+Other small states,OSS,2017,11950.9760651787,GDP_per_Capita
+Other small states,OSS,2016,10813.3811118925,GDP_per_Capita
+Other small states,OSS,2015,10359.1167773921,GDP_per_Capita
+Pacific island small states,PSS,2024,4528.48364572376,GDP_per_Capita
+Pacific island small states,PSS,2023,4199.64948077192,GDP_per_Capita
+Pacific island small states,PSS,2022,3941.90128416234,GDP_per_Capita
+Pacific island small states,PSS,2021,3646.98862815783,GDP_per_Capita
+Pacific island small states,PSS,2020,3632.52907231285,GDP_per_Capita
+Pacific island small states,PSS,2019,4185.0758997627,GDP_per_Capita
+Pacific island small states,PSS,2018,4295.18182253285,GDP_per_Capita
+Pacific island small states,PSS,2017,4147.00368611764,GDP_per_Capita
+Pacific island small states,PSS,2016,3898.87961923979,GDP_per_Capita
+Pacific island small states,PSS,2015,3761.06673610832,GDP_per_Capita
+Post-demographic dividend,PST,2024,56385.0585145595,GDP_per_Capita
+Post-demographic dividend,PST,2023,54507.2154710128,GDP_per_Capita
+Post-demographic dividend,PST,2022,51597.0182783268,GDP_per_Capita
+Post-demographic dividend,PST,2021,50433.5519322417,GDP_per_Capita
+Post-demographic dividend,PST,2020,45174.5036479433,GDP_per_Capita
+Post-demographic dividend,PST,2019,46125.7453007656,GDP_per_Capita
+Post-demographic dividend,PST,2018,45787.7299792029,GDP_per_Capita
+Post-demographic dividend,PST,2017,43356.99969696,GDP_per_Capita
+Post-demographic dividend,PST,2016,41720.329677393,GDP_per_Capita
+Post-demographic dividend,PST,2015,40960.9089975196,GDP_per_Capita
+Pre-demographic dividend,PRE,2024,1372.71153525491,GDP_per_Capita
+Pre-demographic dividend,PRE,2023,1559.36615928619,GDP_per_Capita
+Pre-demographic dividend,PRE,2022,1769.1914721872,GDP_per_Capita
+Pre-demographic dividend,PRE,2021,1594.39804852433,GDP_per_Capita
+Pre-demographic dividend,PRE,2020,1497.18872625076,GDP_per_Capita
+Pre-demographic dividend,PRE,2019,1682.64777483043,GDP_per_Capita
+Pre-demographic dividend,PRE,2018,1452.10811367974,GDP_per_Capita
+Pre-demographic dividend,PRE,2017,1341.55710823713,GDP_per_Capita
+Pre-demographic dividend,PRE,2016,1318.65578321565,GDP_per_Capita
+Pre-demographic dividend,PRE,2015,1526.04099231967,GDP_per_Capita
+Small states,SST,2024,15409.264856078,GDP_per_Capita
+Small states,SST,2023,14360.785757405,GDP_per_Capita
+Small states,SST,2022,13644.5029834497,GDP_per_Capita
+Small states,SST,2021,12435.8612830054,GDP_per_Capita
+Small states,SST,2020,10730.4939107969,GDP_per_Capita
+Small states,SST,2019,11997.3036529705,GDP_per_Capita
+Small states,SST,2018,12064.6886372837,GDP_per_Capita
+Small states,SST,2017,11319.4921033734,GDP_per_Capita
+Small states,SST,2016,10492.0492970632,GDP_per_Capita
+Small states,SST,2015,10451.9964952878,GDP_per_Capita
+South Asia,SAS,2024,2601.82209529365,GDP_per_Capita
+South Asia,SAS,2023,2449.857142451,GDP_per_Capita
+South Asia,SAS,2022,2326.72890585805,GDP_per_Capita
+South Asia,SAS,2021,2273.72055805692,GDP_per_Capita
+South Asia,SAS,2020,1957.20343709781,GDP_per_Capita
+South Asia,SAS,2019,2067.05975680251,GDP_per_Capita
+South Asia,SAS,2018,1988.36633317988,GDP_per_Capita
+South Asia,SAS,2017,1956.06707563972,GDP_per_Capita
+South Asia,SAS,2016,1722.90703396273,GDP_per_Capita
+South Asia,SAS,2015,1570.54142452744,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2024,2601.82209529365,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2023,2449.857142451,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2022,2326.72890585805,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2021,2273.72055805692,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2020,1957.20343709781,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2019,2067.05975680251,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2018,1988.36633317988,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2017,1956.06707563972,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2016,1722.90703396273,GDP_per_Capita
+South Asia (IDA & IBRD),TSA,2015,1570.54142452744,GDP_per_Capita
+Sub-Saharan Africa,SSF,2024,1542.65844261619,GDP_per_Capita
+Sub-Saharan Africa,SSF,2023,1682.2261488119,GDP_per_Capita
+Sub-Saharan Africa,SSF,2022,1864.70686111924,GDP_per_Capita
+Sub-Saharan Africa,SSF,2021,1785.98118191144,GDP_per_Capita
+Sub-Saharan Africa,SSF,2020,1628.43873346869,GDP_per_Capita
+Sub-Saharan Africa,SSF,2019,1797.04121765415,GDP_per_Capita
+Sub-Saharan Africa,SSF,2018,1622.59575329634,GDP_per_Capita
+Sub-Saharan Africa,SSF,2017,1549.18831908585,GDP_per_Capita
+Sub-Saharan Africa,SSF,2016,1456.65211115929,GDP_per_Capita
+Sub-Saharan Africa,SSF,2015,1647.32085826836,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2024,1541.07573422834,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2023,1680.66097936273,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2022,1863.26040059117,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2021,1784.88774854725,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2020,1627.39235037313,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2019,1795.55378673641,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2018,1621.1285196776,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2017,1547.77467837023,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2016,1455.29231657117,GDP_per_Capita
+Sub-Saharan Africa (excluding high income),SSA,2015,1646.07300085129,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2024,1542.65844261619,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2023,1682.2261488119,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2022,1864.70686111925,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2021,1785.98118191144,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2020,1628.43873346869,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2019,1797.04121765415,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2018,1622.59575329634,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2017,1549.18831908585,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2016,1456.65211115929,GDP_per_Capita
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2015,1647.32085826836,GDP_per_Capita
+World,WLD,2024,13717.0909956338,GDP_per_Capita
+World,WLD,2023,13313.8575826001,GDP_per_Capita
+World,WLD,2022,12876.2377124072,GDP_per_Capita
+World,WLD,2021,12472.9074157191,GDP_per_Capita
+World,WLD,2020,10999.4917581781,GDP_per_Capita
+World,WLD,2019,11417.5958587724,GDP_per_Capita
+World,WLD,2018,11344.728168656,GDP_per_Capita
+World,WLD,2017,10784.3950896297,GDP_per_Capita
+World,WLD,2016,10239.4656645738,GDP_per_Capita
+World,WLD,2015,10191.9752512663,GDP_per_Capita
+Africa Eastern and Southern,AFE,2024,7.57169749274654,Unemployment
+Africa Eastern and Southern,AFE,2023,7.67654773372157,Unemployment
+Africa Eastern and Southern,AFE,2022,7.86947018999245,Unemployment
+Africa Eastern and Southern,AFE,2021,8.40741154700022,Unemployment
+Africa Eastern and Southern,AFE,2020,7.97430164130982,Unemployment
+Africa Eastern and Southern,AFE,2019,7.45910636823544,Unemployment
+Africa Eastern and Southern,AFE,2018,7.24484282680542,Unemployment
+Africa Eastern and Southern,AFE,2017,7.21491501896869,Unemployment
+Africa Eastern and Southern,AFE,2016,7.07442880999326,Unemployment
+Africa Eastern and Southern,AFE,2015,6.9309412585873,Unemployment
+Africa Western and Central,AFW,2024,3.17491538811068,Unemployment
+Africa Western and Central,AFW,2023,3.20335496340002,Unemployment
+Africa Western and Central,AFW,2022,3.59653801462938,Unemployment
+Africa Western and Central,AFW,2021,4.67076109003218,Unemployment
+Africa Western and Central,AFW,2020,4.7993062016358,Unemployment
+Africa Western and Central,AFW,2019,4.39390284484525,Unemployment
+Africa Western and Central,AFW,2018,4.33609979249296,Unemployment
+Africa Western and Central,AFW,2017,4.28464574730964,Unemployment
+Africa Western and Central,AFW,2016,4.16910166908106,Unemployment
+Africa Western and Central,AFW,2015,4.1727731083969,Unemployment
+Arab World,ARB,2024,9.26592419265216,Unemployment
+Arab World,ARB,2023,9.31338863204988,Unemployment
+Arab World,ARB,2022,9.74413095599936,Unemployment
+Arab World,ARB,2021,10.8627489086684,Unemployment
+Arab World,ARB,2020,11.2951503646669,Unemployment
+Arab World,ARB,2019,10.2137182910936,Unemployment
+Arab World,ARB,2018,10.6546406452031,Unemployment
+Arab World,ARB,2017,11.1152019032057,Unemployment
+Arab World,ARB,2016,10.8617161429412,Unemployment
+Arab World,ARB,2015,11.1524464292006,Unemployment
+Caribbean small states,CSS,2024,7.49180699898505,Unemployment
+Caribbean small states,CSS,2023,7.51281290895946,Unemployment
+Caribbean small states,CSS,2022,8.29867755889038,Unemployment
+Caribbean small states,CSS,2021,9.71327125079923,Unemployment
+Caribbean small states,CSS,2020,9.95181592662355,Unemployment
+Caribbean small states,CSS,2019,8.21142514691839,Unemployment
+Caribbean small states,CSS,2018,8.59708625490841,Unemployment
+Caribbean small states,CSS,2017,8.24674002522057,Unemployment
+Caribbean small states,CSS,2016,8.52897625860848,Unemployment
+Caribbean small states,CSS,2015,8.22453564269079,Unemployment
+Central Europe and the Baltics,CEB,2024,4.00056350955849,Unemployment
+Central Europe and the Baltics,CEB,2023,4.01230416616797,Unemployment
+Central Europe and the Baltics,CEB,2022,3.96540582731722,Unemployment
+Central Europe and the Baltics,CEB,2021,4.44508031221282,Unemployment
+Central Europe and the Baltics,CEB,2020,4.3496421220328,Unemployment
+Central Europe and the Baltics,CEB,2019,3.76072643211224,Unemployment
+Central Europe and the Baltics,CEB,2018,4.29483445753775,Unemployment
+Central Europe and the Baltics,CEB,2017,5.2771900084377,Unemployment
+Central Europe and the Baltics,CEB,2016,6.47626986745334,Unemployment
+Central Europe and the Baltics,CEB,2015,7.81260796234007,Unemployment
+Early-demographic dividend,EAR,2024,5.14374777945389,Unemployment
+Early-demographic dividend,EAR,2023,5.11313521249178,Unemployment
+Early-demographic dividend,EAR,2022,5.64296814018676,Unemployment
+Early-demographic dividend,EAR,2021,6.74359581980053,Unemployment
+Early-demographic dividend,EAR,2020,7.36417086549936,Unemployment
+Early-demographic dividend,EAR,2019,6.30970549335686,Unemployment
+Early-demographic dividend,EAR,2018,6.77526130131479,Unemployment
+Early-demographic dividend,EAR,2017,6.71806478492721,Unemployment
+Early-demographic dividend,EAR,2016,6.7341480328496,Unemployment
+Early-demographic dividend,EAR,2015,6.79324404164611,Unemployment
+East Asia & Pacific,EAS,2024,3.80594106189668,Unemployment
+East Asia & Pacific,EAS,2023,3.86187012642211,Unemployment
+East Asia & Pacific,EAS,2022,4.10032254258298,Unemployment
+East Asia & Pacific,EAS,2021,4.06219092494547,Unemployment
+East Asia & Pacific,EAS,2020,4.29658340250273,Unemployment
+East Asia & Pacific,EAS,2019,3.82442011949597,Unemployment
+East Asia & Pacific,EAS,2018,3.75442452697159,Unemployment
+East Asia & Pacific,EAS,2017,3.87456480348735,Unemployment
+East Asia & Pacific,EAS,2016,4.00393781457677,Unemployment
+East Asia & Pacific,EAS,2015,4.08987694775025,Unemployment
+East Asia & Pacific (excluding high income),EAP,2024,3.91370991631764,Unemployment
+East Asia & Pacific (excluding high income),EAP,2023,3.97712381690091,Unemployment
+East Asia & Pacific (excluding high income),EAP,2022,4.23491194246921,Unemployment
+East Asia & Pacific (excluding high income),EAP,2021,4.13328662810016,Unemployment
+East Asia & Pacific (excluding high income),EAP,2020,4.36943697408605,Unemployment
+East Asia & Pacific (excluding high income),EAP,2019,3.90432643103478,Unemployment
+East Asia & Pacific (excluding high income),EAP,2018,3.81235265554938,Unemployment
+East Asia & Pacific (excluding high income),EAP,2017,3.9216662036523,Unemployment
+East Asia & Pacific (excluding high income),EAP,2016,4.04312471702124,Unemployment
+East Asia & Pacific (excluding high income),EAP,2015,4.12458341898818,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2024,3.91959262359653,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2023,3.98514803684521,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2022,4.24711639501186,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2021,4.14006542894987,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2020,4.38103635885362,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2019,3.91155753249547,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2018,3.81860609641702,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2017,3.92821339454137,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2016,4.0503221911626,Unemployment
+East Asia & Pacific (IDA & IBRD countries),TEA,2015,4.13377205147225,Unemployment
+Euro area,EMU,2024,6.34778064605911,Unemployment
+Euro area,EMU,2023,6.52267389015226,Unemployment
+Euro area,EMU,2022,6.72976967374639,Unemployment
+Euro area,EMU,2021,7.69446992680361,Unemployment
+Euro area,EMU,2020,7.78262585986041,Unemployment
+Euro area,EMU,2019,7.44468187207381,Unemployment
+Euro area,EMU,2018,8.089323082041,Unemployment
+Euro area,EMU,2017,9.01311660134066,Unemployment
+Euro area,EMU,2016,9.98608545604403,Unemployment
+Euro area,EMU,2015,10.8477448563899,Unemployment
+Europe & Central Asia,ECS,2024,5.37221817940181,Unemployment
+Europe & Central Asia,ECS,2023,5.55238526456095,Unemployment
+Europe & Central Asia,ECS,2022,5.8460641099346,Unemployment
+Europe & Central Asia,ECS,2021,6.90011121093882,Unemployment
+Europe & Central Asia,ECS,2020,7.09507940679226,Unemployment
+Europe & Central Asia,ECS,2019,6.62369460842729,Unemployment
+Europe & Central Asia,ECS,2018,6.87656497801786,Unemployment
+Europe & Central Asia,ECS,2017,7.48554226672131,Unemployment
+Europe & Central Asia,ECS,2016,8.07810956714781,Unemployment
+Europe & Central Asia,ECS,2015,8.55823248897774,Unemployment
+Europe & Central Asia (excluding high income),ECA,2024,6.90688667537961,Unemployment
+Europe & Central Asia (excluding high income),ECA,2023,7.17961712726961,Unemployment
+Europe & Central Asia (excluding high income),ECA,2022,7.71538545377934,Unemployment
+Europe & Central Asia (excluding high income),ECA,2021,8.95407922243149,Unemployment
+Europe & Central Asia (excluding high income),ECA,2020,9.26814225066228,Unemployment
+Europe & Central Asia (excluding high income),ECA,2019,9.11807057814077,Unemployment
+Europe & Central Asia (excluding high income),ECA,2018,8.61159005290134,Unemployment
+Europe & Central Asia (excluding high income),ECA,2017,8.94336027365094,Unemployment
+Europe & Central Asia (excluding high income),ECA,2016,9.03756351375215,Unemployment
+Europe & Central Asia (excluding high income),ECA,2015,8.9610543144391,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2024,4.71563232155562,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2023,5.0769631792025,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2022,5.62584537984402,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2021,6.78803635122713,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2020,7.20291679357834,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2019,6.70220366105967,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2018,6.64992815855912,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2017,7.0901495889551,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2016,7.43861188713932,Unemployment
+Europe & Central Asia (IDA & IBRD countries),TEC,2015,7.60801134268431,Unemployment
+European Union,EUU,2024,5.92300803762815,Unemployment
+European Union,EUU,2023,6.02643653344515,Unemployment
+European Union,EUU,2022,6.16137258045926,Unemployment
+European Union,EUU,2021,7.02659354012655,Unemployment
+European Union,EUU,2020,7.05471356704802,Unemployment
+European Union,EUU,2019,6.67705052747452,Unemployment
+European Union,EUU,2018,7.24247265095853,Unemployment
+European Union,EUU,2017,8.13208945121752,Unemployment
+European Union,EUU,2016,9.1056944627421,Unemployment
+European Union,EUU,2015,10.0165353301996,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2024,5.31204149013724,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2023,5.46520269927549,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2022,5.92739795746175,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2021,7.00993136573565,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2020,6.91360373748921,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2019,6.33125289998288,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2018,6.42067670631726,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2017,6.44284318637044,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2016,6.23994062152389,Unemployment
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2015,5.93664001699928,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2024,4.1513349312603,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2023,4.19910039388827,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2022,4.43373072825994,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2021,4.93715177073133,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2020,5.02089641432522,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2019,4.32898652284681,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2018,4.33410256985773,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2017,4.36920088303381,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2016,4.36188759881032,Unemployment
+Heavily indebted poor countries (HIPC),HPC,2015,4.42098675547524,Unemployment
+IBRD only,IBD,2024,5.02160062447022,Unemployment
+IBRD only,IBD,2023,5.11483631019168,Unemployment
+IBRD only,IBD,2022,5.56994264084484,Unemployment
+IBRD only,IBD,2021,6.31312953704222,Unemployment
+IBRD only,IBD,2020,6.95128407575739,Unemployment
+IBRD only,IBD,2019,6.06655916125813,Unemployment
+IBRD only,IBD,2018,6.28190637378299,Unemployment
+IBRD only,IBD,2017,6.39131744182123,Unemployment
+IBRD only,IBD,2016,6.41617806380602,Unemployment
+IBRD only,IBD,2015,6.30417535482962,Unemployment
+IDA & IBRD total,IBT,2024,4.87492589830662,Unemployment
+IDA & IBRD total,IBT,2023,4.95229978677743,Unemployment
+IDA & IBRD total,IBT,2022,5.38688118322023,Unemployment
+IDA & IBRD total,IBT,2021,6.14426628538333,Unemployment
+IDA & IBRD total,IBT,2020,6.61408029513375,Unemployment
+IDA & IBRD total,IBT,2019,5.76754375212113,Unemployment
+IDA & IBRD total,IBT,2018,5.91052378397874,Unemployment
+IDA & IBRD total,IBT,2017,5.97437329582885,Unemployment
+IDA & IBRD total,IBT,2016,5.9532852798488,Unemployment
+IDA & IBRD total,IBT,2015,5.89281637093057,Unemployment
+IDA blend,IDB,2024,4.43949809013088,Unemployment
+IDA blend,IDB,2023,4.36958257524396,Unemployment
+IDA blend,IDB,2022,4.74456534673109,Unemployment
+IDA blend,IDB,2021,5.813781237265,Unemployment
+IDA blend,IDB,2020,5.79415278844651,Unemployment
+IDA blend,IDB,2019,5.0804070213856,Unemployment
+IDA blend,IDB,2018,4.76275439835545,Unemployment
+IDA blend,IDB,2017,4.34851254345894,Unemployment
+IDA blend,IDB,2016,3.73137542358032,Unemployment
+IDA blend,IDB,2015,4.00215322009935,Unemployment
+IDA only,IDX,2024,4.3967369419449,Unemployment
+IDA only,IDX,2023,4.47548995238531,Unemployment
+IDA only,IDX,2022,4.84575036237372,Unemployment
+IDA only,IDX,2021,5.4758211874645,Unemployment
+IDA only,IDX,2020,5.36883540058505,Unemployment
+IDA only,IDX,2019,4.58715903592676,Unemployment
+IDA only,IDX,2018,4.57603095021492,Unemployment
+IDA only,IDX,2017,4.63010594547981,Unemployment
+IDA only,IDX,2016,4.65649793185176,Unemployment
+IDA only,IDX,2015,4.66516707695412,Unemployment
+IDA total,IDA,2024,4.41260437296088,Unemployment
+IDA total,IDA,2023,4.4365457830767,Unemployment
+IDA total,IDA,2022,4.80930057278539,Unemployment
+IDA total,IDA,2021,5.59743166548829,Unemployment
+IDA total,IDA,2020,5.52030439819486,Unemployment
+IDA total,IDA,2019,4.76341458315545,Unemployment
+IDA total,IDA,2018,4.64268643897519,Unemployment
+IDA total,IDA,2017,4.52920643847786,Unemployment
+IDA total,IDA,2016,4.32363603508757,Unemployment
+IDA total,IDA,2015,4.42667989026364,Unemployment
+Late-demographic dividend,LTE,2024,4.59750117083053,Unemployment
+Late-demographic dividend,LTE,2023,4.795456897897,Unemployment
+Late-demographic dividend,LTE,2022,5.19342173354142,Unemployment
+Late-demographic dividend,LTE,2021,5.50538471355182,Unemployment
+Late-demographic dividend,LTE,2020,5.93153762506637,Unemployment
+Late-demographic dividend,LTE,2019,5.19591640696366,Unemployment
+Late-demographic dividend,LTE,2018,5.05006029808032,Unemployment
+Late-demographic dividend,LTE,2017,5.27038544833334,Unemployment
+Late-demographic dividend,LTE,2016,5.2806539060794,Unemployment
+Late-demographic dividend,LTE,2015,5.11139944235291,Unemployment
+Latin America & Caribbean,LCN,2024,5.86943289832019,Unemployment
+Latin America & Caribbean,LCN,2023,6.19254754786298,Unemployment
+Latin America & Caribbean,LCN,2022,6.93153207639263,Unemployment
+Latin America & Caribbean,LCN,2021,9.14468412313157,Unemployment
+Latin America & Caribbean,LCN,2020,10.214072797585,Unemployment
+Latin America & Caribbean,LCN,2019,8.00061467672947,Unemployment
+Latin America & Caribbean,LCN,2018,7.93331984460849,Unemployment
+Latin America & Caribbean,LCN,2017,8.02820612705932,Unemployment
+Latin America & Caribbean,LCN,2016,7.73682468877475,Unemployment
+Latin America & Caribbean,LCN,2015,6.67695891386519,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2024,5.7278348014991,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2023,6.06496995571875,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2022,6.83824311969363,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2021,9.08714668261223,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2020,10.1125058323335,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2019,8.0031866353429,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2018,7.9491088470884,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2017,8.06804526490034,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2016,7.76472151764398,Unemployment
+Latin America & Caribbean (excluding high income),LAC,2015,6.6503628849075,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2024,5.9308852770292,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2023,6.26268991297245,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2022,7.01556949606688,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2021,9.26330031941499,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2020,10.355452107179,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2019,8.10633851896146,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2018,8.03589728630349,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2017,8.12865999426483,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2016,7.82039688517988,Unemployment
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2015,6.7292474127348,Unemployment
+Least developed countries: UN classification,LDC,2024,4.63280465033072,Unemployment
+Least developed countries: UN classification,LDC,2023,4.70150733081641,Unemployment
+Least developed countries: UN classification,LDC,2022,5.05335918611166,Unemployment
+Least developed countries: UN classification,LDC,2021,5.73711716533604,Unemployment
+Least developed countries: UN classification,LDC,2020,5.60086950090988,Unemployment
+Least developed countries: UN classification,LDC,2019,4.87497607678154,Unemployment
+Least developed countries: UN classification,LDC,2018,4.87754288880162,Unemployment
+Least developed countries: UN classification,LDC,2017,4.95341590091408,Unemployment
+Least developed countries: UN classification,LDC,2016,4.89297336347609,Unemployment
+Least developed countries: UN classification,LDC,2015,4.82798162931171,Unemployment
+Low & middle income,LMY,2024,4.91415352193048,Unemployment
+Low & middle income,LMY,2023,4.97693562706687,Unemployment
+Low & middle income,LMY,2022,5.41429545248603,Unemployment
+Low & middle income,LMY,2021,6.16482463440876,Unemployment
+Low & middle income,LMY,2020,6.61993043653694,Unemployment
+Low & middle income,LMY,2019,5.79766416170734,Unemployment
+Low & middle income,LMY,2018,5.93231543498439,Unemployment
+Low & middle income,LMY,2017,5.97968341182999,Unemployment
+Low & middle income,LMY,2016,5.93516153167366,Unemployment
+Low & middle income,LMY,2015,5.85653298559457,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2024,7.84018773728947,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2023,7.79272191834479,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2022,8.23898776216766,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2021,9.00366611562493,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2020,9.14819309323363,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2019,8.33082967841649,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2018,8.53535637968999,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2017,8.5198428948238,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2016,8.0751146709309,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2015,8.36498933286657,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2024,8.70657329890235,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2023,8.59209919735259,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2022,8.9382675467404,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2021,9.6948074926195,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2020,9.77596723068346,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2019,9.06488013658605,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2018,9.28194998275843,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2017,9.25338345180518,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2016,8.75542082657381,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2015,9.05052035727651,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2024,8.70657329890235,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2023,8.59209919735259,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2022,8.83598059809406,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2021,9.58930430798614,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2020,9.67954007701653,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2019,8.96317446023269,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2018,9.1788143786994,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2017,9.15400226751887,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2016,8.66507565229991,Unemployment
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2015,8.96791885955849,Unemployment
+Middle income,MIC,2024,4.91644475196583,Unemployment
+Middle income,MIC,2023,4.96756774789441,Unemployment
+Middle income,MIC,2022,5.42949094564464,Unemployment
+Middle income,MIC,2021,6.19670261206738,Unemployment
+Middle income,MIC,2020,6.69849633442844,Unemployment
+Middle income,MIC,2019,5.86054208956752,Unemployment
+Middle income,MIC,2018,6.00981501156322,Unemployment
+Middle income,MIC,2017,6.05518297615024,Unemployment
+Middle income,MIC,2016,6.01421235038408,Unemployment
+Middle income,MIC,2015,5.93705456165038,Unemployment
+North America,NAC,2024,4.29029945331562,Unemployment
+North America,NAC,2023,3.8406106523085,Unemployment
+North America,NAC,2022,3.83310095020415,Unemployment
+North America,NAC,2021,5.59210953628448,Unemployment
+North America,NAC,2020,8.2305997250471,Unemployment
+North America,NAC,2019,3.890566885067,Unemployment
+North America,NAC,2018,4.10721129091519,Unemployment
+North America,NAC,2017,4.57971738602629,Unemployment
+North America,NAC,2016,5.10340701910414,Unemployment
+North America,NAC,2015,5.4606408215288,Unemployment
+OECD members,OED,2024,4.90917859417164,Unemployment
+OECD members,OED,2023,4.82631374195204,Unemployment
+OECD members,OED,2022,4.99493064713263,Unemployment
+OECD members,OED,2021,6.19605024177905,Unemployment
+OECD members,OED,2020,7.15007422562512,Unemployment
+OECD members,OED,2019,5.38695191058807,Unemployment
+OECD members,OED,2018,5.47444010714932,Unemployment
+OECD members,OED,2017,5.9177915757262,Unemployment
+OECD members,OED,2016,6.43777999780825,Unemployment
+OECD members,OED,2015,6.86087280016011,Unemployment
+Other small states,OSS,2024,8.48668976701629,Unemployment
+Other small states,OSS,2023,8.44487902544127,Unemployment
+Other small states,OSS,2022,9.01147513544492,Unemployment
+Other small states,OSS,2021,9.49668399234599,Unemployment
+Other small states,OSS,2020,9.99575648409841,Unemployment
+Other small states,OSS,2019,8.37803693303246,Unemployment
+Other small states,OSS,2018,8.78845724438525,Unemployment
+Other small states,OSS,2017,9.26010688179757,Unemployment
+Other small states,OSS,2016,9.69565767751643,Unemployment
+Other small states,OSS,2015,9.99952511697503,Unemployment
+Pacific island small states,PSS,2024,3.52751412823486,Unemployment
+Pacific island small states,PSS,2023,3.52057525691559,Unemployment
+Pacific island small states,PSS,2022,3.60681620269367,Unemployment
+Pacific island small states,PSS,2021,3.35468526106548,Unemployment
+Pacific island small states,PSS,2020,3.30655660526839,Unemployment
+Pacific island small states,PSS,2019,3.32798136589447,Unemployment
+Pacific island small states,PSS,2018,3.35231302156857,Unemployment
+Pacific island small states,PSS,2017,3.40034043733734,Unemployment
+Pacific island small states,PSS,2016,3.36311039358415,Unemployment
+Pacific island small states,PSS,2015,3.37020462675283,Unemployment
+Post-demographic dividend,PST,2024,4.61212708203082,Unemployment
+Post-demographic dividend,PST,2023,4.46960383607434,Unemployment
+Post-demographic dividend,PST,2022,4.52602226819937,Unemployment
+Post-demographic dividend,PST,2021,5.80602995350964,Unemployment
+Post-demographic dividend,PST,2020,6.72548575920498,Unemployment
+Post-demographic dividend,PST,2019,4.93863793927205,Unemployment
+Post-demographic dividend,PST,2018,5.29340998979908,Unemployment
+Post-demographic dividend,PST,2017,5.85021474599449,Unemployment
+Post-demographic dividend,PST,2016,6.41054588620563,Unemployment
+Post-demographic dividend,PST,2015,6.88380194224391,Unemployment
+Pre-demographic dividend,PRE,2024,4.53734249793927,Unemployment
+Pre-demographic dividend,PRE,2023,4.65198898265421,Unemployment
+Pre-demographic dividend,PRE,2022,4.97495099823102,Unemployment
+Pre-demographic dividend,PRE,2021,5.76848661848567,Unemployment
+Pre-demographic dividend,PRE,2020,5.89078404749377,Unemployment
+Pre-demographic dividend,PRE,2019,5.38924122021237,Unemployment
+Pre-demographic dividend,PRE,2018,5.329274803435,Unemployment
+Pre-demographic dividend,PRE,2017,5.2669199218143,Unemployment
+Pre-demographic dividend,PRE,2016,5.00843089695962,Unemployment
+Pre-demographic dividend,PRE,2015,4.92874848701501,Unemployment
+Small states,SST,2024,7.68067610421584,Unemployment
+Small states,SST,2023,7.66141080204045,Unemployment
+Small states,SST,2022,8.21647080688741,Unemployment
+Small states,SST,2021,8.82676059647368,Unemployment
+Small states,SST,2020,9.20499420465331,Unemployment
+Small states,SST,2019,7.75168865751208,Unemployment
+Small states,SST,2018,8.10689854999494,Unemployment
+Small states,SST,2017,8.32778127632623,Unemployment
+Small states,SST,2016,8.66740053405155,Unemployment
+Small states,SST,2015,8.78391504425951,Unemployment
+South Asia,SAS,2024,4.19214668978211,Unemployment
+South Asia,SAS,2023,4.16220090187648,Unemployment
+South Asia,SAS,2022,4.86631704704624,Unemployment
+South Asia,SAS,2021,6.33048938390488,Unemployment
+South Asia,SAS,2020,7.62561175204578,Unemployment
+South Asia,SAS,2019,6.30644937347767,Unemployment
+South Asia,SAS,2018,7.28140399591901,Unemployment
+South Asia,SAS,2017,7.24969569674111,Unemployment
+South Asia,SAS,2016,7.25080318686175,Unemployment
+South Asia,SAS,2015,7.27349261228767,Unemployment
+South Asia (IDA & IBRD),TSA,2024,4.19214668978211,Unemployment
+South Asia (IDA & IBRD),TSA,2023,4.16220090187648,Unemployment
+South Asia (IDA & IBRD),TSA,2022,4.86631704704624,Unemployment
+South Asia (IDA & IBRD),TSA,2021,6.33048938390488,Unemployment
+South Asia (IDA & IBRD),TSA,2020,7.62561175204578,Unemployment
+South Asia (IDA & IBRD),TSA,2019,6.30644937347767,Unemployment
+South Asia (IDA & IBRD),TSA,2018,7.28140399591901,Unemployment
+South Asia (IDA & IBRD),TSA,2017,7.24969569674111,Unemployment
+South Asia (IDA & IBRD),TSA,2016,7.25080318686175,Unemployment
+South Asia (IDA & IBRD),TSA,2015,7.27349261228767,Unemployment
+Sub-Saharan Africa,SSF,2024,5.6711358365663,Unemployment
+Sub-Saharan Africa,SSF,2023,5.76152900751665,Unemployment
+Sub-Saharan Africa,SSF,2022,6.08211610820711,Unemployment
+Sub-Saharan Africa,SSF,2021,6.84750929089377,Unemployment
+Sub-Saharan Africa,SSF,2020,6.65249326111529,Unemployment
+Sub-Saharan Africa,SSF,2019,6.18089551293782,Unemployment
+Sub-Saharan Africa,SSF,2018,6.03233771776817,Unemployment
+Sub-Saharan Africa,SSF,2017,5.99391143462101,Unemployment
+Sub-Saharan Africa,SSF,2016,5.86589334716284,Unemployment
+Sub-Saharan Africa,SSF,2015,5.78723856454759,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2024,5.6711358365663,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2023,5.76152900751665,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2022,6.08211610820711,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2021,6.84750929089377,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2020,6.65249326111529,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2019,6.18089551293782,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2018,6.03233771776817,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2017,5.99391143462101,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2016,5.86589334716284,Unemployment
+Sub-Saharan Africa (excluding high income),SSA,2015,5.78723856454759,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2024,5.6711358365663,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2023,5.76152900751665,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2022,6.08211610820711,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2021,6.84750929089377,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2020,6.65249326111529,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2019,6.18089551293783,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2018,6.03233771776817,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2017,5.99391143462101,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2016,5.86589334716284,Unemployment
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2015,5.78723856454759,Unemployment
+World,WLD,2024,4.80627976615483,Unemployment
+World,WLD,2023,4.84991713588619,Unemployment
+World,WLD,2022,5.23462796913747,Unemployment
+World,WLD,2021,6.04556088000376,Unemployment
+World,WLD,2020,6.58768935720693,Unemployment
+World,WLD,2019,5.58847960382446,Unemployment
+World,WLD,2018,5.7595415280045,Unemployment
+World,WLD,2017,5.89802388961045,Unemployment
+World,WLD,2016,5.97088327776689,Unemployment
+World,WLD,2015,5.9985085966435,Unemployment
+Africa Eastern and Southern,AFE,2024,28.8,Internet_Users
+Africa Eastern and Southern,AFE,2023,27.8,Internet_Users
+Africa Eastern and Southern,AFE,2022,26.8,Internet_Users
+Africa Eastern and Southern,AFE,2021,25.0,Internet_Users
+Africa Eastern and Southern,AFE,2020,23.5,Internet_Users
+Africa Eastern and Southern,AFE,2019,21.6,Internet_Users
+Africa Eastern and Southern,AFE,2018,19.6,Internet_Users
+Africa Eastern and Southern,AFE,2017,17.3,Internet_Users
+Africa Eastern and Southern,AFE,2016,16.3,Internet_Users
+Africa Eastern and Southern,AFE,2015,14.3,Internet_Users
+Africa Western and Central,AFW,2024,40.0,Internet_Users
+Africa Western and Central,AFW,2023,38.5,Internet_Users
+Africa Western and Central,AFW,2022,37.5,Internet_Users
+Africa Western and Central,AFW,2021,34.7,Internet_Users
+Africa Western and Central,AFW,2020,31.5,Internet_Users
+Africa Western and Central,AFW,2019,28.5,Internet_Users
+Africa Western and Central,AFW,2018,25.7,Internet_Users
+Africa Western and Central,AFW,2017,23.8,Internet_Users
+Africa Western and Central,AFW,2016,20.9,Internet_Users
+Africa Western and Central,AFW,2015,18.6,Internet_Users
+Arab World,ARB,2024,,Internet_Users
+Arab World,ARB,2023,,Internet_Users
+Arab World,ARB,2022,,Internet_Users
+Arab World,ARB,2021,,Internet_Users
+Arab World,ARB,2020,,Internet_Users
+Arab World,ARB,2019,,Internet_Users
+Arab World,ARB,2018,,Internet_Users
+Arab World,ARB,2017,,Internet_Users
+Arab World,ARB,2016,,Internet_Users
+Arab World,ARB,2015,,Internet_Users
+Caribbean small states,CSS,2024,,Internet_Users
+Caribbean small states,CSS,2023,,Internet_Users
+Caribbean small states,CSS,2022,,Internet_Users
+Caribbean small states,CSS,2021,,Internet_Users
+Caribbean small states,CSS,2020,,Internet_Users
+Caribbean small states,CSS,2019,,Internet_Users
+Caribbean small states,CSS,2018,,Internet_Users
+Caribbean small states,CSS,2017,,Internet_Users
+Caribbean small states,CSS,2016,,Internet_Users
+Caribbean small states,CSS,2015,,Internet_Users
+Central Europe and the Baltics,CEB,2024,,Internet_Users
+Central Europe and the Baltics,CEB,2023,,Internet_Users
+Central Europe and the Baltics,CEB,2022,,Internet_Users
+Central Europe and the Baltics,CEB,2021,,Internet_Users
+Central Europe and the Baltics,CEB,2020,,Internet_Users
+Central Europe and the Baltics,CEB,2019,,Internet_Users
+Central Europe and the Baltics,CEB,2018,,Internet_Users
+Central Europe and the Baltics,CEB,2017,,Internet_Users
+Central Europe and the Baltics,CEB,2016,,Internet_Users
+Central Europe and the Baltics,CEB,2015,,Internet_Users
+Early-demographic dividend,EAR,2024,,Internet_Users
+Early-demographic dividend,EAR,2023,,Internet_Users
+Early-demographic dividend,EAR,2022,,Internet_Users
+Early-demographic dividend,EAR,2021,,Internet_Users
+Early-demographic dividend,EAR,2020,,Internet_Users
+Early-demographic dividend,EAR,2019,,Internet_Users
+Early-demographic dividend,EAR,2018,,Internet_Users
+Early-demographic dividend,EAR,2017,,Internet_Users
+Early-demographic dividend,EAR,2016,,Internet_Users
+Early-demographic dividend,EAR,2015,,Internet_Users
+East Asia & Pacific,EAS,2024,86.6,Internet_Users
+East Asia & Pacific,EAS,2023,84.9,Internet_Users
+East Asia & Pacific,EAS,2022,82.4,Internet_Users
+East Asia & Pacific,EAS,2021,78.8,Internet_Users
+East Asia & Pacific,EAS,2020,73.9,Internet_Users
+East Asia & Pacific,EAS,2019,67.1,Internet_Users
+East Asia & Pacific,EAS,2018,62.5,Internet_Users
+East Asia & Pacific,EAS,2017,57.8,Internet_Users
+East Asia & Pacific,EAS,2016,53.9,Internet_Users
+East Asia & Pacific,EAS,2015,48.3,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2024,86.1,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2023,84.2,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2022,81.6,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2021,77.6,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2020,72.2,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2019,64.0,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2018,59.1,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2017,53.9,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2016,49.6,Internet_Users
+East Asia & Pacific (excluding high income),EAP,2015,43.5,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2024,86.8,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2023,85.0,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2022,82.3,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2021,78.3,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2020,72.7,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2019,64.3,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2018,59.8,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2017,54.6,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2016,50.2,Internet_Users
+East Asia & Pacific (IDA & IBRD countries),TEA,2015,44.1,Internet_Users
+Euro area,EMU,2024,,Internet_Users
+Euro area,EMU,2023,,Internet_Users
+Euro area,EMU,2022,,Internet_Users
+Euro area,EMU,2021,,Internet_Users
+Euro area,EMU,2020,,Internet_Users
+Euro area,EMU,2019,,Internet_Users
+Euro area,EMU,2018,,Internet_Users
+Euro area,EMU,2017,,Internet_Users
+Euro area,EMU,2016,,Internet_Users
+Euro area,EMU,2015,,Internet_Users
+Europe & Central Asia,ECS,2024,90.9,Internet_Users
+Europe & Central Asia,ECS,2023,89.6,Internet_Users
+Europe & Central Asia,ECS,2022,87.9,Internet_Users
+Europe & Central Asia,ECS,2021,86.3,Internet_Users
+Europe & Central Asia,ECS,2020,83.4,Internet_Users
+Europe & Central Asia,ECS,2019,80.3,Internet_Users
+Europe & Central Asia,ECS,2018,78.1,Internet_Users
+Europe & Central Asia,ECS,2017,74.5,Internet_Users
+Europe & Central Asia,ECS,2016,72.3,Internet_Users
+Europe & Central Asia,ECS,2015,69.9,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2024,85.8,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2023,84.6,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2022,82.0,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2021,79.1,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2020,74.5,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2019,70.3,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2018,65.8,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2017,60.6,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2016,56.2,Internet_Users
+Europe & Central Asia (excluding high income),ECA,2015,51.9,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2024,88.9,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2023,87.3,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2022,85.2,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2021,82.6,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2020,78.6,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2019,75.2,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2018,71.8,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2017,67.0,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2016,63.3,Internet_Users
+Europe & Central Asia (IDA & IBRD countries),TEC,2015,59.4,Internet_Users
+European Union,EUU,2024,,Internet_Users
+European Union,EUU,2023,,Internet_Users
+European Union,EUU,2022,,Internet_Users
+European Union,EUU,2021,,Internet_Users
+European Union,EUU,2020,,Internet_Users
+European Union,EUU,2019,,Internet_Users
+European Union,EUU,2018,,Internet_Users
+European Union,EUU,2017,,Internet_Users
+European Union,EUU,2016,,Internet_Users
+European Union,EUU,2015,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2024,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2023,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2022,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2021,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2020,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2019,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2018,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2017,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2016,,Internet_Users
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2015,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2024,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2023,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2022,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2021,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2020,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2019,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2018,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2017,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2016,,Internet_Users
+Heavily indebted poor countries (HIPC),HPC,2015,,Internet_Users
+IBRD only,IBD,2024,79.9,Internet_Users
+IBRD only,IBD,2023,77.3,Internet_Users
+IBRD only,IBD,2022,74.4,Internet_Users
+IBRD only,IBD,2021,70.3,Internet_Users
+IBRD only,IBD,2020,65.4,Internet_Users
+IBRD only,IBD,2019,56.3,Internet_Users
+IBRD only,IBD,2018,50.3,Internet_Users
+IBRD only,IBD,2017,46.6,Internet_Users
+IBRD only,IBD,2016,43.2,Internet_Users
+IBRD only,IBD,2015,39.1,Internet_Users
+IDA & IBRD total,IBT,2024,67.7,Internet_Users
+IDA & IBRD total,IBT,2023,65.5,Internet_Users
+IDA & IBRD total,IBT,2022,63.0,Internet_Users
+IDA & IBRD total,IBT,2021,59.3,Internet_Users
+IDA & IBRD total,IBT,2020,55.1,Internet_Users
+IDA & IBRD total,IBT,2019,47.8,Internet_Users
+IDA & IBRD total,IBT,2018,42.9,Internet_Users
+IDA & IBRD total,IBT,2017,39.5,Internet_Users
+IDA & IBRD total,IBT,2016,36.4,Internet_Users
+IDA & IBRD total,IBT,2015,32.8,Internet_Users
+IDA blend,IDB,2024,41.2,Internet_Users
+IDA blend,IDB,2023,38.3,Internet_Users
+IDA blend,IDB,2022,36.5,Internet_Users
+IDA blend,IDB,2021,32.4,Internet_Users
+IDA blend,IDB,2020,28.7,Internet_Users
+IDA blend,IDB,2019,26.9,Internet_Users
+IDA blend,IDB,2018,24.1,Internet_Users
+IDA blend,IDB,2017,22.3,Internet_Users
+IDA blend,IDB,2016,20.6,Internet_Users
+IDA blend,IDB,2015,19.0,Internet_Users
+IDA only,IDX,2024,33.9,Internet_Users
+IDA only,IDX,2023,32.5,Internet_Users
+IDA only,IDX,2022,30.7,Internet_Users
+IDA only,IDX,2021,28.4,Internet_Users
+IDA only,IDX,2020,26.0,Internet_Users
+IDA only,IDX,2019,22.8,Internet_Users
+IDA only,IDX,2018,20.9,Internet_Users
+IDA only,IDX,2017,17.5,Internet_Users
+IDA only,IDX,2016,14.9,Internet_Users
+IDA only,IDX,2015,11.6,Internet_Users
+IDA total,IDA,2024,36.4,Internet_Users
+IDA total,IDA,2023,34.5,Internet_Users
+IDA total,IDA,2022,32.8,Internet_Users
+IDA total,IDA,2021,29.8,Internet_Users
+IDA total,IDA,2020,27.0,Internet_Users
+IDA total,IDA,2019,24.2,Internet_Users
+IDA total,IDA,2018,22.0,Internet_Users
+IDA total,IDA,2017,19.2,Internet_Users
+IDA total,IDA,2016,16.9,Internet_Users
+IDA total,IDA,2015,14.2,Internet_Users
+Late-demographic dividend,LTE,2024,,Internet_Users
+Late-demographic dividend,LTE,2023,,Internet_Users
+Late-demographic dividend,LTE,2022,,Internet_Users
+Late-demographic dividend,LTE,2021,,Internet_Users
+Late-demographic dividend,LTE,2020,,Internet_Users
+Late-demographic dividend,LTE,2019,,Internet_Users
+Late-demographic dividend,LTE,2018,,Internet_Users
+Late-demographic dividend,LTE,2017,,Internet_Users
+Late-demographic dividend,LTE,2016,,Internet_Users
+Late-demographic dividend,LTE,2015,,Internet_Users
+Latin America & Caribbean,LCN,2024,81.7,Internet_Users
+Latin America & Caribbean,LCN,2023,80.0,Internet_Users
+Latin America & Caribbean,LCN,2022,77.1,Internet_Users
+Latin America & Caribbean,LCN,2021,75.8,Internet_Users
+Latin America & Caribbean,LCN,2020,73.8,Internet_Users
+Latin America & Caribbean,LCN,2019,67.8,Internet_Users
+Latin America & Caribbean,LCN,2018,63.5,Internet_Users
+Latin America & Caribbean,LCN,2017,60.2,Internet_Users
+Latin America & Caribbean,LCN,2016,57.5,Internet_Users
+Latin America & Caribbean,LCN,2015,54.4,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2024,81.4,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2023,79.7,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2022,76.6,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2021,75.3,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2020,73.3,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2019,67.9,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2018,62.6,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2017,59.2,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2016,56.4,Internet_Users
+Latin America & Caribbean (excluding high income),LAC,2015,53.3,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2024,81.8,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2023,80.2,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2022,77.3,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2021,75.9,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2020,73.8,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2019,67.7,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2018,63.5,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2017,60.2,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2016,57.7,Internet_Users
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2015,54.7,Internet_Users
+Least developed countries: UN classification,LDC,2024,31.4,Internet_Users
+Least developed countries: UN classification,LDC,2023,29.9,Internet_Users
+Least developed countries: UN classification,LDC,2022,28.2,Internet_Users
+Least developed countries: UN classification,LDC,2021,26.1,Internet_Users
+Least developed countries: UN classification,LDC,2020,24.1,Internet_Users
+Least developed countries: UN classification,LDC,2019,21.2,Internet_Users
+Least developed countries: UN classification,LDC,2018,19.5,Internet_Users
+Least developed countries: UN classification,LDC,2017,16.2,Internet_Users
+Least developed countries: UN classification,LDC,2016,13.8,Internet_Users
+Least developed countries: UN classification,LDC,2015,10.7,Internet_Users
+Low & middle income,LMY,2024,,Internet_Users
+Low & middle income,LMY,2023,,Internet_Users
+Low & middle income,LMY,2022,,Internet_Users
+Low & middle income,LMY,2021,,Internet_Users
+Low & middle income,LMY,2020,,Internet_Users
+Low & middle income,LMY,2019,,Internet_Users
+Low & middle income,LMY,2018,,Internet_Users
+Low & middle income,LMY,2017,,Internet_Users
+Low & middle income,LMY,2016,,Internet_Users
+Low & middle income,LMY,2015,,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2024,61.5,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2023,59.5,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2022,57.8,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2021,54.2,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2020,50.6,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2019,46.0,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2018,42.3,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2017,39.7,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2016,35.0,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2015,31.8,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2024,58.0,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2023,55.9,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2022,54.1,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2021,50.2,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2020,46.4,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2019,41.5,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2018,37.6,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2017,34.8,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2016,30.8,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2015,27.6,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2024,57.8,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2023,55.7,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2022,53.8,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2021,50.0,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2020,46.2,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2019,41.3,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2018,37.4,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2017,34.6,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2016,30.6,Internet_Users
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2015,27.4,Internet_Users
+Middle income,MIC,2024,,Internet_Users
+Middle income,MIC,2023,,Internet_Users
+Middle income,MIC,2022,,Internet_Users
+Middle income,MIC,2021,,Internet_Users
+Middle income,MIC,2020,,Internet_Users
+Middle income,MIC,2019,,Internet_Users
+Middle income,MIC,2018,,Internet_Users
+Middle income,MIC,2017,,Internet_Users
+Middle income,MIC,2016,,Internet_Users
+Middle income,MIC,2015,,Internet_Users
+North America,NAC,2024,94.4,Internet_Users
+North America,NAC,2023,93.3,Internet_Users
+North America,NAC,2022,92.6,Internet_Users
+North America,NAC,2021,91.5,Internet_Users
+North America,NAC,2020,90.5,Internet_Users
+North America,NAC,2019,89.7,Internet_Users
+North America,NAC,2018,89.1,Internet_Users
+North America,NAC,2017,87.8,Internet_Users
+North America,NAC,2016,86.1,Internet_Users
+North America,NAC,2015,76.1,Internet_Users
+OECD members,OED,2024,,Internet_Users
+OECD members,OED,2023,,Internet_Users
+OECD members,OED,2022,,Internet_Users
+OECD members,OED,2021,,Internet_Users
+OECD members,OED,2020,,Internet_Users
+OECD members,OED,2019,,Internet_Users
+OECD members,OED,2018,,Internet_Users
+OECD members,OED,2017,,Internet_Users
+OECD members,OED,2016,,Internet_Users
+OECD members,OED,2015,,Internet_Users
+Other small states,OSS,2024,,Internet_Users
+Other small states,OSS,2023,,Internet_Users
+Other small states,OSS,2022,,Internet_Users
+Other small states,OSS,2021,,Internet_Users
+Other small states,OSS,2020,,Internet_Users
+Other small states,OSS,2019,,Internet_Users
+Other small states,OSS,2018,,Internet_Users
+Other small states,OSS,2017,,Internet_Users
+Other small states,OSS,2016,,Internet_Users
+Other small states,OSS,2015,,Internet_Users
+Pacific island small states,PSS,2024,,Internet_Users
+Pacific island small states,PSS,2023,,Internet_Users
+Pacific island small states,PSS,2022,,Internet_Users
+Pacific island small states,PSS,2021,,Internet_Users
+Pacific island small states,PSS,2020,,Internet_Users
+Pacific island small states,PSS,2019,,Internet_Users
+Pacific island small states,PSS,2018,,Internet_Users
+Pacific island small states,PSS,2017,,Internet_Users
+Pacific island small states,PSS,2016,,Internet_Users
+Pacific island small states,PSS,2015,,Internet_Users
+Post-demographic dividend,PST,2024,,Internet_Users
+Post-demographic dividend,PST,2023,,Internet_Users
+Post-demographic dividend,PST,2022,,Internet_Users
+Post-demographic dividend,PST,2021,,Internet_Users
+Post-demographic dividend,PST,2020,,Internet_Users
+Post-demographic dividend,PST,2019,,Internet_Users
+Post-demographic dividend,PST,2018,,Internet_Users
+Post-demographic dividend,PST,2017,,Internet_Users
+Post-demographic dividend,PST,2016,,Internet_Users
+Post-demographic dividend,PST,2015,,Internet_Users
+Pre-demographic dividend,PRE,2024,,Internet_Users
+Pre-demographic dividend,PRE,2023,,Internet_Users
+Pre-demographic dividend,PRE,2022,,Internet_Users
+Pre-demographic dividend,PRE,2021,,Internet_Users
+Pre-demographic dividend,PRE,2020,,Internet_Users
+Pre-demographic dividend,PRE,2019,,Internet_Users
+Pre-demographic dividend,PRE,2018,,Internet_Users
+Pre-demographic dividend,PRE,2017,,Internet_Users
+Pre-demographic dividend,PRE,2016,,Internet_Users
+Pre-demographic dividend,PRE,2015,,Internet_Users
+Small states,SST,2024,72.5,Internet_Users
+Small states,SST,2023,71.7,Internet_Users
+Small states,SST,2022,70.5,Internet_Users
+Small states,SST,2021,69.1,Internet_Users
+Small states,SST,2020,65.6,Internet_Users
+Small states,SST,2019,62.1,Internet_Users
+Small states,SST,2018,58.0,Internet_Users
+Small states,SST,2017,55.6,Internet_Users
+Small states,SST,2016,50.9,Internet_Users
+Small states,SST,2015,47.7,Internet_Users
+South Asia,SAS,2024,62.8,Internet_Users
+South Asia,SAS,2023,58.3,Internet_Users
+South Asia,SAS,2022,54.2,Internet_Users
+South Asia,SAS,2021,48.0,Internet_Users
+South Asia,SAS,2020,42.5,Internet_Users
+South Asia,SAS,2019,29.7,Internet_Users
+South Asia,SAS,2018,20.9,Internet_Users
+South Asia,SAS,2017,18.8,Internet_Users
+South Asia,SAS,2016,16.7,Internet_Users
+South Asia,SAS,2015,14.7,Internet_Users
+South Asia (IDA & IBRD),TSA,2024,62.8,Internet_Users
+South Asia (IDA & IBRD),TSA,2023,58.3,Internet_Users
+South Asia (IDA & IBRD),TSA,2022,54.2,Internet_Users
+South Asia (IDA & IBRD),TSA,2021,48.0,Internet_Users
+South Asia (IDA & IBRD),TSA,2020,42.5,Internet_Users
+South Asia (IDA & IBRD),TSA,2019,29.7,Internet_Users
+South Asia (IDA & IBRD),TSA,2018,20.9,Internet_Users
+South Asia (IDA & IBRD),TSA,2017,18.8,Internet_Users
+South Asia (IDA & IBRD),TSA,2016,16.7,Internet_Users
+South Asia (IDA & IBRD),TSA,2015,14.7,Internet_Users
+Sub-Saharan Africa,SSF,2024,33.6,Internet_Users
+Sub-Saharan Africa,SSF,2023,32.3,Internet_Users
+Sub-Saharan Africa,SSF,2022,31.1,Internet_Users
+Sub-Saharan Africa,SSF,2021,29.0,Internet_Users
+Sub-Saharan Africa,SSF,2020,26.7,Internet_Users
+Sub-Saharan Africa,SSF,2019,24.4,Internet_Users
+Sub-Saharan Africa,SSF,2018,22.0,Internet_Users
+Sub-Saharan Africa,SSF,2017,20.0,Internet_Users
+Sub-Saharan Africa,SSF,2016,18.3,Internet_Users
+Sub-Saharan Africa,SSF,2015,16.2,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2024,34.7,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2023,33.5,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2022,32.7,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2021,30.3,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2020,28.0,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2019,25.3,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2018,22.8,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2017,20.4,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2016,18.5,Internet_Users
+Sub-Saharan Africa (excluding high income),SSA,2015,16.3,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2024,33.3,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2023,32.1,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2022,31.1,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2021,28.9,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2020,26.8,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2019,24.4,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2018,22.1,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2017,19.9,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2016,18.2,Internet_Users
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2015,16.1,Internet_Users
+World,WLD,2024,71.2,Internet_Users
+World,WLD,2023,69.2,Internet_Users
+World,WLD,2022,67.0,Internet_Users
+World,WLD,2021,63.8,Internet_Users
+World,WLD,2020,60.1,Internet_Users
+World,WLD,2019,53.9,Internet_Users
+World,WLD,2018,49.4,Internet_Users
+World,WLD,2017,46.3,Internet_Users
+World,WLD,2016,43.6,Internet_Users
+World,WLD,2015,39.9,Internet_Users
+Africa Eastern and Southern,AFE,2024,769280888.0,Population
+Africa Eastern and Southern,AFE,2023,750491370.0,Population
+Africa Eastern and Southern,AFE,2022,731821393.0,Population
+Africa Eastern and Southern,AFE,2021,713090928.0,Population
+Africa Eastern and Southern,AFE,2020,694446100.0,Population
+Africa Eastern and Southern,AFE,2019,675950189.0,Population
+Africa Eastern and Southern,AFE,2018,657801085.0,Population
+Africa Eastern and Southern,AFE,2017,640058741.0,Population
+Africa Eastern and Southern,AFE,2016,623369401.0,Population
+Africa Eastern and Southern,AFE,2015,607123269.0,Population
+Africa Western and Central,AFW,2024,520655398.0,Population
+Africa Western and Central,AFW,2023,508318102.0,Population
+Africa Western and Central,AFW,2022,496366058.0,Population
+Africa Western and Central,AFW,2021,484978794.0,Population
+Africa Western and Central,AFW,2020,473687685.0,Population
+Africa Western and Central,AFW,2019,462522286.0,Population
+Africa Western and Central,AFW,2018,451395343.0,Population
+Africa Western and Central,AFW,2017,440150152.0,Population
+Africa Western and Central,AFW,2016,428797338.0,Population
+Africa Western and Central,AFW,2015,417536152.0,Population
+Arab World,ARB,2024,492612632.0,Population
+Arab World,ARB,2023,482105978.0,Population
+Arab World,ARB,2022,471352066.0,Population
+Arab World,ARB,2021,460646603.0,Population
+Arab World,ARB,2020,453723239.0,Population
+Arab World,ARB,2019,444281315.0,Population
+Arab World,ARB,2018,435998060.0,Population
+Arab World,ARB,2017,428315886.0,Population
+Arab World,ARB,2016,419808341.0,Population
+Arab World,ARB,2015,410190679.0,Population
+Caribbean small states,CSS,2024,4539060.0,Population
+Caribbean small states,CSS,2023,4519904.0,Population
+Caribbean small states,CSS,2022,4497310.0,Population
+Caribbean small states,CSS,2021,4479167.0,Population
+Caribbean small states,CSS,2020,4459302.0,Population
+Caribbean small states,CSS,2019,4443134.0,Population
+Caribbean small states,CSS,2018,4407658.0,Population
+Caribbean small states,CSS,2017,4366140.0,Population
+Caribbean small states,CSS,2016,4341333.0,Population
+Caribbean small states,CSS,2015,4314191.0,Population
+Central Europe and the Baltics,CEB,2024,100061963.0,Population
+Central Europe and the Baltics,CEB,2023,100183707.0,Population
+Central Europe and the Baltics,CEB,2022,100071871.0,Population
+Central Europe and the Baltics,CEB,2021,100205732.0,Population
+Central Europe and the Baltics,CEB,2020,101215763.0,Population
+Central Europe and the Baltics,CEB,2019,101864274.0,Population
+Central Europe and the Baltics,CEB,2018,102074201.0,Population
+Central Europe and the Baltics,CEB,2017,102337501.0,Population
+Central Europe and the Baltics,CEB,2016,102647939.0,Population
+Central Europe and the Baltics,CEB,2015,102973167.0,Population
+Early-demographic dividend,EAR,2024,3552306404.0,Population
+Early-demographic dividend,EAR,2023,3511607650.0,Population
+Early-demographic dividend,EAR,2022,3470644834.0,Population
+Early-demographic dividend,EAR,2021,3432026092.0,Population
+Early-demographic dividend,EAR,2020,3396051187.0,Population
+Early-demographic dividend,EAR,2019,3355014793.0,Population
+Early-demographic dividend,EAR,2018,3314245247.0,Population
+Early-demographic dividend,EAR,2017,3274060446.0,Population
+Early-demographic dividend,EAR,2016,3233033717.0,Population
+Early-demographic dividend,EAR,2015,3190318707.0,Population
+East Asia & Pacific,EAS,2024,2388319468.0,Population
+East Asia & Pacific,EAS,2023,2384441485.0,Population
+East Asia & Pacific,EAS,2022,2379617118.0,Population
+East Asia & Pacific,EAS,2021,2375117716.0,Population
+East Asia & Pacific,EAS,2020,2369420882.0,Population
+East Asia & Pacific,EAS,2019,2359762190.0,Population
+East Asia & Pacific,EAS,2018,2347576325.0,Population
+East Asia & Pacific,EAS,2017,2333475520.0,Population
+East Asia & Pacific,EAS,2016,2317076058.0,Population
+East Asia & Pacific,EAS,2015,2300844269.0,Population
+East Asia & Pacific (excluding high income),EAP,2024,2141122258.0,Population
+East Asia & Pacific (excluding high income),EAP,2023,2137527754.0,Population
+East Asia & Pacific (excluding high income),EAP,2022,2133560408.0,Population
+East Asia & Pacific (excluding high income),EAP,2021,2128553744.0,Population
+East Asia & Pacific (excluding high income),EAP,2020,2121866294.0,Population
+East Asia & Pacific (excluding high income),EAP,2019,2112289891.0,Population
+East Asia & Pacific (excluding high income),EAP,2018,2100698838.0,Population
+East Asia & Pacific (excluding high income),EAP,2017,2087238522.0,Population
+East Asia & Pacific (excluding high income),EAP,2016,2071486140.0,Population
+East Asia & Pacific (excluding high income),EAP,2015,2056050896.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2024,2114653077.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2023,2111139152.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2022,2107261123.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2021,2102350702.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2020,2095759417.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2019,2086281644.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2018,2074796982.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2017,2061449949.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2016,2045816761.0,Population
+East Asia & Pacific (IDA & IBRD countries),TEA,2015,2030504270.0,Population
+Euro area,EMU,2024,357603357.0,Population
+Euro area,EMU,2023,356209318.0,Population
+Euro area,EMU,2022,354666175.0,Population
+Euro area,EMU,2021,353715415.0,Population
+Euro area,EMU,2020,353536838.0,Population
+Euro area,EMU,2019,353113327.0,Population
+Euro area,EMU,2018,352303991.0,Population
+Euro area,EMU,2017,351613647.0,Population
+Euro area,EMU,2016,351027116.0,Population
+Euro area,EMU,2015,350164707.0,Population
+Europe & Central Asia,ECS,2024,928566925.0,Population
+Europe & Central Asia,ECS,2023,924805070.0,Population
+Europe & Central Asia,ECS,2022,924267385.0,Population
+Europe & Central Asia,ECS,2021,924375980.0,Population
+Europe & Central Asia,ECS,2020,923660463.0,Population
+Europe & Central Asia,ECS,2019,921929161.0,Population
+Europe & Central Asia,ECS,2018,918415818.0,Population
+Europe & Central Asia,ECS,2017,915063823.0,Population
+Europe & Central Asia,ECS,2016,911578015.0,Population
+Europe & Central Asia,ECS,2015,907526485.0,Population
+Europe & Central Asia (excluding high income),ECA,2024,250394482.0,Population
+Europe & Central Asia (excluding high income),ECA,2023,248718948.0,Population
+Europe & Central Asia (excluding high income),ECA,2022,250514347.0,Population
+Europe & Central Asia (excluding high income),ECA,2021,251867727.0,Population
+Europe & Central Asia (excluding high income),ECA,2020,250351240.0,Population
+Europe & Central Asia (excluding high income),ECA,2019,248576676.0,Population
+Europe & Central Asia (excluding high income),ECA,2018,246400484.0,Population
+Europe & Central Asia (excluding high income),ECA,2017,244308649.0,Population
+Europe & Central Asia (excluding high income),ECA,2016,242224182.0,Population
+Europe & Central Asia (excluding high income),ECA,2015,240083379.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2024,459982788.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2023,458599775.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2022,460942269.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2021,463104389.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2020,462842288.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2019,461933206.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2018,459946883.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2017,458010325.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2016,455913002.0,Population
+Europe & Central Asia (IDA & IBRD countries),TEC,2015,453662073.0,Population
+European Union,EUU,2024,450228188.0,Population
+European Union,EUU,2023,448897545.0,Population
+European Union,EUU,2022,447203596.0,Population
+European Union,EUU,2021,446228281.0,Population
+European Union,EUU,2020,446870959.0,Population
+European Union,EUU,2019,446910453.0,Population
+European Union,EUU,2018,446058453.0,Population
+European Union,EUU,2017,445321060.0,Population
+European Union,EUU,2016,444676652.0,Population
+European Union,EUU,2015,443793218.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2024,1078261697.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2023,1054625719.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2022,1034802200.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2021,1015788062.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2020,994374267.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2019,972794447.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2018,951258660.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2017,930175697.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2016,909627126.0,Population
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2015,889774290.0,Population
+Heavily indebted poor countries (HIPC),HPC,2024,940304348.0,Population
+Heavily indebted poor countries (HIPC),HPC,2023,916223767.0,Population
+Heavily indebted poor countries (HIPC),HPC,2022,892885172.0,Population
+Heavily indebted poor countries (HIPC),HPC,2021,869987833.0,Population
+Heavily indebted poor countries (HIPC),HPC,2020,846861642.0,Population
+Heavily indebted poor countries (HIPC),HPC,2019,823805910.0,Population
+Heavily indebted poor countries (HIPC),HPC,2018,801220102.0,Population
+Heavily indebted poor countries (HIPC),HPC,2017,778657210.0,Population
+Heavily indebted poor countries (HIPC),HPC,2016,756237630.0,Population
+Heavily indebted poor countries (HIPC),HPC,2015,734837721.0,Population
+IBRD only,IBD,2024,4979670326.0,Population
+IBRD only,IBD,2023,4952209753.0,Population
+IBRD only,IBD,2022,4928196300.0,Population
+IBRD only,IBD,2021,4905212516.0,Population
+IBRD only,IBD,2020,4878296727.0,Population
+IBRD only,IBD,2019,4845075024.0,Population
+IBRD only,IBD,2018,4806981820.0,Population
+IBRD only,IBD,2017,4765773411.0,Population
+IBRD only,IBD,2016,4721566970.0,Population
+IBRD only,IBD,2015,4676773551.0,Population
+IDA & IBRD total,IBT,2024,6925362193.0,Population
+IDA & IBRD total,IBT,2023,6857438587.0,Population
+IDA & IBRD total,IBT,2022,6793703268.0,Population
+IDA & IBRD total,IBT,2021,6731708832.0,Population
+IDA & IBRD total,IBT,2020,6665588686.0,Population
+IDA & IBRD total,IBT,2019,6593373309.0,Population
+IDA & IBRD total,IBT,2018,6517257782.0,Population
+IDA & IBRD total,IBT,2017,6439279067.0,Population
+IDA & IBRD total,IBT,2016,6359496256.0,Population
+IDA & IBRD total,IBT,2015,6280370137.0,Population
+IDA blend,IDB,2024,676957651.0,Population
+IDA blend,IDB,2023,664395892.0,Population
+IDA blend,IDB,2022,651895919.0,Population
+IDA blend,IDB,2021,639196319.0,Population
+IDA blend,IDB,2020,626440308.0,Population
+IDA blend,IDB,2019,614017319.0,Population
+IDA blend,IDB,2018,601951913.0,Population
+IDA blend,IDB,2017,590024074.0,Population
+IDA blend,IDB,2016,578463670.0,Population
+IDA blend,IDB,2015,567234056.0,Population
+IDA only,IDX,2024,1268734216.0,Population
+IDA only,IDX,2023,1240832942.0,Population
+IDA only,IDX,2022,1213611049.0,Population
+IDA only,IDX,2021,1187299997.0,Population
+IDA only,IDX,2020,1160851651.0,Population
+IDA only,IDX,2019,1134280966.0,Population
+IDA only,IDX,2018,1108324049.0,Population
+IDA only,IDX,2017,1083481582.0,Population
+IDA only,IDX,2016,1059465616.0,Population
+IDA only,IDX,2015,1036362530.0,Population
+IDA total,IDA,2024,1945691867.0,Population
+IDA total,IDA,2023,1905228834.0,Population
+IDA total,IDA,2022,1865506968.0,Population
+IDA total,IDA,2021,1826496316.0,Population
+IDA total,IDA,2020,1787291959.0,Population
+IDA total,IDA,2019,1748298285.0,Population
+IDA total,IDA,2018,1710275962.0,Population
+IDA total,IDA,2017,1673505656.0,Population
+IDA total,IDA,2016,1637929286.0,Population
+IDA total,IDA,2015,1603596586.0,Population
+Late-demographic dividend,LTE,2024,2328876323.0,Population
+Late-demographic dividend,LTE,2023,2326294294.0,Population
+Late-demographic dividend,LTE,2022,2323799602.0,Population
+Late-demographic dividend,LTE,2021,2320127658.0,Population
+Late-demographic dividend,LTE,2020,2316152452.0,Population
+Late-demographic dividend,LTE,2019,2308878047.0,Population
+Late-demographic dividend,LTE,2018,2298394042.0,Population
+Late-demographic dividend,LTE,2017,2285870134.0,Population
+Late-demographic dividend,LTE,2016,2270841806.0,Population
+Late-demographic dividend,LTE,2015,2256126712.0,Population
+Latin America & Caribbean,LCN,2024,662185614.0,Population
+Latin America & Caribbean,LCN,2023,657616519.0,Population
+Latin America & Caribbean,LCN,2022,653108131.0,Population
+Latin America & Caribbean,LCN,2021,649236092.0,Population
+Latin America & Caribbean,LCN,2020,645498187.0,Population
+Latin America & Caribbean,LCN,2019,640962372.0,Population
+Latin America & Caribbean,LCN,2018,635778081.0,Population
+Latin America & Caribbean,LCN,2017,630414986.0,Population
+Latin America & Caribbean,LCN,2016,624737786.0,Population
+Latin America & Caribbean,LCN,2015,618868462.0,Population
+Latin America & Caribbean (excluding high income),LAC,2024,622564181.0,Population
+Latin America & Caribbean (excluding high income),LAC,2023,618190397.0,Population
+Latin America & Caribbean (excluding high income),LAC,2022,613861839.0,Population
+Latin America & Caribbean (excluding high income),LAC,2021,610122057.0,Population
+Latin America & Caribbean (excluding high income),LAC,2020,606535582.0,Population
+Latin America & Caribbean (excluding high income),LAC,2019,602249777.0,Population
+Latin America & Caribbean (excluding high income),LAC,2018,597518751.0,Population
+Latin America & Caribbean (excluding high income),LAC,2017,592522502.0,Population
+Latin America & Caribbean (excluding high income),LAC,2016,587206002.0,Population
+Latin America & Caribbean (excluding high income),LAC,2015,581649117.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2024,647003746.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2023,642397939.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2022,637837815.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2021,633862610.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2020,630051021.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2019,625467307.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2018,620274430.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2017,614776664.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2016,609017063.0,Population
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2015,603091701.0,Population
+Least developed countries: UN classification,LDC,2024,1186668913.0,Population
+Least developed countries: UN classification,LDC,2023,1159744187.0,Population
+Least developed countries: UN classification,LDC,2022,1133564482.0,Population
+Least developed countries: UN classification,LDC,2021,1108233065.0,Population
+Least developed countries: UN classification,LDC,2020,1082754466.0,Population
+Least developed countries: UN classification,LDC,2019,1057170371.0,Population
+Least developed countries: UN classification,LDC,2018,1032309742.0,Population
+Least developed countries: UN classification,LDC,2017,1008260714.0,Population
+Least developed countries: UN classification,LDC,2016,984757534.0,Population
+Least developed countries: UN classification,LDC,2015,961916563.0,Population
+Low & middle income,LMY,2024,6722971301.0,Population
+Low & middle income,LMY,2023,6654784822.0,Population
+Low & middle income,LMY,2022,6590522389.0,Population
+Low & middle income,LMY,2021,6527758150.0,Population
+Low & middle income,LMY,2020,6460393883.0,Population
+Low & middle income,LMY,2019,6387395177.0,Population
+Low & middle income,LMY,2018,6311329885.0,Population
+Low & middle income,LMY,2017,6233470764.0,Population
+Low & middle income,LMY,2016,6153938165.0,Population
+Low & middle income,LMY,2015,6075072158.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2024,813173936.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2023,797801454.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2022,782349366.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2021,767578451.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2020,756405281.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2019,742714463.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2018,730362334.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2017,718887744.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2016,707023525.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2015,694232973.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2024,741690916.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2023,729077445.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2022,716508657.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2021,704458802.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2020,692532027.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2019,680490997.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2018,668447432.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2017,656767614.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2016,645837915.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2015,635352686.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2024,736401764.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2023,723911670.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2022,711465045.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2021,699536053.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2020,687728758.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2019,675805691.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2018,663878345.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2017,652312809.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2016,641470827.0,Population
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2015,631082594.0,Population
+Middle income,MIC,2024,5975818672.0,Population
+Middle income,MIC,2023,5927622764.0,Population
+Middle income,MIC,2022,5882746344.0,Population
+Middle income,MIC,2021,5838421323.0,Population
+Middle income,MIC,2020,5789502859.0,Population
+Middle income,MIC,2019,5735139879.0,Population
+Middle income,MIC,2018,5677402468.0,Population
+Middle income,MIC,2017,5616970904.0,Population
+Middle income,MIC,2016,5553928978.0,Population
+Middle income,MIC,2015,5490559951.0,Population
+North America,NAC,2024,381330762.0,Population
+North America,NAC,2023,376868838.0,Population
+North America,NAC,2022,373011185.0,Population
+North America,NAC,2021,370404678.0,Population
+North America,NAC,2020,369671124.0,Population
+North America,NAC,2019,367908829.0,Population
+North America,NAC,2018,365666028.0,Population
+North America,NAC,2017,363217262.0,Population
+North America,NAC,2016,360527592.0,Population
+North America,NAC,2015,357583083.0,Population
+OECD members,OED,2024,1396826761.0,Population
+OECD members,OED,2023,1387846131.0,Population
+OECD members,OED,2022,1378591781.0,Population
+OECD members,OED,2021,1371780402.0,Population
+OECD members,OED,2020,1369306579.0,Population
+OECD members,OED,2019,1364143219.0,Population
+OECD members,OED,2018,1356197538.0,Population
+OECD members,OED,2017,1348125258.0,Population
+OECD members,OED,2016,1340141055.0,Population
+OECD members,OED,2015,1331674197.0,Population
+Other small states,OSS,2024,12931878.0,Population
+Other small states,OSS,2023,12822134.0,Population
+Other small states,OSS,2022,12699005.0,Population
+Other small states,OSS,2021,12541889.0,Population
+Other small states,OSS,2020,12417333.0,Population
+Other small states,OSS,2019,12281907.0,Population
+Other small states,OSS,2018,12135267.0,Population
+Other small states,OSS,2017,11989367.0,Population
+Other small states,OSS,2016,11851918.0,Population
+Other small states,OSS,2015,11722398.0,Population
+Pacific island small states,PSS,2024,2722467.0,Population
+Pacific island small states,PSS,2023,2689224.0,Population
+Pacific island small states,PSS,2022,2656049.0,Population
+Pacific island small states,PSS,2021,2625493.0,Population
+Pacific island small states,PSS,2020,2595522.0,Population
+Pacific island small states,PSS,2019,2568656.0,Population
+Pacific island small states,PSS,2018,2542009.0,Population
+Pacific island small states,PSS,2017,2509999.0,Population
+Pacific island small states,PSS,2016,2477794.0,Population
+Pacific island small states,PSS,2015,2445989.0,Population
+Post-demographic dividend,PST,2024,1128299339.0,Population
+Post-demographic dividend,PST,2023,1121263972.0,Population
+Post-demographic dividend,PST,2022,1117420833.0,Population
+Post-demographic dividend,PST,2021,1116578102.0,Population
+Post-demographic dividend,PST,2020,1117003860.0,Population
+Post-demographic dividend,PST,2019,1114895817.0,Population
+Post-demographic dividend,PST,2018,1111104033.0,Population
+Post-demographic dividend,PST,2017,1107159559.0,Population
+Post-demographic dividend,PST,2016,1102965925.0,Population
+Post-demographic dividend,PST,2015,1097889139.0,Population
+Pre-demographic dividend,PRE,2024,1104843110.0,Population
+Pre-demographic dividend,PRE,2023,1077143557.0,Population
+Pre-demographic dividend,PRE,2022,1050180429.0,Population
+Pre-demographic dividend,PRE,2021,1024018110.0,Population
+Pre-demographic dividend,PRE,2020,997742595.0,Population
+Pre-demographic dividend,PRE,2019,971459360.0,Population
+Pre-demographic dividend,PRE,2018,945516605.0,Population
+Pre-demographic dividend,PRE,2017,919835947.0,Population
+Pre-demographic dividend,PRE,2016,894582467.0,Population
+Pre-demographic dividend,PRE,2015,869996107.0,Population
+Small states,SST,2024,20193405.0,Population
+Small states,SST,2023,20031262.0,Population
+Small states,SST,2022,19852364.0,Population
+Small states,SST,2021,19646549.0,Population
+Small states,SST,2020,19472157.0,Population
+Small states,SST,2019,19293697.0,Population
+Small states,SST,2018,19084934.0,Population
+Small states,SST,2017,18865506.0,Population
+Small states,SST,2016,18671045.0,Population
+Small states,SST,2015,18482578.0,Population
+South Asia,SAS,2024,1677384532.0,Population
+South Asia,SAS,2023,1662580579.0,Population
+South Asia,SAS,2022,1648009565.0,Population
+South Asia,SAS,2021,1634785356.0,Population
+South Asia,SAS,2020,1621073417.0,Population
+South Asia,SAS,2019,1605412986.0,Population
+South Asia,SAS,2018,1589164714.0,Population
+South Asia,SAS,2017,1572520427.0,Population
+South Asia,SAS,2016,1555111864.0,Population
+South Asia,SAS,2015,1537370078.0,Population
+South Asia (IDA & IBRD),TSA,2024,1677384532.0,Population
+South Asia (IDA & IBRD),TSA,2023,1662580579.0,Population
+South Asia (IDA & IBRD),TSA,2022,1648009565.0,Population
+South Asia (IDA & IBRD),TSA,2021,1634785356.0,Population
+South Asia (IDA & IBRD),TSA,2020,1621073417.0,Population
+South Asia (IDA & IBRD),TSA,2019,1605412986.0,Population
+South Asia (IDA & IBRD),TSA,2018,1589164714.0,Population
+South Asia (IDA & IBRD),TSA,2017,1572520427.0,Population
+South Asia (IDA & IBRD),TSA,2016,1555111864.0,Population
+South Asia (IDA & IBRD),TSA,2015,1537370078.0,Population
+Sub-Saharan Africa,SSF,2024,1289936286.0,Population
+Sub-Saharan Africa,SSF,2023,1258809472.0,Population
+Sub-Saharan Africa,SSF,2022,1228187451.0,Population
+Sub-Saharan Africa,SSF,2021,1198069722.0,Population
+Sub-Saharan Africa,SSF,2020,1168133785.0,Population
+Sub-Saharan Africa,SSF,2019,1138472475.0,Population
+Sub-Saharan Africa,SSF,2018,1109196428.0,Population
+Sub-Saharan Africa,SSF,2017,1080208893.0,Population
+Sub-Saharan Africa,SSF,2016,1052166739.0,Population
+Sub-Saharan Africa,SSF,2015,1024659421.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2024,1289814932.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2023,1258689699.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2022,1228067573.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2021,1197970464.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2020,1168035323.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2019,1138374850.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2018,1109099666.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2017,1080113050.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2016,1052072062.0,Population
+Sub-Saharan Africa (excluding high income),SSA,2015,1024566002.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2024,1289936286.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2023,1258809472.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2022,1228187451.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2021,1198069722.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2020,1168133785.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2019,1138472475.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2018,1109196428.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2017,1080208893.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2016,1052166739.0,Population
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2015,1024659421.0,Population
+World,WLD,2024,8140897523.0,Population
+World,WLD,2023,8062923417.0,Population
+World,WLD,2022,7988550201.0,Population
+World,WLD,2021,7919567995.0,Population
+World,WLD,2020,7853863139.0,Population
+World,WLD,2019,7777162476.0,Population
+World,WLD,2018,7696159728.0,Population
+World,WLD,2017,7613788655.0,Population
+World,WLD,2016,7528221579.0,Population
+World,WLD,2015,7441084771.0,Population
+Africa Eastern and Southern,AFE,2024,2.09740056335312,FDI
+Africa Eastern and Southern,AFE,2023,1.9813281111863,FDI
+Africa Eastern and Southern,AFE,2022,1.71988228174058,FDI
+Africa Eastern and Southern,AFE,2021,4.91733153560345,FDI
+Africa Eastern and Southern,AFE,2020,1.41967679934352,FDI
+Africa Eastern and Southern,AFE,2019,1.47192382072085,FDI
+Africa Eastern and Southern,AFE,2018,1.29448765243265,FDI
+Africa Eastern and Southern,AFE,2017,1.04927560260112,FDI
+Africa Eastern and Southern,AFE,2016,2.00598967637959,FDI
+Africa Eastern and Southern,AFE,2015,3.15374863424854,FDI
+Africa Western and Central,AFW,2024,2.35063340476887,FDI
+Africa Western and Central,AFW,2023,1.85859930923499,FDI
+Africa Western and Central,AFW,2022,1.10155289023265,FDI
+Africa Western and Central,AFW,2021,1.42761767640408,FDI
+Africa Western and Central,AFW,2020,0.832594472601928,FDI
+Africa Western and Central,AFW,2019,1.01008003719069,FDI
+Africa Western and Central,AFW,2018,0.46243210659664,FDI
+Africa Western and Central,AFW,2017,1.48698393950096,FDI
+Africa Western and Central,AFW,2016,2.0982913832038,FDI
+Africa Western and Central,AFW,2015,2.13325794280642,FDI
+Arab World,ARB,2024,3.48129739711938,FDI
+Arab World,ARB,2023,2.44779246147569,FDI
+Arab World,ARB,2022,2.0753601968333,FDI
+Arab World,ARB,2021,2.25423129793072,FDI
+Arab World,ARB,2020,1.28144912113878,FDI
+Arab World,ARB,2019,1.21806767348076,FDI
+Arab World,ARB,2018,1.52615140227151,FDI
+Arab World,ARB,2017,1.20577651808232,FDI
+Arab World,ARB,2016,1.90024622073676,FDI
+Arab World,ARB,2015,0.847058015015928,FDI
+Caribbean small states,CSS,2024,11.4512211351836,FDI
+Caribbean small states,CSS,2023,-0.90074698448961,FDI
+Caribbean small states,CSS,2022,-0.0690661887162435,FDI
+Caribbean small states,CSS,2021,4.83193079920143,FDI
+Caribbean small states,CSS,2020,6.63802041303863,FDI
+Caribbean small states,CSS,2019,7.01509829568864,FDI
+Caribbean small states,CSS,2018,3.44444822089195,FDI
+Caribbean small states,CSS,2017,1.49683918849797,FDI
+Caribbean small states,CSS,2016,3.18430631182962,FDI
+Caribbean small states,CSS,2015,3.2004390643872,FDI
+Central Europe and the Baltics,CEB,2024,-0.111650631753361,FDI
+Central Europe and the Baltics,CEB,2023,0.289063491283758,FDI
+Central Europe and the Baltics,CEB,2022,4.17526809807236,FDI
+Central Europe and the Baltics,CEB,2021,6.31630426819988,FDI
+Central Europe and the Baltics,CEB,2020,12.6654578514369,FDI
+Central Europe and the Baltics,CEB,2019,9.12471631907278,FDI
+Central Europe and the Baltics,CEB,2018,-1.13585294732512,FDI
+Central Europe and the Baltics,CEB,2017,2.10815273666021,FDI
+Central Europe and the Baltics,CEB,2016,8.80245859068498,FDI
+Central Europe and the Baltics,CEB,2015,1.8088914598391,FDI
+Early-demographic dividend,EAR,2024,1.71043535434232,FDI
+Early-demographic dividend,EAR,2023,1.5734401172856,FDI
+Early-demographic dividend,EAR,2022,2.00237591195261,FDI
+Early-demographic dividend,EAR,2021,2.18432669353966,FDI
+Early-demographic dividend,EAR,2020,1.80395990058659,FDI
+Early-demographic dividend,EAR,2019,1.84025553376183,FDI
+Early-demographic dividend,EAR,2018,2.02091565912284,FDI
+Early-demographic dividend,EAR,2017,1.88329144411561,FDI
+Early-demographic dividend,EAR,2016,2.03955061846953,FDI
+Early-demographic dividend,EAR,2015,2.11458027506222,FDI
+East Asia & Pacific,EAS,2024,1.5555273769193,FDI
+East Asia & Pacific,EAS,2023,1.47231044124059,FDI
+East Asia & Pacific,EAS,2022,2.26442858687795,FDI
+East Asia & Pacific,EAS,2021,2.5851563959424,FDI
+East Asia & Pacific,EAS,2020,2.14838775350012,FDI
+East Asia & Pacific,EAS,2019,1.93477667198831,FDI
+East Asia & Pacific,EAS,2018,2.24405309388831,FDI
+East Asia & Pacific,EAS,2017,2.26720782315055,FDI
+East Asia & Pacific,EAS,2016,2.28240597867498,FDI
+East Asia & Pacific,EAS,2015,2.76000821462279,FDI
+East Asia & Pacific (excluding high income),EAP,2024,0.622947971780993,FDI
+East Asia & Pacific (excluding high income),EAP,2023,0.602125484915619,FDI
+East Asia & Pacific (excluding high income),EAP,2022,1.29377820119642,FDI
+East Asia & Pacific (excluding high income),EAP,2021,2.06362878778244,FDI
+East Asia & Pacific (excluding high income),EAP,2020,1.70361094370009,FDI
+East Asia & Pacific (excluding high income),EAP,2019,1.49203363903419,FDI
+East Asia & Pacific (excluding high income),EAP,2018,1.84235105103742,FDI
+East Asia & Pacific (excluding high income),EAP,2017,1.58762041333312,FDI
+East Asia & Pacific (excluding high income),EAP,2016,1.59199571863356,FDI
+East Asia & Pacific (excluding high income),EAP,2015,2.26097799571763,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2024,0.623156299670642,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2023,0.602489554511336,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2022,1.2940559091272,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2021,2.06377433439849,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2020,1.70380321782032,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2019,1.49227187291763,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2018,1.84265162516145,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2017,1.5878947096645,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2016,1.59242841402852,FDI
+East Asia & Pacific (IDA & IBRD countries),TEA,2015,2.26118623968567,FDI
+Euro area,EMU,2024,0.983629829814437,FDI
+Euro area,EMU,2023,-1.54726105584257,FDI
+Euro area,EMU,2022,0.691284864297024,FDI
+Euro area,EMU,2021,3.35299500595596,FDI
+Euro area,EMU,2020,-0.290063699973088,FDI
+Euro area,EMU,2019,3.18868373789554,FDI
+Euro area,EMU,2018,0.729306178758506,FDI
+Euro area,EMU,2017,4.23783104164205,FDI
+Euro area,EMU,2016,4.9425173932341,FDI
+Euro area,EMU,2015,6.91774781351022,FDI
+Europe & Central Asia,ECS,2024,0.25587975785281,FDI
+Europe & Central Asia,ECS,2023,-1.13904970198528,FDI
+Europe & Central Asia,ECS,2022,1.20753163364403,FDI
+Europe & Central Asia,ECS,2021,2.61437728474021,FDI
+Europe & Central Asia,ECS,2020,0.447420229233965,FDI
+Europe & Central Asia,ECS,2019,2.93494360593498,FDI
+Europe & Central Asia,ECS,2018,-0.99282439130189,FDI
+Europe & Central Asia,ECS,2017,4.24149480801406,FDI
+Europe & Central Asia,ECS,2016,6.56969309867059,FDI
+Europe & Central Asia,ECS,2015,5.59126626979859,FDI
+Europe & Central Asia (excluding high income),ECA,2024,1.49477438437622,FDI
+Europe & Central Asia (excluding high income),ECA,2023,1.82057522047949,FDI
+Europe & Central Asia (excluding high income),ECA,2022,1.85769378172031,FDI
+Europe & Central Asia (excluding high income),ECA,2021,2.3067275944796,FDI
+Europe & Central Asia (excluding high income),ECA,2020,1.84903923790517,FDI
+Europe & Central Asia (excluding high income),ECA,2019,2.38510181591312,FDI
+Europe & Central Asia (excluding high income),ECA,2018,2.21210045113906,FDI
+Europe & Central Asia (excluding high income),ECA,2017,2.38527310011936,FDI
+Europe & Central Asia (excluding high income),ECA,2016,3.59919334400442,FDI
+Europe & Central Asia (excluding high income),ECA,2015,2.90607712139531,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2024,1.01973510951623,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2023,1.4780556581328,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2022,1.0624840359898,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2021,2.92877036343631,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2020,1.63491865781291,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2019,2.40258587573266,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2018,1.75948026104542,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2017,2.20663509826807,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2016,3.21133448536631,FDI
+Europe & Central Asia (IDA & IBRD countries),TEC,2015,2.02814867308965,FDI
+European Union,EUU,2024,1.00617432862173,FDI
+European Union,EUU,2023,-1.25688022667548,FDI
+European Union,EUU,2022,1.42583090700836,FDI
+European Union,EUU,2021,3.85175362114865,FDI
+European Union,EUU,2020,1.16431626442591,FDI
+European Union,EUU,2019,3.68652431310361,FDI
+European Union,EUU,2018,0.501028593415287,FDI
+European Union,EUU,2017,3.9809622717354,FDI
+European Union,EUU,2016,5.21692702196517,FDI
+European Union,EUU,2015,6.22321868504858,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2024,0.87139196299124,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2023,0.892678438560791,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2022,0.760328020011489,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2021,1.43751936880468,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2020,0.869669371597045,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2019,1.16548254031898,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2018,1.08823636258708,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2017,1.45172640709874,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2016,1.35870419905464,FDI
+"Fragility, Conflict, and Violence (FCV) situations",FCV,2015,0.938772397741148,FDI
+Heavily indebted poor countries (HIPC),HPC,2024,4.09489364785345,FDI
+Heavily indebted poor countries (HIPC),HPC,2023,3.1500861492747,FDI
+Heavily indebted poor countries (HIPC),HPC,2022,2.34981896419606,FDI
+Heavily indebted poor countries (HIPC),HPC,2021,3.40574034468901,FDI
+Heavily indebted poor countries (HIPC),HPC,2020,2.23715167121875,FDI
+Heavily indebted poor countries (HIPC),HPC,2019,2.88731662668256,FDI
+Heavily indebted poor countries (HIPC),HPC,2018,2.33133945499461,FDI
+Heavily indebted poor countries (HIPC),HPC,2017,3.22111770966374,FDI
+Heavily indebted poor countries (HIPC),HPC,2016,3.64536897964391,FDI
+Heavily indebted poor countries (HIPC),HPC,2015,4.43948465294015,FDI
+IBRD only,IBD,2024,1.09537953979745,FDI
+IBRD only,IBD,2023,1.06768988071817,FDI
+IBRD only,IBD,2022,1.59354331325205,FDI
+IBRD only,IBD,2021,2.22209610418665,FDI
+IBRD only,IBD,2020,1.77814908455945,FDI
+IBRD only,IBD,2019,1.83675426579717,FDI
+IBRD only,IBD,2018,1.96500920851384,FDI
+IBRD only,IBD,2017,1.82331215141835,FDI
+IBRD only,IBD,2016,2.11032565954666,FDI
+IBRD only,IBD,2015,2.35032044085832,FDI
+IDA & IBRD total,IBT,2024,1.17840560673857,FDI
+IDA & IBRD total,IBT,2023,1.12128012230941,FDI
+IDA & IBRD total,IBT,2022,1.57519245386728,FDI
+IDA & IBRD total,IBT,2021,2.19216970502567,FDI
+IDA & IBRD total,IBT,2020,1.74635731163339,FDI
+IDA & IBRD total,IBT,2019,1.82155814598388,FDI
+IDA & IBRD total,IBT,2018,1.9319184578693,FDI
+IDA & IBRD total,IBT,2017,1.83825823721171,FDI
+IDA & IBRD total,IBT,2016,2.11021971784247,FDI
+IDA & IBRD total,IBT,2015,2.34872597193199,FDI
+IDA blend,IDB,2024,1.31870515701838,FDI
+IDA blend,IDB,2023,1.01104409360651,FDI
+IDA blend,IDB,2022,0.597332163372303,FDI
+IDA blend,IDB,2021,0.842868029003117,FDI
+IDA blend,IDB,2020,0.493960325888731,FDI
+IDA blend,IDB,2019,0.6900051244334,FDI
+IDA blend,IDB,2018,0.251883588795308,FDI
+IDA blend,IDB,2017,0.885249939792152,FDI
+IDA blend,IDB,2016,1.04596610946132,FDI
+IDA blend,IDB,2015,1.19615665891005,FDI
+IDA only,IDX,2024,3.06386086435917,FDI
+IDA only,IDX,2023,2.52799606347758,FDI
+IDA only,IDX,2022,2.04933365892048,FDI
+IDA only,IDX,2021,2.72937204192409,FDI
+IDA only,IDX,2020,2.21759057301246,FDI
+IDA only,IDX,2019,2.64062727204271,FDI
+IDA only,IDX,2018,2.63208143683658,FDI
+IDA only,IDX,2017,3.06325716254406,FDI
+IDA only,IDX,2016,3.12286380174519,FDI
+IDA only,IDX,2015,3.54482843719169,FDI
+IDA total,IDA,2024,2.37245066120701,FDI
+IDA total,IDA,2023,1.85197267108709,FDI
+IDA total,IDA,2022,1.34440903174567,FDI
+IDA total,IDA,2021,1.81207419810183,FDI
+IDA total,IDA,2020,1.37526284107721,FDI
+IDA total,IDA,2019,1.64217975776945,FDI
+IDA total,IDA,2018,1.5067810280345,FDI
+IDA total,IDA,2017,2.0295570406539,FDI
+IDA total,IDA,2016,2.10893177095278,FDI
+IDA total,IDA,2015,2.32958940690638,FDI
+Late-demographic dividend,LTE,2024,0.69112200933451,FDI
+Late-demographic dividend,LTE,2023,0.477641926319351,FDI
+Late-demographic dividend,LTE,2022,1.39867402508956,FDI
+Late-demographic dividend,LTE,2021,2.63234179210459,FDI
+Late-demographic dividend,LTE,2020,1.61533528926765,FDI
+Late-demographic dividend,LTE,2019,2.46696031269107,FDI
+Late-demographic dividend,LTE,2018,2.69124144449503,FDI
+Late-demographic dividend,LTE,2017,2.37613755883234,FDI
+Late-demographic dividend,LTE,2016,2.6596190275187,FDI
+Late-demographic dividend,LTE,2015,3.70982124516061,FDI
+Latin America & Caribbean,LCN,2024,2.82735226907849,FDI
+Latin America & Caribbean,LCN,2023,2.78669715891098,FDI
+Latin America & Caribbean,LCN,2022,3.45121540711441,FDI
+Latin America & Caribbean,LCN,2021,2.84422733150074,FDI
+Latin America & Caribbean,LCN,2020,2.48174322329071,FDI
+Latin America & Caribbean,LCN,2019,3.03912385563695,FDI
+Latin America & Caribbean,LCN,2018,3.20543780112233,FDI
+Latin America & Caribbean,LCN,2017,2.92368116408543,FDI
+Latin America & Caribbean,LCN,2016,3.39217756861249,FDI
+Latin America & Caribbean,LCN,2015,4.93291181526442,FDI
+Latin America & Caribbean (excluding high income),LAC,2024,2.66903000765188,FDI
+Latin America & Caribbean (excluding high income),LAC,2023,2.5565527192858,FDI
+Latin America & Caribbean (excluding high income),LAC,2022,3.24393547903676,FDI
+Latin America & Caribbean (excluding high income),LAC,2021,2.6000026623932,FDI
+Latin America & Caribbean (excluding high income),LAC,2020,2.20064842603444,FDI
+Latin America & Caribbean (excluding high income),LAC,2019,2.8092734784972,FDI
+Latin America & Caribbean (excluding high income),LAC,2018,3.18266756985477,FDI
+Latin America & Caribbean (excluding high income),LAC,2017,2.87010566056746,FDI
+Latin America & Caribbean (excluding high income),LAC,2016,3.25387225958541,FDI
+Latin America & Caribbean (excluding high income),LAC,2015,3.08547299905802,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2024,2.78613671975349,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2023,2.6110803925012,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2022,3.50541147788077,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2021,2.860112731494,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2020,2.37828251508826,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2019,3.08082166758972,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2018,3.26256841276098,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2017,2.93008857345451,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2016,3.40427615264142,FDI
+Latin America & the Caribbean (IDA & IBRD countries),TLA,2015,3.45320298658466,FDI
+Least developed countries: UN classification,LDC,2024,2.41514944756552,FDI
+Least developed countries: UN classification,LDC,2023,2.376079765581,FDI
+Least developed countries: UN classification,LDC,2022,1.54722687489974,FDI
+Least developed countries: UN classification,LDC,2021,2.05602702101699,FDI
+Least developed countries: UN classification,LDC,2020,1.89726751444519,FDI
+Least developed countries: UN classification,LDC,2019,1.68385936882557,FDI
+Least developed countries: UN classification,LDC,2018,1.54857346907124,FDI
+Least developed countries: UN classification,LDC,2017,2.0294412759186,FDI
+Least developed countries: UN classification,LDC,2016,2.73350096719835,FDI
+Least developed countries: UN classification,LDC,2015,4.067826940929,FDI
+Low & middle income,LMY,2024,1.17728215026466,FDI
+Low & middle income,LMY,2023,1.07400504334448,FDI
+Low & middle income,LMY,2022,1.59436154101848,FDI
+Low & middle income,LMY,2021,2.05614565595395,FDI
+Low & middle income,LMY,2020,1.73348432609728,FDI
+Low & middle income,LMY,2019,1.70984516553062,FDI
+Low & middle income,LMY,2018,1.93557523990006,FDI
+Low & middle income,LMY,2017,1.78838932893253,FDI
+Low & middle income,LMY,2016,1.99955963882432,FDI
+Low & middle income,LMY,2015,2.34294200645295,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2024,3.73070966885506,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2023,2.67749973350211,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2022,2.45077025414921,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2021,4.0825341753779,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2020,2.45089798656797,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2019,2.24875239574263,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2018,3.52952354877903,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2017,2.56871247376233,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2016,1.85774849346994,FDI
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2015,1.07733685823661,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2024,2.37965930783292,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2023,0.714851198278768,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2022,0.862311535696566,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2021,0.633552005685852,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2020,0.765535715286532,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2019,0.960126108446024,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2018,0.97958167565739,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2017,1.07275847678474,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2016,0.911723909521192,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,2015,0.635246927438416,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2024,2.38991904150913,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2023,0.716316556930452,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2022,0.855329435825208,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2021,0.620934991275862,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2020,0.768017790774774,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2019,0.962036543813816,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2018,0.976681955904095,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2017,1.07214495887137,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2016,0.902934143631519,FDI
+"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",TMN,2015,0.634298214972891,FDI
+Middle income,MIC,2024,1.14700215125406,FDI
+Middle income,MIC,2023,1.04293773651924,FDI
+Middle income,MIC,2022,1.57443329446857,FDI
+Middle income,MIC,2021,2.03361883344131,FDI
+Middle income,MIC,2020,1.71665135340219,FDI
+Middle income,MIC,2019,1.68969755932462,FDI
+Middle income,MIC,2018,1.92253869285806,FDI
+Middle income,MIC,2017,1.7668782781783,FDI
+Middle income,MIC,2016,1.97714361694095,FDI
+Middle income,MIC,2015,2.32452519090141,FDI
+North America,NAC,2024,0.987274224074333,FDI
+North America,NAC,2023,1.31175218065506,FDI
+North America,NAC,2022,1.68625720943241,FDI
+North America,NAC,2021,2.08964793422109,FDI
+North America,NAC,2020,0.723442037330777,FDI
+North America,NAC,2019,1.56682231123928,FDI
+North America,NAC,2018,1.14973130739756,FDI
+North America,NAC,2017,1.90842056623001,FDI
+North America,NAC,2016,2.50010535657332,FDI
+North America,NAC,2015,2.87678428258018,FDI
+OECD members,OED,2024,0.858697097244152,FDI
+OECD members,OED,2023,0.353492596964221,FDI
+OECD members,OED,2022,1.70200220099467,FDI
+OECD members,OED,2021,2.16347682374927,FDI
+OECD members,OED,2020,0.886342050197183,FDI
+OECD members,OED,2019,1.8817822988899,FDI
+OECD members,OED,2018,0.327490079548568,FDI
+OECD members,OED,2017,2.63952135679641,FDI
+OECD members,OED,2016,3.87253614432822,FDI
+OECD members,OED,2015,3.58024927800463,FDI
+Other small states,OSS,2024,-2.55035772359658,FDI
+Other small states,OSS,2023,6.36448291658133,FDI
+Other small states,OSS,2022,15.1077369373227,FDI
+Other small states,OSS,2021,59.4851539162922,FDI
+Other small states,OSS,2020,-27.2505248654153,FDI
+Other small states,OSS,2019,96.1086353374968,FDI
+Other small states,OSS,2018,99.4170774905469,FDI
+Other small states,OSS,2017,57.7332320480689,FDI
+Other small states,OSS,2016,5.76513761059657,FDI
+Other small states,OSS,2015,27.6932305424252,FDI
+Pacific island small states,PSS,2024,2.95706903730043,FDI
+Pacific island small states,PSS,2023,2.65675258081809,FDI
+Pacific island small states,PSS,2022,2.23468694818636,FDI
+Pacific island small states,PSS,2021,5.77793253025833,FDI
+Pacific island small states,PSS,2020,3.8017876477273,FDI
+Pacific island small states,PSS,2019,4.3675352891713,FDI
+Pacific island small states,PSS,2018,6.06905862502734,FDI
+Pacific island small states,PSS,2017,5.14454999895669,FDI
+Pacific island small states,PSS,2016,6.01982516252297,FDI
+Pacific island small states,PSS,2015,3.85013241922046,FDI
+Post-demographic dividend,PST,2024,1.30615354045813,FDI
+Post-demographic dividend,PST,2023,0.848278438917878,FDI
+Post-demographic dividend,PST,2022,2.10865494086721,FDI
+Post-demographic dividend,PST,2021,2.58716238859597,FDI
+Post-demographic dividend,PST,2020,1.11439250700549,FDI
+Post-demographic dividend,PST,2019,2.13750690740923,FDI
+Post-demographic dividend,PST,2018,0.486659913704387,FDI
+Post-demographic dividend,PST,2017,3.04070553538672,FDI
+Post-demographic dividend,PST,2016,4.14327532932816,FDI
+Post-demographic dividend,PST,2015,3.62350819245744,FDI
+Pre-demographic dividend,PRE,2024,1.52995001084916,FDI
+Pre-demographic dividend,PRE,2023,1.32165178274914,FDI
+Pre-demographic dividend,PRE,2022,0.653280442732157,FDI
+Pre-demographic dividend,PRE,2021,1.02449830138994,FDI
+Pre-demographic dividend,PRE,2020,0.663692332938067,FDI
+Pre-demographic dividend,PRE,2019,0.545945684022661,FDI
+Pre-demographic dividend,PRE,2018,-0.159836874432382,FDI
+Pre-demographic dividend,PRE,2017,0.361844915193689,FDI
+Pre-demographic dividend,PRE,2016,1.13084099285013,FDI
+Pre-demographic dividend,PRE,2015,2.11992465871572,FDI
+Small states,SST,2024,1.76571638699683,FDI
+Small states,SST,2023,4.21108987868562,FDI
+Small states,SST,2022,10.2255167282686,FDI
+Small states,SST,2021,43.4167609080847,FDI
+Small states,SST,2020,-17.1611262686831,FDI
+Small states,SST,2019,67.8238121726872,FDI
+Small states,SST,2018,69.3524865926452,FDI
+Small states,SST,2017,39.3337594315078,FDI
+Small states,SST,2016,5.00466008931987,FDI
+Small states,SST,2015,18.5910585795144,FDI
+South Asia,SAS,2024,0.688382448864048,FDI
+South Asia,SAS,2023,0.76402916443698,FDI
+South Asia,SAS,2022,1.38823966135857,FDI
+South Asia,SAS,2021,1.28837189003887,FDI
+South Asia,SAS,2020,2.10813560822859,FDI
+South Asia,SAS,2019,1.63995853913608,FDI
+South Asia,SAS,2018,1.48107709058225,FDI
+South Asia,SAS,2017,1.4235163938818,FDI
+South Asia,SAS,2016,1.80131482405723,FDI
+South Asia,SAS,2015,1.98287661712255,FDI
+South Asia (IDA & IBRD),TSA,2024,0.688382448864048,FDI
+South Asia (IDA & IBRD),TSA,2023,0.76402916443698,FDI
+South Asia (IDA & IBRD),TSA,2022,1.38823966135857,FDI
+South Asia (IDA & IBRD),TSA,2021,1.28837189003887,FDI
+South Asia (IDA & IBRD),TSA,2020,2.10813560822859,FDI
+South Asia (IDA & IBRD),TSA,2019,1.63995853913608,FDI
+South Asia (IDA & IBRD),TSA,2018,1.48107709058225,FDI
+South Asia (IDA & IBRD),TSA,2017,1.4235163938818,FDI
+South Asia (IDA & IBRD),TSA,2016,1.80131482405723,FDI
+South Asia (IDA & IBRD),TSA,2015,1.98287661712255,FDI
+Sub-Saharan Africa,SSF,2024,2.19177102793815,FDI
+Sub-Saharan Africa,SSF,2023,1.92666153144338,FDI
+Sub-Saharan Africa,SSF,2022,1.43163301694164,FDI
+Sub-Saharan Africa,SSF,2021,3.2368096713718,FDI
+Sub-Saharan Africa,SSF,2020,1.12108252404493,FDI
+Sub-Saharan Africa,SSF,2019,1.23936576200407,FDI
+Sub-Saharan Africa,SSF,2018,0.933704345579253,FDI
+Sub-Saharan Africa,SSF,2017,1.23153538333464,FDI
+Sub-Saharan Africa,SSF,2016,2.04832085675056,FDI
+Sub-Saharan Africa,SSF,2015,2.68242068678181,FDI
+Sub-Saharan Africa (excluding high income),SSA,2024,2.18280084201715,FDI
+Sub-Saharan Africa (excluding high income),SSA,2023,1.91726054778872,FDI
+Sub-Saharan Africa (excluding high income),SSA,2022,1.42456259410054,FDI
+Sub-Saharan Africa (excluding high income),SSA,2021,3.23381413258568,FDI
+Sub-Saharan Africa (excluding high income),SSA,2020,1.11767306356487,FDI
+Sub-Saharan Africa (excluding high income),SSA,2019,1.22788043959702,FDI
+Sub-Saharan Africa (excluding high income),SSA,2018,0.917604590436857,FDI
+Sub-Saharan Africa (excluding high income),SSA,2017,1.22092728114449,FDI
+Sub-Saharan Africa (excluding high income),SSA,2016,2.04594542241644,FDI
+Sub-Saharan Africa (excluding high income),SSA,2015,2.67841204661037,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2024,2.19177102793815,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2023,1.92666153144338,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2022,1.43163301694164,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2021,3.2368096713718,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2020,1.12108252404493,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2019,1.23936576200407,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2018,0.933704345579254,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2017,1.23153538333464,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2016,2.04832085675056,FDI
+Sub-Saharan Africa (IDA & IBRD countries),TSS,2015,2.68242068678181,FDI
+World,WLD,2024,1.2054965599608,FDI
+World,WLD,2023,0.868642986055631,FDI
+World,WLD,2022,1.86462748037312,FDI
+World,WLD,2021,2.50690608217622,FDI
+World,WLD,2020,1.33250811209163,FDI
+World,WLD,2019,2.15216224296887,FDI
+World,WLD,2018,1.15929971742826,FDI
+World,WLD,2017,2.70520870156727,FDI
+World,WLD,2016,3.51689327049206,FDI
+World,WLD,2015,3.60688353056102,FDI
